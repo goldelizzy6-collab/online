@@ -4,75 +4,288 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>House passes bill to ban Chinese vehicles in the U.S. through at least 2042</title>
-<link>https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html</link>
-<guid isPermaLink="false">45194ce6ad99f912817e4f8d5866450d6509ba097d29f9773c82665b1756c71d</guid>
-<source>CNBC Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:31:30 +0000</pubDate>
-<description>Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.</description>
-</item>
-<item>
-<title>The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.</title>
-<link>https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">b1871fc155365d97c56629b3c6ef0f2bd55a61c2bc4970127660066d402aeb00</guid>
-<source>MarketWatch</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:27:00 +0000</pubDate>
-<description>The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.</description>
-<enclosure url="https://images.mktw.net/im-77705899" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-77705899" medium="image"/>
-</item>
-<item>
-<title>Your boss is buying lunch. Is it rude to order a $54 lobster salad?</title>
-<link>https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">e8da607edd8ebe9ed2337934a98fff27afe1e641c934734778f3b8d779e3c6e2</guid>
-<source>MarketWatch</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:27:00 +0000</pubDate>
-<description>Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?</description>
-<enclosure url="https://images.mktw.net/im-97269999" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-97269999" medium="image"/>
-</item>
-<item>
-<title>Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy</title>
-<link>https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">15d92ed1cd90ed4958371b1f6ce71666b367003e81f43b2b8d5cbd68b5bbb3ba</guid>
-<source>MarketWatch</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:27:00 +0000</pubDate>
-<description>Historically, more than 100% of the S&amp;P 500’s return has been produced overnight</description>
-<enclosure url="https://images.mktw.net/im-40736672" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-40736672" medium="image"/>
-</item>
-<item>
-<title>Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q</title>
-<link>https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">790b90ca16dbb5573e79926bebef5142729a57628dc39a60c7dab170264036c8</guid>
-<source>MarketWatch</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:24:00 +0000</pubDate>
-<description>Nvidia was able to get the much-anticipated filing out by its extended deadline.</description>
-<enclosure url="https://images.mktw.net/im-57494051" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-57494051" medium="image"/>
-</item>
-<item>
-<title>Wichita business facing uncertain future gifted new AC unit after theft last week - KWCH</title>
-<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWFrb3F2cnN6TDRNbE4zeGRWcVkxQW85S1ZGNi1mRHR3UTJPdmhfZmNaWjNUTzJuLTBwb0pudHB4QjdiUzNEdENrOTJHZ2RidnlpY0tjbVY5eHBUSUJNdHFlMWZTR1lQZnRqZThmdjFCek1DZzVsRW1rOVJzZzZyaDk3aTg2UWF0Ui02MWg3Z3ZsTjNuSTBHaEU1ZkxFQVAwSHlsb0xjdkF0WDhfc1JXY0FFNG4?oc=5</link>
-<guid isPermaLink="false">ceff56846642cb98b0c67a795e18c79501930a77987d78010bf0c8d8d67d6cb0</guid>
+<title>Federal hemp ban looms: Thursday is the final day for businesses to sell many THC products - WRAL</title>
+<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNMGdtRWZoMUZ2Uk1tNkoteDJydzk4V3U2aHBjLXI1dldPYnR2NnZ6TXRESmFnRlRqWEc5SHpZRVBCY1N1el9sbllZTW9uWXpTd25FelFKekJsaThSbzAxWnp4S2gtcHFtLS05RVhsckYweHBzNzlhbTFodjJfc29waU45aHhmRWR6N3YtZWF0MFo?oc=5</link>
+<guid isPermaLink="false">6fd4dad4b475d00088b18da924b9052d70c95c9f9e2c10aea495bbda7b070e5b</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:22:00 +0000</pubDate>
-<description>Wichita business facing uncertain future gifted new AC unit after theft last week KWCH</description>
+<pubDate>Thu, 10 Dec 2026 10:49:49 +0000</pubDate>
+<description>Federal hemp ban looms: Thursday is the final day for businesses to sell many THC products WRAL</description>
 </item>
 <item>
-<title>Home Pride Contractors joins FirstRidge Service Partners - Business Record</title>
-<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVpfOWV0aWNQNkJVRjhFTC1aa1VLc3RpNkZ6dGFjekJSUlktaW5maWFHNW1PckJqQnVRekF3Mnl2cXVIWGRWX2xZb0lIOWNVV1J5RjJYZ3BRbnVVaTExWG56UnVBZlN3ZUdSczNWcHp1YWtKV3VNdk44dFF0TFZzV0Y5bGNfVklwbWJXR0RIZmpxZw?oc=5</link>
-<guid isPermaLink="false">012cdc7c151183da6fa9765a6ce99c557870d997dd44071ee5ee09038049f79c</guid>
+<title>Personalize your news feed, get AI-powered answers and more with the new Crain’s app - Crain's Detroit Business</title>
+<link>https://news.google.com/rss/articles/CBMiekFVX3lxTFBfamhQSzJWTlZ2cUxvVGlRejR2bGRWdTlMc083d2E1ZVZZNzh3Z1hMR2o5TlpDTl9IelItRGppVHFRa3FOcTJESmdWLU9Wa1ZtQUtLMldDY1JERUxjcmwzUGZnQkt6Q3RLTlQ5WF9LaXJsdDhrd1VncW9B?oc=5</link>
+<guid isPermaLink="false">b2b644bba8fce0f6d19efa1763d1b554561de089270fce9eaeb0db1086750c8c</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:13:22 +0000</pubDate>
-<description>Home Pride Contractors joins FirstRidge Service Partners Business Record</description>
+<pubDate>Thu, 10 Dec 2026 10:45:00 +0000</pubDate>
+<description>Personalize your news feed, get AI-powered answers and more with the new Crain’s app Crain's Detroit Business</description>
+</item>
+<item>
+<title>Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.</title>
+<link>https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">6c25f7fece1a77b7709a3c38df8a9a7456ceea28b4cfe66fcd1bd867bc0a337f</guid>
+<source>MarketWatch</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:42:00 +0000</pubDate>
+<description>Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.</description>
+<enclosure url="https://images.mktw.net/im-31756152" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-31756152" medium="image"/>
+</item>
+<item>
+<title>Anthropic president is ‘extremely confident’ none of her direct reports are having an affair with a Chinese spy - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFg1UXprb2NfaUJrUVJBaEtVUGRQdXBNa2RVcW4wM3pBeUZ1T3lLbTN5aFhyZV92THJlQVpXS1cwZzRGVHA4ZnBBWU5ZazZaVVZvRC15Rlc0TE5GTmpFZHg0QWhfRHVhVW1JMTFNSXQwS3FGNDF2R1FVMUh3MzFOZVNfcHNIdlFlVHliWnlnUFAyMk5FYWh1aVRWd1AwUFNOOERsd2M3Qll3RGx6MUE?oc=5</link>
+<guid isPermaLink="false">b6317ee45819bdef2a1080e408c7260de27fe252a7422a4ec3eb62b19eb3a9b3</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:39:00 +0000</pubDate>
+<description>Anthropic president is ‘extremely confident’ none of her direct reports are having an affair with a Chinese spy Business Insider</description>
+</item>
+<item>
+<title>Virginia opens screening for marijuana business licenses as small operators warn of tight timeline - Virginia Mercury</title>
+<link>https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTXVLdFNXdXVvVEdlRHRDc3R4ZWs2X3pqZDNyMWQ0OV9GdjRKeTZwV0twMnZsOEZSMWlLT0w3U0lEUlBHV3d6bEVvd0Vjb013SmZEQmpsS2NZX0JtUlV6aVpmRUw4ZUFZd0ZxQVNBZlBiaGtHMWEweHFfRVl5TFFjcHpTMnRGYUxkbHR3ZGVJMjBzemVOVi1OZW1FZTRfUVJYMllzMFRuNmNMQU9TbW5LUHdGMmFhOU0wYjhwTUlyTmVRcjdQZVNBeWxUU2tNczZiYjc5b041d1BnOHVWSmZVRGhB?oc=5</link>
+<guid isPermaLink="false">8df94316f3360187b6b55923527fda07caf8c9612c3ae594e055aaa4c068dec7</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:35:15 +0000</pubDate>
+<description>Virginia opens screening for marijuana business licenses as small operators warn of tight timeline Virginia Mercury</description>
+</item>
+<item>
+<title>Competition for Your Financial Advisor’s Business Is Heating Up - Barron's</title>
+<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE1MaFd5ajBPdlJHRGRWc0o4X2k1YUNmMkJQaUN3cnBtczBnaUZIWGNqOGE5UmNmSm1tai1MQTBOSU0wX014QmFqcUgxa21EazNYOUp3OGtUQW1HRVNHY0VOUFJwNlg5Tm9zMEItbk4zOVMxTUpBd0t2TjJDTQ?oc=5</link>
+<guid isPermaLink="false">91af397893ab51d72410f692d635d6537f4760f513dc8b933defb6cdb1857606</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:30:00 +0000</pubDate>
+<description>Competition for Your Financial Advisor’s Business Is Heating Up Barron's</description>
+</item>
+<item>
+<title>UK government drops JCB from event after claims it sold diggers to Russia</title>
+<link>https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">387e00ce4f74415cdcd742f5658f79bc93d35642de31aa5a701843d87063e072</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:26:20 +0000</pubDate>
+<description>The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg" medium="image"/>
+</item>
+<item>
+<title>‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?</title>
+<link>https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">81d2055aa6d7c850ddbe8001e19bb4f82e21a8ee23cd0bdd3f5d58d11b9fd829</guid>
+<source>MarketWatch</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:16:00 +0000</pubDate>
+<description>“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”</description>
+<enclosure url="https://images.mktw.net/im-67916196" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-67916196" medium="image"/>
+</item>
+<item>
+<title>One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.</title>
+<link>https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">7dce7c737666f1624b3ad26856a7475546205dbddb9b626484f91ac4b79afa09</guid>
+<source>MarketWatch</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:09:00 +0000</pubDate>
+<description>Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.</description>
+<enclosure url="https://images.mktw.net/im-66149325" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-66149325" medium="image"/>
+</item>
+<item>
+<title>I got pushed back into the job market and struggled. At 50, running my own business is giving me security. - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMijwFBVV95cUxNOEU5RWd6UVB2dEdheWRNU1ZZT1JYYkJHcDdfRk81SWNjYzVlb29wMzVFUDhicUNGZnlmQVZpd2hWdVd3ejdsdFlmVGRuQ0NQcV95dUtnRmRXVkd2a3dUTVczLXFYWVJNbFFDOGdGTkxLRHpnVlRzcl9DaklTSGFaUjhKNkE0ckZKTkpYVy15aw?oc=5</link>
+<guid isPermaLink="false">222bd4bcead1166204e19d22d1a981995d784296c2df4955278cf4fec00da68d</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:06:00 +0000</pubDate>
+<description>I got pushed back into the job market and struggled. At 50, running my own business is giving me security. Business Insider</description>
+</item>
+<item>
+<title>Opinion | Team Trump Has an Offer American Business Can’t Refuse - The New York Times</title>
+<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE1RVW5vNzJDQnBqVDVXVkdUMHVNZmNsb0FsTEEtY0ZHVG5pcEI2VUdlUEFkdGRfUEpEc1ZPdjNUZ2Y2UnFsTkFqMUlQOUliMG1ZbEhuVnJrMVRnUDBXUVc3QUhMZjREME1ub3ZMeTBwQU16ZHkyeUNZ?oc=5</link>
+<guid isPermaLink="false">0d4d9e750240738a210908505fb9119608026a5d409b81fe6debbfc82c63d1df</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:04:29 +0000</pubDate>
+<description>Opinion | Team Trump Has an Offer American Business Can’t Refuse The New York Times</description>
+</item>
+<item>
+<title>Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million</title>
+<link>https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">2a8e13bfd67b071d19b5aec37bdd3da8858aa957ea5fb2d8d85e386127e80354</guid>
+<source>MarketWatch</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:03:00 +0000</pubDate>
+<description>A historic piece of New York’s Upper East Side is up for grabs for the first time in 30 years as the grand townhouse that once belonged to legendary jewelry Pierre Cartier has hit the market for $65 million.</description>
+<enclosure url="https://images.mktw.net/im-14229065" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-14229065" medium="image"/>
+</item>
+<item>
+<title>State Invests to Boost Business Growth, Several Regional Firms Benefit - Franklin Observer</title>
+<link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbVQtbHZRMWw3OC1YT3VvdGV4WWVMUXJqSFBfVmQ3S1FNdGZyc2hhbkN2blB0dEM5dlZ0MFdKZ2xTWUZqWGkyYmtoNnIwc2RfY3A3NlVjamhDSUttelJuMDBtZThHeXdYODZERGt2REw4WWFQV3JrTlFwb3VNVll3VVI3MmRHYURhZzFVc1hmNFpfai1iUDN3U2dSc0YxOW9QTnlyeTNWRlB6ZndHME9TMUdfenI3VTFacmR2SDE3ajJHaDBsS2VXaQ?oc=5</link>
+<guid isPermaLink="false">1004981511d09a2f7dc24d9f5d665a8125a773767e1d417db86658800858cff8</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:02:12 +0000</pubDate>
+<description>State Invests to Boost Business Growth, Several Regional Firms Benefit Franklin Observer</description>
+</item>
+<item>
+<title>Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.</title>
+<link>https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">8e81f5b12a8d897db41117e0ba57cc3c20c13e479dbae9f5f4ca77c1bcd21539</guid>
+<source>MarketWatch</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:02:00 +0000</pubDate>
+<description>Software maker’s revenue projections, growth rate are red flags for investors.</description>
+<enclosure url="https://images.mktw.net/im-801806" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-801806" medium="image"/>
+</item>
+<item>
+<title>The firm that foresaw the software stock sell-off warns that a popular AI strategy could backfire - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2x5ZkhjdS01azY5SU43WTJFX0pYaVRILUFSNEhHVWxqN3gwNTZuVHVvMjFqR3NJZlgzZi1LVHZseDgtNW5semJqdzlfRlZIRl9GV1VkZE04ejhXZUV4Qm14enRYcTVIVXM4ZWpxVkItMEJjSWVNTDRJN3p5RVAzWW1kSlJmVFJCUTN4OU5rNHZGbEdVU2c?oc=5</link>
+<guid isPermaLink="false">6a3790282b539cc794d7859cc7e80010372b6e269ec517d524ebc80ca335714e</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+<description>The firm that foresaw the software stock sell-off warns that a popular AI strategy could backfire Business Insider</description>
+</item>
+<item>
+<title>Hawaii architecture duo pivots from plate lunches to residential design-build - The Business Journals</title>
+<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxORHhqSkx2eVdtYVluY0FlQXJEQWY4YlRSYUR6ekluQUlXRl9rRnlNeU96YzFxOUliT3dWdktGMTRxTzQ2SURiYl83NXZ4ZnZ6Y0ZzeExGMzAtbHByemdUaEZjTmlUd25ISnAyd05lRUtfVllubGhuTXNxQmtkN0hlUlJxY1lfZlFiUDZDZ213?oc=5</link>
+<guid isPermaLink="false">5dffa39bfb2cc60eaed7d81a6109351d0d8b8f75982b2a4a6a94db11a9e07a6a</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+<description>Hawaii architecture duo pivots from plate lunches to residential design-build The Business Journals</description>
+</item>
+<item>
+<title>November's inflation report comes out today. Here's what to expect. - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYm1yRU95LWg3Y1JRUlJqSFpaeG1zRkJNblFReXRLZzNONk02OEpLMmh3TWdNN29ic01xR3UtcUhPbUlyT09qRWVTRG5tZWN6OUZNcUpsY1VJLWV6LU9BNTNQaS1TNjI5QTVBZExVT1F3dG5reFFFSlp5RTkwb1pmRUkzYWF5ZUt6Y3M4?oc=5</link>
+<guid isPermaLink="false">106fa4ff03890f917d1a3f5d0ad08372bebdb7836a5888fdcc22b4cd26bd64ac</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+<description>November's inflation report comes out today. Here's what to expect. Business Insider</description>
+</item>
+<item>
+<title>The worrying chart in JPMorgan’s 'Wages of Sin’ report on online sports betting - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxOR3RrekNFMTd6bU5DZG5LSlVmc2U4ZnN3SHJrdU9qMy1UM1EtWWp0NVBDZFJmX3BvMW9nWl90VzQxVmQ4d0VLWjJTSG4wckd5RDE1eENXeko5bVNQakdtMWM3RU5BSlU3VzNPbGVGdFpGUmw1NXVCN05tOFk2SVJXT2RFckE3WExwVzV3a01Uck1pRk5r?oc=5</link>
+<guid isPermaLink="false">8b85b8e229de5d513e192f70a6c6612fc9039072ae1067e87e2266db75fe01c6</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:57:00 +0000</pubDate>
+<description>The worrying chart in JPMorgan’s 'Wages of Sin’ report on online sports betting Business Insider</description>
+</item>
+<item>
+<title>Climate action a ‘business imperative’ for wine companies, says IWCA - The Drinks Business</title>
+<link>https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGQxcm1xMHVwaVYzZ3U3bnBybEhULU1XNnN1cl93TDVNR1Y1QnM5dWlWN2syUV9PV3JaRFVnRmxGdkVKY1pianljRS1CekNieUhpRkRSOUVHWlBnOWdXU1d6RXdnMDN1ZHdncEtwUWVrY1lGenNXS1FFTEVRaTMtNWZjeHkyMHVsa3NoRHk3YXh1Y1VuNFk2V2IyWkVWZ2l4Wm0tckFmUVp0NUlS?oc=5</link>
+<guid isPermaLink="false">5f100ca26d185a94b10eeb0a54c0a18da970d55b0234ff3a341d42581b697480</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:51:01 +0000</pubDate>
+<description>Climate action a ‘business imperative’ for wine companies, says IWCA The Drinks Business</description>
+</item>
+<item>
+<title>French Broadcasters TF1, M6 Shares Climb on Plan to Revive Tie-Up - WSJ</title>
+<link>https://news.google.com/rss/articles/CBMirAFBVV95cUxQOG0tbnU3dlhEWElsbU1iN2g2aUxSRWVCNnM4Yk1EbU9ucDRWNVZOOG1QSnNZWkxZOEN4dHA3eVVkd3p6d25COXA5TTY2RnpRaGJjNERIWjhSRDZmeW1kdG1WTERScWZFNEhaWDU2NE9sZlpIUE9XTlhwNXNPSDgySU1oNldrYU1LWXpMbThXaVFCZ1BibkJHVHZfbkltOXlac1lvQTVMYVRNVHhP?oc=5</link>
+<guid isPermaLink="false">99888244949cea997385e5af34f0eee95b307664753f0bdddee5a5089a0fd2c5</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:48:00 +0000</pubDate>
+<description>French Broadcasters TF1, M6 Shares Climb on Plan to Revive Tie-Up WSJ</description>
+</item>
+<item>
+<title>Starlink is lowering prices where it has competition. Rural Americans who need it most get price hikes. - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPaEVTRkU4VUU2d0ZIMHZEbG5acWtTMU5mc0pVR2xoMExsWDhkMmI2Zlh2cWlYNjhGZlprdUVDU3JUeG5fV2JuczQ5cFNuM1RlMTB3aGhScmVONGlRSnlSc1pNMWp1YnY3ODYwMFdrQS1VenlzQlh5MEFRSnYybVVpQVlSbGVYR2hlTWRBemJSRnVIZ2VTdnNJLWJOUG5GTXlPeWdQOHh3VWgtTGtLNURDVA?oc=5</link>
+<guid isPermaLink="false">7288c38ad4e9f67322e71c65735da99e5323de20935f0a07d94486032aad0b3b</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:47:00 +0000</pubDate>
+<description>Starlink is lowering prices where it has competition. Rural Americans who need it most get price hikes. Business Insider</description>
+</item>
+<item>
+<title>Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client</title>
+<link>https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">5abfbf12665bd778be1ad95c765c80746cd1a473e756626952415fd2587ca5fb</guid>
+<source>MarketWatch</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:28:00 +0000</pubDate>
+<description>Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.</description>
+<enclosure url="https://images.mktw.net/im-93154663" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-93154663" medium="image"/>
+</item>
+<item>
+<title>Obama 'Not Optimistic' Trump Can Regulate AI Effectively - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzJOS0k2eHFqbFp3VlVjSENCT280RXRJemEtci01SnhzeThDdUhRMFB4bkhucjd2TUdtX1BIT3JyRi1Ebmp6WHBLSEtSUUs0M1NkR083d21UNDRiLW5zbFozdms3SmxpLVB3OFFRTkJJTHZFVnRBazVCbEUwY0xSX254MTFaaHpPMWNTQw?oc=5</link>
+<guid isPermaLink="false">6360d39b21849259e934374f22708d6bce63549d64fe1863b70a9b7a60312bf0</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:26:00 +0000</pubDate>
+<description>Obama 'Not Optimistic' Trump Can Regulate AI Effectively Business Insider</description>
+</item>
+<item>
+<title>ANV launches lawyers professional liability MGA RevolutionRisk - Insurance Business</title>
+<link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb21TTUtOYzVYTmh0ZHlCM05hUnc5R0xHMXpYRE5xY1ltUEp2RHVYRDVVWFByQkhRRmlPOG9hTW1mX1B6Tk1RTUlJNmQySVdHejV4VWU2TWJTMFN6eUI4TFFrMndhOTRTZHlESndUMm5DaWk0WWxmTkw3OTVEb3RXb0E3cnBDRVlLM3RScHlGdzRnZkpkQ3p1SU5Oc3RBalc5WkdrbnFnN0JTUG9XdkpCVkVvR2s2N3FQZHJ3bUlFYlR4T3FMRzBIRk9rVzBiQjZ2SEFSZTZNeDN6dw?oc=5</link>
+<guid isPermaLink="false">4d10ec97a9e75fc82664165a2e68e87fa1f7a2f8e8640900f5f4b4f28b67518a</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:23:04 +0000</pubDate>
+<description>ANV launches lawyers professional liability MGA RevolutionRisk Insurance Business</description>
+</item>
+<item>
+<title>Robert Sanders, wholesale insurance champion, passes away - Insurance Business</title>
+<link>https://news.google.com/rss/articles/CBMixgFBVV95cUxNMlJHVURyaHJ2ZGd3OVd3OGx4QUdFYUtydTI3eG93N1RRLUpMVGt4Z19jUjlfRGVQeTFWQVpfT1BkcjRHOWJ0WnRTaE9SdFV0eHktR013SkR1ejFPUUNEMHZZZ2xJMmNIcDF0a1dkNGs3WTY0VDBNelZtSV9KQi00WFJSaVdwZ3YtOFJNd2xWcTdHUnVPazNxTjUxMi1wamRRMDB2ZVlLaXpXR0hPbUdtNTMyVVZXTk5saFVMcmlCYXZQWFhwVGc?oc=5</link>
+<guid isPermaLink="false">f56add613e427d57f77830022075df323cdd54ed628ff127e8f795858aaf0c04</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:23:04 +0000</pubDate>
+<description>Robert Sanders, wholesale insurance champion, passes away Insurance Business</description>
+</item>
+<item>
+<title>Missouri family turns 21-reindeer farm into booming Christmas rental business charging over $2,000 per event - Fox News</title>
+<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmF1Tld2Zm1mdWRodEgtNXdXZ093Z04tV0VabmNKN1RNS3FsYzZfVmNCYl9YN1pCZEFTaG81QzNvczkxbVpvcFZFNXhWbHd6WWhDMXZYa21HNzZ1Ykc2NkFXTnhEUzIzdUtPTXR3T2xINEx4UG5qMVJ0M1RjNFZZZHRKY9IBiAFBVV95cUxPSlY3ZGd3RDJ5cDNkTFJUZVR3TXlFRGdicU5PYUIybENBZ1Y2MkNMWE1qZmVWSVpRY1d1RzNfNXVGOXdLMWZiSEVEM0tKSGdFeVdpWEJjXzRkOTJsUVV1TFRsLUZOZUpQTHBaRldjUlJzYXFhQkwwaGtLZGNSMzJKbnFQekx2X1lo?oc=5</link>
+<guid isPermaLink="false">58acd68131f88b389d3f99d0f03113d4cd7c6c349e873afb7413bec7d4f080c7</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:14:05 +0000</pubDate>
+<description>Missouri family turns 21-reindeer farm into booming Christmas rental business charging over $2,000 per event Fox News</description>
+</item>
+<item>
+<title>Holmes Murphy expands into Milwaukee with senior living practice hire - Insurance Business</title>
+<link>https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWEpIUGtwdEJFV1NTZmdlaXRSRjNyb1dWYkUyUWtUTEVxMnYwQnJrdHRiWWxHR0oteFE4N1dOaFdzdjFhRFN0Z2lXLTB6VFJWdzNyTmlab182UTliUzZybnBQV1ZOVjBNQVk2WTB4NDJyY3YwVXRON3ZkSGU5MDM0NTFJcGcyQ20tSGtDZUpfRUtyeVVjTzRnbjFSYXZkbGl4alhtNGJEZUwwQTg2LXpwN2tNb0pFV01RLTJnakRGZzFlRUt6Nk9KMnBKUGxabTBNaGxWbEd6NA?oc=5</link>
+<guid isPermaLink="false">a249871f11dca8576128908ad9ca742440e74b6a0d622f1026b9e68c0e92d3ec</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:13:04 +0000</pubDate>
+<description>Holmes Murphy expands into Milwaukee with senior living practice hire Insurance Business</description>
+</item>
+<item>
+<title>Over Half of Small Businesses Are Growing. Here’s How. - PYMNTS.com</title>
+<link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEhqa2dyeVZweU0wcUd6MkVmSGxId3o2bkQwcVZ5c29fWGZiem5KUUlIekh3R1MybzRVRjZMVWpHOXMzNENTN1BJcDdtMnhYejk0VXByaEhWR2hBQVJrbG1aZ3hyTWJfMVV2aHdIRXhzN1d1S0NiVWloaGMzR0xST3U2eGJDODZidzVHU016OEpyZ3pCbDc0bjhtRkI?oc=5</link>
+<guid isPermaLink="false">38fc4d10e75579eb94fad743c4612e0698fe9d819c47877e8e98a50dfb0fec38</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 09:06:41 +0000</pubDate>
+<description>Over Half of Small Businesses Are Growing. Here’s How. PYMNTS.com</description>
+</item>
+<item>
+<title>The Detroit investor bringing American business experience and international artists to Israel - CTech</title>
+<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9acUY3M3drc1NIeWFOYkRzYnBORTM3R09xSlcwZ0pxLXlFN2JLT2E1ZjItQXZYa1BsYkZHeWRuUmJsR2RqXzEtWUdkUlllWWZmZHl1VzZZWjhRZUpIRVVyZGJwbGRNNEU4?oc=5</link>
+<guid isPermaLink="false">ea0125015c4264cdb9abf811b0b9e4d3550b86213faedeb8836f5c9d25a0577d</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 08:51:00 +0000</pubDate>
+<description>The Detroit investor bringing American business experience and international artists to Israel CTech</description>
+</item>
+<item>
+<title>IE Business School and MotoGP Group announce strategic collaboration to advance innovation and talent in sports management - motogp.com</title>
+<link>https://news.google.com/rss/articles/CBMiggJBVV95cUxOUzE5eHJZemx2TklxUHFmby04NXExZTBEeTRRaC02ZzBMdk5lQ3RLSUpIUGVwVmRRZTg3UVB1OUMzVFBVdEF6cElsejR6S2x0SkliMFJNVUpLWjNUTVNtOGo4Nl9PSzJuVDRmWWhoUzg4b3Q4Rkg5cHFSZ2J2SUJYYXV5NXBVNTVOdEpDNk5Ya1VNcC1UQ3ZyREdJUU5VWEVGbEZLQnlBOEFsOVhoSHBnNU9SRFpvamNfdkszZm9TYUJRMDVJNV9JTWhNaWI4YXh6SXJzTW93N2J2Z3V1QS1SSnl0SjVkWTV1WlVoUnBjckhHMU5EY2FzazdFdkxlUUsyLXc?oc=5</link>
+<guid isPermaLink="false">f9f4f172cb5ce2cdf9540abebf6cf4076c39a4fadd483cb0539c8536504b848c</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 08:43:58 +0000</pubDate>
+<description>IE Business School and MotoGP Group announce strategic collaboration to advance innovation and talent in sports management motogp.com</description>
 </item>
 <item>
 <title>Nvidia Outlines New Risks to Its Business in Filing - The New York Times</title>
@@ -80,28 +293,544 @@
 <guid isPermaLink="false">ae2165706427f3a92bb8be04743ee3b280d270b1227ccdbc7e88c9a344433c0f</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:13:16 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 08:25:00 +0000</pubDate>
 <description>Nvidia Outlines New Risks to Its Business in Filing The New York Times</description>
 </item>
 <item>
-<title>Meyocks hires Riessen as director of growth - Business Record</title>
-<link>https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXZIVUs4R0RPcVhBTGIyQ3c2Z0tWeTlCU1h4MjhaRVl4YUhteEJ6Q1VwNHFoMGp1eDBTVlpZdkF3aUFyODRrN2ozRllWbnNvd3RvSnBNVjZfU3pFTmlrZUVfWmFyNDJvZUpVMzB1d3JfaVZQeW1xZWU5Sm5nVzdoQQ?oc=5</link>
-<guid isPermaLink="false">816c6fce3cb96c868410643baa436dc9ad71d191d6ee48b12440f847193372b3</guid>
+<title>Companies Look to AI to Foster Growth in International Business - SupplyChainBrain</title>
+<link>https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzR5M0lDMUEyMDFOY3JYT0hrdUJZc1UtMlFQaUZETHR0UEpmTU9Vci01SHNsZFZVTlAyMEdYbHU5bUtYSVRxZGprMC1fWmlqaFE0X09oVzk2WGxVUEwwYmtqN3J2VHktVkROcmZSRS1Oa0ZRUXAwd01tX25kS0dIVFM4NzVMXzNzay1MSWRqUl9vQ2NIZXF3RnZyQzZtVlVnLXd6RVBudjNDUVk5VmpxdGlsVFFGSlNRR1FvNUotb0VmUGhYWV91YkwtZG5LQUpLbk85QWMyMzhIZTFDenhQZ3hYV0J6eWky?oc=5</link>
+<guid isPermaLink="false">6db0bf3f3989a0982038f4fbd853309cf3ab78adeb26bfaef659cca92f07fff9</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:10:30 +0000</pubDate>
-<description>Meyocks hires Riessen as director of growth Business Record</description>
+<pubDate>Thu, 10 Dec 2026 08:20:25 +0000</pubDate>
+<description>Companies Look to AI to Foster Growth in International Business SupplyChainBrain</description>
 </item>
 <item>
-<title>Why stocks staged a late comeback, even after the Fed warned of more rate hikes</title>
-<link>https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">7e00a395bc99bdd44d0c17bfb085def3e8a1786a523234aec4e793c3fcb4b919</guid>
+<title>Front page for Dec. 10, 26 - The Spokesman-Review</title>
+<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE93elllcXBwcW9xSUtLWjlyd1cyVlNpdmpyS2M2VkxHM0JDd3VacS1jRlpFb292TEtlOF9CTnp2Y1hodHYyaElhZmdNeXdYLVQxTXlzTXNtcndJa1Nla0J5VjNPdUF1WnZY?oc=5</link>
+<guid isPermaLink="false">6bbd5a71c858a63c6a5dbe838f4de0a57a5fed5fd2c40b8cb3b7bf25f624e0b8</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 08:15:30 +0000</pubDate>
+<description>Front page for Dec. 10, 26 The Spokesman-Review</description>
+</item>
+<item>
+<title>A Timely Occasion: Inside the Launch Night of the 2026 Vogue Business Watch Index - Vogue</title>
+<link>https://news.google.com/rss/articles/CBMivAFBVV95cUxPOHhhamhVQ0F0Q21WTV93OWhVRGFQNG13dXhQLTdJUmFtbTJmVm43RWVNVE5lczh5bHVhT2hWNWJwR3g1ZnFSRDU4MnozQWpTZ2NoQlUycWxXY1NIWV9TWDduekdYTFdBN092YVJSdmtiMW05UFlQX1RYOUQ0R2hReUZ5cmxEaTRmdkYtRnhMaU44elN4RndWczA5VDZGUVNQZHpLVGlodnBlNlRqZ2VXYTVQaEFIWmIwUGF4WA?oc=5</link>
+<guid isPermaLink="false">2454037d193d28223f737ff740ced47ca83ada5048035f055f16aadaadde2689</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 08:02:17 +0000</pubDate>
+<description>A Timely Occasion: Inside the Launch Night of the 2026 Vogue Business Watch Index Vogue</description>
+</item>
+<item>
+<title>Waimea Valley names nonprofit leader to succeed longtime executive director - The Business Journals</title>
+<link>https://news.google.com/rss/articles/CBMingFBVV95cUxQSzZNXzZLdzFEM3NqallXNUlMVEZSdk9tb05PYXlCeWZSYXlncU9aZjRSV2N1SU50UnhNZ0J0enNzNU5QNUNmV2V6LTZmYTh3djBfb2g0MHhzZFJQMFpxaEc5cVJ0R2VjVkJfTGpHOV9JWldSUllJVXBrS0pJNlZZWldsSTNhWm9OVkFIWVktN21EcGN0SXBEek94eko5Zw?oc=5</link>
+<guid isPermaLink="false">cfbb34a777a002a010600242c226eced3c154cf2f81776f9506bea3cd52a0905</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 08:02:00 +0000</pubDate>
+<description>Waimea Valley names nonprofit leader to succeed longtime executive director The Business Journals</description>
+</item>
+<item>
+<title>What Jensen Huang's $1 Nvidia salary actually means</title>
+<link>https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">7957ed35eb4222e728f52f95aca71419ceda95dcc1f0b11ba04b04ecb340fb55</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 07:44:17 +0000</pubDate>
+<description>In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed "to reduce his annual base salary to $1". After returning to lead the company he co-founded, Huang agreed to have his base pay cut from a previous salary of $1.5m, and receive no bonuses until 2028.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a28/live/ad027980-f469-11f1-8195-9b194497d3ab.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a28/live/ad027980-f469-11f1-8195-9b194497d3ab.jpg" medium="image"/>
+</item>
+<item>
+<title>Nvidia slashes embattled CEO Jensen Huang's salary to $1 following reinstatement - Fox Business</title>
+<link>https://news.google.com/rss/articles/CBMivAFBVV95cUxOa01WR2o1MVRJbE1BVWhhY2tMRmxFNktNdzh6QVloc3F2V1pvLWZTYnBxUEdvOFNwTEpmZEdnM0xMa3pXQTJpVTlrOFBQeG5jVEVjZ3REVDR6VHpleUpJWkdtdUdtU0QxQUdQajhicFNvZF9OYnVud3FFeGowTUR5QTlmbUQ0bzBMTHVNU3BkWDV4R2tSbHo5eWdYcXNvZDBDLW91SmZtVC05TWJEVFg3S1E4MkNINnEzS3RqStIBwgFBVV95cUxNLU9VelhwX3lPazlJcllGTnl4ZU54WUY3SFNsR1VHUUlCdWxSQ3RuZHV6YXRnZEMyaU42OUZBNHNNTUdWbjNjM3dWd2tnTkc3TzF1czk2WDBmSlhDZWlmZTFTYWdoc0xvMEdNVVhhb0JCQ1VqNTJnX1dwRFpIUy1rNGpTM25CMjRHUWh6V2tVbWRvdmxjRnNrS2NnNVYtS3Q2dTI1cjdCZUkwRlNWRmMtNGMyR2tjVWRoOEVqV2tEN2tyQQ?oc=5</link>
+<guid isPermaLink="false">187a1ba2f895badf1c5c64b062cb5100e522e652dc3ca82aa97bab5405421e10</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 07:37:00 +0000</pubDate>
+<description>Nvidia slashes embattled CEO Jensen Huang's salary to $1 following reinstatement Fox Business</description>
+</item>
+<item>
+<title>Business After Hours - TelegraphHerald.com</title>
+<link>https://news.google.com/rss/articles/CBMitwFBVV95cUxQVlRjc1puYzRwN0FJMFlCLWlOV2RISExvd2hnT2Qydm9uelZrd3NiZ0t6eXhaQ0pQRm9DS3dsSnhPMHYxT1ZRSWZtNGtsaWtzQlgycnZaVy1VSnFBWU41blppTkxRT1FBNlFOTkMwWlpCYzg2OFlZUC03aER6NVZIS0pva0d2eVlxOWpZZ0d5NXNtSUM0aW1jUU96NDc4MVdXOHVLdG5UNHVTZ1U5MERNVm5RZDA4alU?oc=5</link>
+<guid isPermaLink="false">44ecd78e497cfaed32e4f9179bd6bd9f7ed6c8c48eb3d5c17e11e505e8e03c14</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 06:30:00 +0000</pubDate>
+<description>Business After Hours TelegraphHerald.com</description>
+</item>
+<item>
+<title>Can you trim your Christmas food bill?</title>
+<link>https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">797a5701e000d1e07d81396dc55903562e2227183637dcd848ebb152b222ccde</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 06:19:52 +0000</pubDate>
+<description>With the cost of living continuing to put pressure on household budgets, families are looking for ways to enjoy Christmas without spending a fortune.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6850/live/230e9960-f401-11f1-a177-cdd300155b36.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6850/live/230e9960-f401-11f1-a177-cdd300155b36.jpg" medium="image"/>
+</item>
+<item>
+<title>Cathay Pacific unveils new lie-flat regional business seat as premium cabin race heats up - Reuters</title>
+<link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNS0YzN1Y0ZmdGczZJa0pQb3g2bVA5c2hGbGFWYlB3TWZZQ2FVRjVabE42THBGeGVOT3NJV0J4R09rWXo4MUk5UUJUOFNCd0ZUS2VTYkstcFY5OU1TZ1haNmExaFUyMVN4MTZnMTdabFZubjFRQlhPT1FyTVdYZzdpamRVa0hOSGVyTENFeHBNYzlDNDZQSHNHNU9FMUt0Um9Zem5mOTJmTzVaZjl0STdVZ2N6Qnoyb2o5c1VfZXo5d2ItUWloNG1DUTBuc24?oc=5</link>
+<guid isPermaLink="false">6e42ccc19af189326dbaffe7088d758d7a1381aeea76575aaa6b6797bbc36101</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 06:10:58 +0000</pubDate>
+<description>Cathay Pacific unveils new lie-flat regional business seat as premium cabin race heats up Reuters</description>
+</item>
+<item>
+<title>Eye On Business — Riverview, December 2026 - Osprey Observer</title>
+<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWJ0bENmNmd2OVN6TWRSWnY5VEV6ZmpsS3FLVHQ5RFVuNW00X0xwS2FwM3VDV1hsQWdaU3JfbjRicGFjM3AteEU3czhqWGs5dDlLU2hYcEprZFpOWEtZZ3AxWVh4ZkpFSHFxRHVzck15aHBDX3lUbjNBVFRublNBTHh3Qmg3QQ?oc=5</link>
+<guid isPermaLink="false">f44ced1b71bba7b0d6ef4e9ae3ee6f471a0a1b2edeacea7d3d16380b4f93f079</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 06:08:56 +0000</pubDate>
+<description>Eye On Business — Riverview, December 2026 Osprey Observer</description>
+</item>
+<item>
+<title>State Unemployment Systems Go Offline As Officials Probe Cyberattack - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3hxdXJENWUxTlBUYkh6QXRESE9zQi0xaVhNLUd1aGwyNXpqMVlVVmRlZldWUENuMloxRFlWWm9xRFo5aXJoUjBfek9ZMzdLVV8xRHp6aExDQnV6cTZfMGxfSTROT2RvYjAweFU1aHBubklmcC1vTXhyQ0hiTmhfei1RZVhsNzRUZW1vV1pZRE0?oc=5</link>
+<guid isPermaLink="false">467be72de9c95caf32ef9fed2432a340d2a0ec1c7de17029f778360d2643bc16</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<description>State Unemployment Systems Go Offline As Officials Probe Cyberattack Business Insider</description>
+</item>
+<item>
+<title>Jay-Z’s lawyer says the rapper changed how he thinks about missed investment opportunities - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlh2ck9BaVM0dWNxZlVHVjg3UjNHek5MLVVQTVlra0RiTlpDM0wtLVlKQ0ZvblpFX3F5c05zWi14S1ZfSFZ0ODh2YmxmMjFhZ2dweWdIX1NXVDRfdW5lMTgtRnFaZjVPQS0ya2ZxbWtnazJXdXJ5OFFta0VWMWJOVEJZdnMtMFE1clluSGRXN3JCZVpNV0xj?oc=5</link>
+<guid isPermaLink="false">e2c91ce453ccd2e83d0aa33f41cec1b7fbcb4ef33b139dfe1f6f2a450f423780</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<description>Jay-Z’s lawyer says the rapper changed how he thinks about missed investment opportunities Business Insider</description>
+</item>
+<item>
+<title>Defense Business Brief: RNDF vibes; Coast Guard drone boats; and a little more - Defense One</title>
+<link>https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1U0ajlOT1ZyUVVOTjMwNWQzdnVzTG4zSnZrb3dpbXJicXVaTi0xVUJudTA2UEtsbnprWFliTTVjbVF6dDN5TlozSS1RQWh2NURGRDZOS2EyRDFIcWFuSW5HOGNQNThzLWo1ZTZGOWdXQnlqWFVNdDE3aE5RdU44enozclpzNXM5cHlXdlJ6Z19sTDhFZHo5d083RTZjYS1JNWltbFA0bmZhRVg1ZE1xLW0zQTVJTWxLaWhkS2tLbmpBWFJkM2xwNWt2YVJ3eng4U0hKT0lhY1dQZG1wQm9lM3BZQUtZN0U?oc=5</link>
+<guid isPermaLink="false">c0d7af8e0c3a000112dae398961ebdd2cb48fc9f01eeabb9cad6d612f74fd380</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 05:54:01 +0000</pubDate>
+<description>Defense Business Brief: RNDF vibes; Coast Guard drone boats; and a little more Defense One</description>
+</item>
+<item>
+<title>Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business - WSJ</title>
+<link>https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDdGLTdWUVV4QWpZdE1nZm5WTXdGVFdkQlA1RjBFM3NuaDlhb002Z2p2Z19VbnQ3eHVKdmx3czdGbi11b3lSUHJyOFhaa3lwYXFpRUJpTkMtUjVPRVFhamtXS0tLa1dheUpSeGJTNWtDM3FNTHdkRElyVDcwejEyWDJXMExYWHlUbldlc0hERU1OVlNISVRjSUZxQXN5bzUzTlhNVTdnUzlQcF96TkZFNFBlZGYzSFpUMGFyeg?oc=5</link>
+<guid isPermaLink="false">f15335c182337e17bd1464414de85353dc6b1b07c76f34be39848e004a99d5e1</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 05:40:00 +0000</pubDate>
+<description>Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business WSJ</description>
+</item>
+<item>
+<title>Finastra and nCino Connect Origination and Servicing to Accelerate Business Lending - ABF Journal</title>
+<link>https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2hrb25vZmJtWGI3WjNfc09TWUQ0bHJrenBNSWFSaFBESFU5eVpHRnZvd00yQlFTcU83V0FrMU9wbDE5X1Z2a2FrVDBtV2JrVEpMYXpaYXctY2R3TE5vRm9UNXAycERKV2JfNG9kclRBak9wdGZMM1A3dUNlSFRRTFFUMERSNFd2blVmSWdZWXNxMkh2dldwM1VibmdaRTJGc3NRdmNhSTZ0T2xGakFONA?oc=5</link>
+<guid isPermaLink="false">2ea8686ec045d7f9c47b7bcf3dd8ed6848175aab5cd638cc1a6cf25b448af929</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 05:25:16 +0000</pubDate>
+<description>Finastra and nCino Connect Origination and Servicing to Accelerate Business Lending ABF Journal</description>
+</item>
+<item>
+<title>Standing in the Gap: The Legacy of the Birmingham Business Resource Center - The Birmingham Times</title>
+<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ293V0N0VUhDUFJ5WG1ZcjNiVDBCN0xQa0ZWOW9hRXN4ZUV0azhIeDg3clB6Y1ByTEZKS0FBNVpuU0F0SU5WaTFiRUItbVRNQ2trU19DUDVTdVlZanhOakFtV21KbUR4VHcyTDRWU2IyNDRhbTJIZFNyU1JQQUJZUzhhZEFqYmRnc292ejFlcGFoNFFjZ2lnVUtYZHBJZUNGSzVjTlZsbUlwWkxhaDQzMHlpV08?oc=5</link>
+<guid isPermaLink="false">953716646f4982d78b57a759c77c11ec292f21bb60b9f38fc9c968c321d198cc</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 05:24:41 +0000</pubDate>
+<description>Standing in the Gap: The Legacy of the Birmingham Business Resource Center The Birmingham Times</description>
+</item>
+<item>
+<title>UA Business Spotlight: Flower Galaxy - Upper Arlington, OH (.gov)</title>
+<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HRFBSV0swMkEyYUNXS3ppSThxTG5fZ3BiWnVXdDI0N2FpSzUxSjczaGZZNFdNcjE4Z1V4NDhDa0RLYnJ2Ry1CTGRlVXZjZ2lic0Q3Y0FWRFNOQ2VsLWhRUmZXeDhfd1Fi?oc=5</link>
+<guid isPermaLink="false">4dcf42fbe34e70b0c1e5b5892360d55dd39b35fa894b5de62ba967424da0bc61</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 05:07:21 +0000</pubDate>
+<description>UA Business Spotlight: Flower Galaxy Upper Arlington, OH (.gov)</description>
+</item>
+<item>
+<title>North Texas business owner accused of offering $40,000 bribe to Dallas official for Love Field contract - WFAA</title>
+<link>https://news.google.com/rss/articles/CBMijwJBVV95cUxPSklWSTViakNoNldGQlZpRmpyRGdoeFZXNWdmbzdiT2VwZWNkRkM0RDcwWkhNZ21OVnF1ZEJ2dkJRbmJ1elpjQ3d1VC03WVlHaGdRbzY1MVVMTWd3SUtFejZpVFlFcDlyTzNrUVdDTDladE12R251aHVlY0RJREhUM29TTF9JVl9FSWxPS2RMZDVtY3RHeFBmVjd5b0llYXhva1pVXzQxLURMclgteUhjcVRRMS1KMGRac0FEN0owZ2Iwel9vSU5GT244aHd5LWR1bnpTaXpGZk5uV1RBejFXZy13UUJqT3dqUUVBZFYzN0RLSFBxcWEwQXJfS2lILVlhQ08wNDBEQVFrRHZMT0Rv?oc=5</link>
+<guid isPermaLink="false">21d436d6d803e34b4c4cbf7d0c1090aed99fec6705ee7444f3e51122f04bf35d</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 05:06:03 +0000</pubDate>
+<description>North Texas business owner accused of offering $40,000 bribe to Dallas official for Love Field contract WFAA</description>
+</item>
+<item>
+<title>Confessions: AI drove my SEO agency out of business, now I’m a pharmacist - Digiday</title>
+<link>https://news.google.com/rss/articles/CBMiowFBVV95cUxONEhqX0doSU5KTXdTNzdEdEswLU5hTFliZm1IWWpnWDl6Vk5kVThJQjdfZ09hemdwd2drX0VGMWlJREo0NmVJakE4cXdQME9LanVUZVp1V3hadEltXzhWWElqRHB1WnBIV1B2SG1yUTNLeGt6NHdERHUxal82a1FGZW9FRFUxUnlfYV9Pa01aNHRtSWdxSlZpUnQ2dFRFUXg3eTkw?oc=5</link>
+<guid isPermaLink="false">63191f4d82c113dfb98ee25600ff864cc08a2943f316f123e536a1bd16edfd45</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 05:05:17 +0000</pubDate>
+<description>Confessions: AI drove my SEO agency out of business, now I’m a pharmacist Digiday</description>
+</item>
+<item>
+<title>The business of university mascots - FAU University Press</title>
+<link>https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZQk41RUwyRHg4b08tTWZFdERjWGpuOGh3MjlRUjBoVHlzM3BHTjE4cmM0ZXcxSDBRTFRKODFsLWVoamx2dzc1UTA0SE5RMk5mYWQ0SC1ob0ppNHl6YmpTTW1sR3JTME8zZkRNV2lqMDVlTk5uMjNhR3kzOHo?oc=5</link>
+<guid isPermaLink="false">42f44573dd61d6aca8d26765ab11b8ff24826aa4f9fd58e64cf990574be9d235</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 04:36:34 +0000</pubDate>
+<description>The business of university mascots FAU University Press</description>
+</item>
+<item>
+<title>Local businesses weigh in on construction, city support and tariffs - The Michigan Daily</title>
+<link>https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGhoNTZsdWZkMzB2bm1iNWpyVGJXTjJqbFo1bWo1YnlJWHNiNk1LNXFsa1RsQ1YyY2dTMmhNb1FfNGt6NGdJZEpwazcwTXhueDViZ2J2NHBjYkM2Tmw2TjgxM0JLRTV0MUYzTmxndUhXMmZCdjljTmlTaW1ibzh6NFR0YU1rcFRVYnpJY3VfTUQ3dzRHeVExMkVsQ0pWYTJaUTZ2ZmF6eHhfaWh1Z3dyU0d4bTU1Zldfc3RucFRQeHp3c0w4MzhXSHRLcjF5ckYtRVNpVjRYcF9RNC1DRU5hcFlCWldjLWs?oc=5</link>
+<guid isPermaLink="false">39ae7cae22db82aaf5f812a232d85617e7bd9060a3f47c210ff35d02233fd729</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 04:11:28 +0000</pubDate>
+<description>Local businesses weigh in on construction, city support and tariffs The Michigan Daily</description>
+</item>
+<item>
+<title>‘Business Builds’ $1M Grants Go to Methuen, Amesbury and Andover Projects - WHAV</title>
+<link>https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjB2Znp0clRjNXFVNTJWSXQtYzl6Y0YxNUV1ZXZVc3kyT3JWU3BWcExxYkVNdkNBbEpGa2tpSllnMHVBM3BYSUs4X0JYWkNvRjhwUEN0M2o0Z3luZEZteEZ0Q1NoQXd3WUs5emJBNnhQaThCS0l3dTkydGZhSkpwd081eTQ2MzBzWkxQQUtFWlpmMThEaElENi1XU0kwUHc?oc=5</link>
+<guid isPermaLink="false">ad5bf5ac55701c3514520c8630817aa4696fe2a40d127805c33ebf2421e062ad</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 04:00:31 +0000</pubDate>
+<description>‘Business Builds’ $1M Grants Go to Methuen, Amesbury and Andover Projects WHAV</description>
+</item>
+<item>
+<title>'The business cannot survive like this': South Seattle restaurateur pleads for help after burglary - KING5.com</title>
+<link>https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbXV5MktkVzBsdURlWkFOU0tOUzNtTHlDN3Jyb1p1X0tMQkJfRlc1TlU2ZzlYNGxRc1VESmphcks0S1pDZURmWEY4Yjgyam95eG5JdWFhcFdoNzJGN0p6TENjaHpMc0NLaHBNOFBNZnVZRXdmeEVicFo0UnNZa0xzLTEzQlNHYXg0QktmWU1wSUV2VHEzLWNhQi04VUVHRGR5ZVExNGpUWF96RFl6OUhsM2d2WFd6cGJ2MzJtVFJrZm0xa1dvaG43OVZETFBEdi04R2dXUjVXeEFlcUdTQVp2RXJiVkVrMkFPT2Mzb3BwUQ?oc=5</link>
+<guid isPermaLink="false">e9b7ac64df19453901afe11ab534679de664c7458b995883875657e8b95e0deb</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 03:13:00 +0000</pubDate>
+<description>'The business cannot survive like this': South Seattle restaurateur pleads for help after burglary KING5.com</description>
+</item>
+<item>
+<title>High Point business owners using holiday shopping season to draw more people to historic Washington Street - FOX8 WGHP</title>
+<link>https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR1Rjc0xsRVgyWE1ZOHBLMF85RUwyLXhxQTRwVnh4WHRsWFFkTm44MHhTVXJxbUVHdU9sZW5GQlotUlY3TF9DeXpUTE84ZjJ1UkozU012UVpLQTVmalZjNzdrRlMxUUdqZHBRaU80bERRZlNnODBZUFJRbkJySzBMa1dZdVRlUEhZUDZLTUVCd09pcFdDdmgybmZlellMZktEZm9nODZGd0JhU3oyeFFDQ3ZCcHNRcDFOZDhmZlEtRWpwcXNOc2luaWpOV0FIWnM5N2c5d3NhSjR5eV9FVVFsZ2lTamJKYXF5X0tyZ1Zn0gHzAUFVX3lxTE5XVWFtRDU0WGdZaUwzbWtvbi1rWFZKWXM5dmxnSkp6SUhKejJpZHZrN283V1J0ZlJSVkR6OXhadGdpcm83aWNmWTN5WW8tQ1c4dHhyalVlUS1BT1lkMVlYS05GcnJJMzFJVzhDYWNPTW11MVBDMkxkQTBiNW9fdVkwS2Z3TkFiZDZUZElQckpYM0hieXhhTnRSREVsS2RxandZTGg3Yk5QeEhfZ1kteHRWb19DeW05YzIzcmZfNzJkVTdoZ0JMSjBJWml5dkNLWExpcjc1R0JnaGhmRVlkVW1wRTNSZXhvQ0hkbkdTLUk3bGZWcw?oc=5</link>
+<guid isPermaLink="false">d469a9f4f539e0c32bef46222187a9e9bbdc07dba90f6ce7aa1c5d39de591579</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 03:04:49 +0000</pubDate>
+<description>High Point business owners using holiday shopping season to draw more people to historic Washington Street FOX8 WGHP</description>
+</item>
+<item>
+<title>Old Fourth Ward's changing landscape: Atlanta business owners reflect on 30 years of growth, change - 11Alive.com</title>
+<link>https://news.google.com/rss/articles/CBMikAJBVV95cUxQMVdERnBkUWRtTWFfWFhEaVNweTJ0SDA4V0s0MHVTZzlpcDN6WTB1UTBhdEhUb3o2T3FaUEN4Tl9hdzZzdHdtQzJfVEcwc0F3NXpJNk5Zc2EtZW5CcU9KcTJUZmI5c25jb3MyODk3TjFpOWtjY3BOdl9VV19XZ3M1NU52cDcweTc4dUxKUGMyMVA0ekp0S09rTVE5MTBiT2lGY2dCeTJGNW5iNUFnWFJyYlF6RnZJM1FHODhVcXg3VWQ3MllVM2pfYXpoYXNiLUs1aUM3ZmF2aUhreVJaOUc0X3FWQ0dwcHZMbXQ5eV9XMW5DMERhMEtmWm9SNEdvakt3YnFPaHZWNGw2WmNxdEJWdw?oc=5</link>
+<guid isPermaLink="false">9d87d9380291e48152859d127aa56421011ce0c36b50fa305f80ba15ca991dba</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 02:59:00 +0000</pubDate>
+<description>Old Fourth Ward's changing landscape: Atlanta business owners reflect on 30 years of growth, change 11Alive.com</description>
+</item>
+<item>
+<title>Isotopes 'business as usual' during MLB lockout - Albuquerque Journal</title>
+<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNZE53X1cxMGhsb1E0TlM3cDA2NGFFTWZXdDhkWGR1c1hyZm5XR0hQdjhyY1RYNVVodmNfNWhnaWZKZDFDZ2ZOOE81aFhPOU5xUG9Ub0xLLWdCeDlRczBnQUc1T2R5Nll1VHBCUDN1ajFnMEs4TmxCT1BqcDhjSnZBM0pmV3FLMmRoQ25lWkp1elA?oc=5</link>
+<guid isPermaLink="false">d0fb7ff2fc73b5c046c92b988f9c5d2bf5b4a905367d40736ece1a08a4531f4d</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 02:36:00 +0000</pubDate>
+<description>Isotopes 'business as usual' during MLB lockout Albuquerque Journal</description>
+</item>
+<item>
+<title>One Harlan County awards over $65,000 to 22 local businesses - Harlan Enterprise</title>
+<link>https://news.google.com/rss/articles/CBMiogFBVV95cUxOdXFVbUpmdi1ydTg0UzdNcjhmVDNBc2E2eWk1MURiODQ4ZXB4NkZfM0JlZlJjdVp4RTkzMU9JVTBFbEtYOV9XbjdPakF4MnpmOGtNTHp4NjNEZnhrbm13NlUzRm44N3BKTU5MYXJ3eVJXRktUQm9kSGhPekU5NVUwdU5IOVluQ3ZSampBc1E4U3VkdXY4bk5WMXVXeWFwTnlnbkE?oc=5</link>
+<guid isPermaLink="false">b393465de417c3982519638e4b69ce34ec6116f3ce011104a59cd9013f286f83</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 02:33:50 +0000</pubDate>
+<description>One Harlan County awards over $65,000 to 22 local businesses Harlan Enterprise</description>
+</item>
+<item>
+<title>I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?</title>
+<link>https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">56fd7cea18d128bd93527a2c50f630271626ddbf167ef481e7f524bb8eb9ff34</guid>
 <source>MarketWatch</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:10:00 +0000</pubDate>
-<description>The S&amp;P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.</description>
-<enclosure url="https://images.mktw.net/im-02763550" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-02763550" medium="image"/>
+<pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
+<description>“This is a luxury problem, I know, but I don’t want to blow this opportunity.”</description>
+<enclosure url="https://images.mktw.net/im-75736016" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-75736016" medium="image"/>
+</item>
+<item>
+<title>Report: Small business owner optimism drops in November - Tri-Cities Area Journal of Business</title>
+<link>https://news.google.com/rss/articles/CBMiowFBVV95cUxQMmU0Q2xoeXdlUWwyM0lBVXgwRjQxVUItM3ZYRmMzRHdkZlJOZFR6QlFBQnJ6S1JqS19FejhYcUpraXMwbFBLNjFhT04tQThHcFNCZjkzU2R0NlJsckpkT0dGc0MwcmxtTjBDS2QtaUtTa1luV3pKaTdUdWpydVJCdEp3azE4aGZIWGlCTkRJM2NJblhnTHBNbE5IUm9oUXlYRmZB?oc=5</link>
+<guid isPermaLink="false">b5b58b8a44eaeb45585e64c174f4c457796d35bce2c1015f16f76a146a0f23bb</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
+<description>Report: Small business owner optimism drops in November Tri-Cities Area Journal of Business</description>
+</item>
+<item>
+<title>GVSU, JC expand transfer pathway for business students - Jackson College</title>
+<link>https://news.google.com/rss/articles/CBMiggFBVV95cUxPZi1qRVRpeFV6dm1oQjZnRk80eHFrVUstVU9reS04NjRYZlFjM1p5bGtLbndLZlJQSV9GSkdCS1BwVHoyRkNROW9nYUxXSjJzNC1pQUV1aWVCTzRUX1RHUGZVcWpvdGxuNUFlNDFyZm5wZjFjT2dNQnRKSzBLM0tYNXFB?oc=5</link>
+<guid isPermaLink="false">be465a291fe58f231f3431332af1a896aaff3eeaa86cac92930e023ac6d7bc87</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 01:52:05 +0000</pubDate>
+<description>GVSU, JC expand transfer pathway for business students Jackson College</description>
+</item>
+<item>
+<title>I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?</title>
+<link>https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">45221d4ea7fe25e483549d6007fd9b633856ec58b4016e87048c853fb9e3b49d</guid>
+<source>MarketWatch</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 01:45:00 +0000</pubDate>
+<description>“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”</description>
+<enclosure url="https://images.mktw.net/im-31998422" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-31998422" medium="image"/>
+</item>
+<item>
+<title>Monterey business owner arrested on sexual battery charge, police say - KSBW</title>
+<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNSUJVNTFXTWYzM3EwM2gyZ3dBU2JCUzhHTFFsYzZzeTFWck40RndpeEtrU0Y3eVhaanEzX1RDSV92OGJWV0UzUVlSXy1XLUhPT0FwMjlXOWlVTG5PZ2YyczZPMEZ3cEhneFNOZFo4MkZVZ2M2aUpubS1RemMtcno4ZjdnSV9pVnU5MTloNA?oc=5</link>
+<guid isPermaLink="false">25af20a6317c3b3f5f2ab9cedf5dc37150f3513116ce44d2c8a0d75abbeb2ee2</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 01:18:00 +0000</pubDate>
+<description>Monterey business owner arrested on sexual battery charge, police say KSBW</description>
+</item>
+<item>
+<title>Herrin’s Baldwin Piano and Organ Center to close after decades in business - KFVS12</title>
+<link>https://news.google.com/rss/articles/CBMinwFBVV95cUxQZzJpX0dZN0xpWnR6WUpNdS1ERDl4QU5Ncl9ZNzNPUDdxRFkyekVZQkl3Y0ltbzhqWUMwejBrM1lIRmpuVzhVTEhNZllPNlNGc0VZSUJjbTBQRUFoNW5aRGhXRV9qY0RlQmV3V2ZtdzJmMkF1NHB6VXNrMlF6SFRuZFl3OERYcFBhNkF2RkNacVlHVTVWUWhjVWFpa0dZck3SAbMBQVVfeXFMT2NuMUlOeXNLSVBKakdUdW05dnpOT1lKdHJWd0RienVHb0xtOV9GcGsyMHptWURnODJ6dEFuLWtpd0E0dHJBRUNnZnZDdHZlRDE4V2hKdW1lOGRmc3dRVlg1LXdXWHE0eElaZmRYNUZOMlJRcnUtOGJldjZGUU1xTzROUnZEcE5rUG9ubW5idS1iVUEyMWc3RlFLMjFjYXl3UnZsTGFUM1M4bWNNS3dQUnY5aW8?oc=5</link>
+<guid isPermaLink="false">3c0b37a0e2bd7568313b5658b090da7d791f80585baa421b6f55483beb4f03e7</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 01:15:00 +0000</pubDate>
+<description>Herrin’s Baldwin Piano and Organ Center to close after decades in business KFVS12</description>
+</item>
+<item>
+<title>Magic lays off a third of staff and rejects a $10 billion valuation in a major AI safety pivot - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHU5cHFiWDJkTzN6X0kya1pNWW1fMUtNenF3ZFgwa196TVlzUVA0OWVreXhjRVF2UTlVZlpYelYxSjdaTHZRMURwWFdPVnJETGk3R09yNUdQWWVmQ284blkwdlVNSWgyWTQtYUNOeWtaR0FIdlRFUEdwV2JCMDNLQzVR?oc=5</link>
+<guid isPermaLink="false">629b7dadfa23c0851ce722ab6ec7b30282186263c808705a6e1339db9617fe70</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 01:12:00 +0000</pubDate>
+<description>Magic lays off a third of staff and rejects a $10 billion valuation in a major AI safety pivot Business Insider</description>
+</item>
+<item>
+<title>Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q</title>
+<link>https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">790b90ca16dbb5573e79926bebef5142729a57628dc39a60c7dab170264036c8</guid>
+<source>MarketWatch</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 01:05:00 +0000</pubDate>
+<description>Nvidia was able to get the much-anticipated filing out by its extended deadline.</description>
+<enclosure url="https://images.mktw.net/im-57494051" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-57494051" medium="image"/>
+</item>
+<item>
+<title>Exclusive: Sanitation business sparks outcry in Randall County neighborhood - KVII</title>
+<link>https://news.google.com/rss/articles/CBMinAJBVV95cUxQM3p3OGt6dDdkSDE1cFRaVTE1Nnd3OWNKbEk3S2VYOUVkdFUybVJ4aGdacmJCV01UQ3FwSmNxYUE0dndVTFlxdXJjWlo2VHQtZFE0eEZTRS1jY0JQZC1qQWZNUWZSVVh1eTc5ODFYNVRHcmJfUDBsZ2hyRmpkcGthOEhJLXZ5Wm1Ya3RwU2Z2MjlreExWODV4VjNXMXdBdHRZaFU4SE0xOTNKX194N202bkFDWjdCQlFjRUo1M3BWa0RUSWVSNFkzWlctM19MUWRxdkFSUzJ5UjZXdUtNaWxValVVSk4wX09vMk1xZ3lHaUFTSVF2V1JIQTdRUm93cG8xcm1qeFJONUZDVHdLT21TODd2WWg0UzUwSUhGTA?oc=5</link>
+<guid isPermaLink="false">cf144206a075f2371d9f02ee65c6bca18ae705b2a880396f61d48cab6cc874db</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 01:03:08 +0000</pubDate>
+<description>Exclusive: Sanitation business sparks outcry in Randall County neighborhood KVII</description>
+</item>
+<item>
+<title>From classroom to CEO: Oakland High School senior builds award-winning business - Rutherford County Schools</title>
+<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yRlFBb2F4SUFpX2FDcUJmZDRDNUlqV1c1c3F3UEFBaDF1aWRTWGlUQU5RWkxWb1RhNUtGckdjbUVvTzRwU3N4RjRlaXNTQS1RNUtZ?oc=5</link>
+<guid isPermaLink="false">91473f96bdd351237564001e9de6ab0d7d84691f80a896e6a88f80cf222bccc5</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 01:00:30 +0000</pubDate>
+<description>From classroom to CEO: Oakland High School senior builds award-winning business Rutherford County Schools</description>
+</item>
+<item>
+<title>Business as usual at Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat - SiliconANGLE</title>
+<link>https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUklWVlkxekp5eF9hYzB3Mm5uSU42NjRJNFh4ODNrVWVNcFl6Z0JORndCdzJSY1M2cnNmN0Q2V3FreUJBcjBxR0c1RjNXTjdnSnBCZjA5RXU5X0NYUTg5SkFnQlhUWEZfZUxtMTNhVGNNZ3VaMC1PRXZSdklfZm1PSUxGdDRJSXR6MGhOZkloQTBPR0huSWdzQXA5bUdOaG1YTkVfdWxUZ08wak44dm91QUdHeGFKX3hiMGxyV2hZTlI4REdBajQyVnhZdUxRSTNnRW1sVjk4RQ?oc=5</link>
+<guid isPermaLink="false">85240c4c5439a18104095cdb4378b6ddc56f64c8bbcf956562620300780dacf5</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:40:00 +0000</pubDate>
+<description>Business as usual at Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat SiliconANGLE</description>
+</item>
+<item>
+<title>Nvidia just issued a slew of new warnings about problems with its business - TechCrunch</title>
+<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjJtN2dQalFYYkNNaEdwdURvcWxkcmVyaXM3eWZtTDNMalBrVk5ldXpaWG1pZTdKa3F2cl9wQVRqTjFjYTM2c3oweW9fcDBfZU52YkxYUWYzU1N6bEJWVm9kUnI1eWZPVlNZZDZIdlRyT1VUeVZvaWVhUWNzYlJEdnFncV9RQkhHaWVlODlLclJoUVNTcmxGMFh2OGZwZWRiTVJmX2xEX2pYRUttNnc?oc=5</link>
+<guid isPermaLink="false">435ecec49350f6916621d4a7856aadd2c5a9ea41d82a4b75aa8812e826a5a791</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:38:14 +0000</pubDate>
+<description>Nvidia just issued a slew of new warnings about problems with its business TechCrunch</description>
+</item>
+<item>
+<title>Gulf Coast business owners prepare as federal ban on hemp-derived THC products takes effect Dec. 11 - WLOX</title>
+<link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLU1zaW1rTGJBdjVYVTJfM1JqUDZDN3U0QjFieC04WjhoTmVjclRhVnBnbV9kbTU1TUFqT0xaaFRYeWQwTy1xYlZXTl9yQ0tiRXRHM0gycERqaV85SUQxbnFmOEhfQW5kWWpRYnNWSFZUSmFrZFVEdjVHVm05T2lmVG10ZXZHNTVMV3IxTldBaF9zNVo1UUQtWTNKaXhwRzNwUlY2c2NBbk5KNmlYYkpXb3lJUWYybkRBVk5zbXFTLVMteXPSAdcBQVVfeXFMTWxreW4tQ1hxQVdrcnlwUmpLZG5IVzBwYWsyd3VZaGVVcE5EeWpmcHJ3YlUxd1Vqc0dDQXo4YmhZWXd4V0RfMXNfVmZGQzRMTUwxQWJxOFdKS0tHd2c3bW1vekVrbXFhaWVBN3ZNdmtmd2lDQ3Zua3NkZ0Z5MU5nUnROUUZHZVBZTi1Ba2FJZ2d5anZiZnNOSjFNYXh6blFrLWtKNFljbzZxdWhGSlJfb0tuVl8tQktrMk9BWjJSMFhyd29fRGpnODlPNWkyWWstenpra3I1VDA?oc=5</link>
+<guid isPermaLink="false">d56b8dbc553e408a3716c7d088f40158619e81691f902566f4d7f259c7f9b7d4</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:36:00 +0000</pubDate>
+<description>Gulf Coast business owners prepare as federal ban on hemp-derived THC products takes effect Dec. 11 WLOX</description>
+</item>
+<item>
+<title>Beauty business owner indicted, associated with two alleged 'imposter' injectors - ABC15 Arizona</title>
+<link>https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2lNT1pZa29rcnZ0NFphRU5oVC1rNmVzRXZNUWdHX1NJWklNUlEtY3V4ZTktLS12SnZ2VFFGenJ6dHBscnV5WTI1TXlKTUc2QWZiZjVKVGp0WmpZYVR3MHFjT3duU294MlpFdG5FeHZtanlvMElrVnd2MHZSSWpKZXduOE5ibDQxb2tLaTdDeUtudF9Wak0xel8xYnFuY1FHSENiaFJnaFdsR1otNGpjTlF0UXNLMmNraDU5c1docThzRUd1TEFUUmpB?oc=5</link>
+<guid isPermaLink="false">5a77996decce1a29809581531f972de82be355f7b0e293631152f7d78164a282</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:16:00 +0000</pubDate>
+<description>Beauty business owner indicted, associated with two alleged 'imposter' injectors ABC15 Arizona</description>
+</item>
+<item>
+<title>Nvidia dodged one crisis and exposed a potentially bigger one to its global business - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2NGR1dYbTQ1OWhtZnBrdWZsb3dUSzJZN3FoQTdBQWdFVnVkVnZoTW94MkFSWHEtbVFJTHBWaEtfVjdXMzJVVFAxQS0wSzlpRzQtcGNQb3dLWTR3UjU4c19HZ3RmVHktYVpnM2FDYnFxSDY5bXNNaDFvQk5CRm1wMEt5ZUdqbEd3TC1kYWhlUDlzZ3ZiUm1TSllRVQ?oc=5</link>
+<guid isPermaLink="false">2afec6ee0f1648a10c6ca752a12d63336e25bb406cfd20c441612cd9d50f8c25</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:13:00 +0000</pubDate>
+<description>Nvidia dodged one crisis and exposed a potentially bigger one to its global business Business Insider</description>
+</item>
+<item>
+<title>Levy’s Clothier in Nashville to close after 171 years - WSMV</title>
+<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOdC12QUxGSkRyOEx4a3g0RkZMQXZPMm1JamdyTE1yT09TbWlWX2RMVk1odHctU1FubWNneE9TWFZ6dnJ3QXlrZElnMDNFWTN5cC1vU2VjTjBlZTJsYmt5MFRZVUcyTjA0Si1wUFNMaFY1RHVZaktlVk92UllmaWlnaC15RWlydw?oc=5</link>
+<guid isPermaLink="false">a4a4c43e03d588ae9512026e3830a088ba1dc6ba77f3f9e427a5173845109a87</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:08:00 +0000</pubDate>
+<description>Levy’s Clothier in Nashville to close after 171 years WSMV</description>
+</item>
+<item>
+<title>Hot Springs business owner offers $5,000 reward in search for missing Linda Beall - KARK</title>
+<link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdWVMNVphOG9ISTRUVTFlTGQ0N2ZMbi1wTW5lQWVGdE9CWjE1YmUzOVJJemRWQU5xUHVZdkJrTmRSbGswUW9RdTBZVEFwWkdZTjNBZUFBdXFpdERuTUVmUDJlTHg1RV9tN0E1MFpYMzlfeVN0WkFYOEZZbURSd0NwdlY0RDRlQjJNWGp2bGppNnM3al92YzhoNGtoNzFyRUJCaDdwOVdRMUlqeklqSTFxMUVuRGlKaTFM?oc=5</link>
+<guid isPermaLink="false">67a0cc27ce798a381ee0ba860ec93551e12afeb53f07f2c022792b4bfbdcf7f9</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:04:01 +0000</pubDate>
+<description>Hot Springs business owner offers $5,000 reward in search for missing Linda Beall KARK</description>
+</item>
+<item>
+<title>Colette Kress earned the equivalent of $77,000 per hour for her 11 days as interim Nvidia CEO - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGdiMXVFZm5UWjM4bGlvRl9hb2pVVldMa3R0SDJwU3lCT3ZBV2M1WGZKWk00RVctWTB3XzVOWEM2WmktLUludXNnZ0Etckk4Vy12VFZiMmpBbEJUbUR1bl95RDd0c3VaWmY1OFRRSFIzUFZtMTlodzhpN1M3TGUweTFJNW5EcGZvZVVUa3QyMTJrMHlTYjBlcDZoN0V5MmhQWU5pZDl3aw?oc=5</link>
+<guid isPermaLink="false">47161d94843af2d1790d633433c81ea57425da452dc02cf0e853cd8ed7a61d89</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:04:00 +0000</pubDate>
+<description>Colette Kress earned the equivalent of $77,000 per hour for her 11 days as interim Nvidia CEO Business Insider</description>
+</item>
+<item>
+<title>More teetotallers, more trade wars - the woes facing California's wine industry</title>
+<link>https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">5f73c6b047d92b6d578288d3982e4f8685b7dc813d76f7dca56e4bb0c327bc62</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:00:10 +0000</pubDate>
+<description>Sales of the state's wines have been falling, but dynamic smaller producers are still growing.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f60/live/8a4c1b50-f2d7-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f60/live/8a4c1b50-f2d7-11f1-99a1-253766e7ad8b.jpg" medium="image"/>
+</item>
+<item>
+<title>Business value and disruption from AI - McKinsey &amp; Company</title>
+<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPbV8wNzNJNnFfSmVzU2RHcFZ6NWxBcFpyYVdHMTllT2luT2ExR1BpTlpLRDFFYzMzY01Od3I1VHBYNGpOM1JaUzh1cUg3VExqcXRfTnl2T003OEZadTJfMTJDSHJBRVpTLVBhem56cUZVR1RQWkVPelpjM0tDMmlBdThnNE1Jdw?oc=5</link>
+<guid isPermaLink="false">52f9753a5a3c9255351fc954e39bafaf5298ba57e03eaddebde63347a9431d7e</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>Business value and disruption from AI McKinsey &amp; Company</description>
+</item>
+<item>
+<title>Loans, insurance tips as Central Florida businesses navigate flood recovery - Spectrum News 13</title>
+<link>https://news.google.com/rss/articles/CBMingFBVV95cUxPLThqVXROajkzemxWMDA2OU1YTDJ1NWk2QnR5RkxNTnFUQ2dlcFo2UjZ3VWEyd1BMTDRUNWZoWE1CMU52VEs5Z3F4cEVETXNSQ1NKNHVVZmRlazY2NF9EcWYtcUNLckFJZ2hwc0Z0R3EyVTVOVVJuU0s4ajdMOV9uSno5VDdIeWluZzVDTkdyTjdWWGxLQXhXeTE2ZGd1UQ?oc=5</link>
+<guid isPermaLink="false">50ffe85c137e30cea24af48d44004a9aa759212675a9307eb64d765a2831dde8</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 23:56:00 +0000</pubDate>
+<description>Loans, insurance tips as Central Florida businesses navigate flood recovery Spectrum News 13</description>
+</item>
+<item>
+<title>Holiday Gifts For Musicians And The $8 Billion Business Of Making Music - Forbes</title>
+<link>https://news.google.com/rss/articles/CBMixAFBVV95cUxQSXpnb241VjJLbDk5VTFPRFMxWWJRZG9aWDY1ZGgyclg3UWJrdE1SbGkzcTNscWpuekFQV1RSV2IwU3QxdmItdWdqMUItVnA2eGpvWWxxMnpRb0Mtd0hQYVFmSUlfZV9tQXJnVkRuWXVWSE15TjhJdTdKSEF3WXp0dUVJbHZkZDg0Sk5jT19nSUJaWmpNbS1zMGJCOVFzaFAxLXhMOUVSSTBaR3c5V1hVMW9NYWFPWW5MMzNBX19BT1EzbTI3?oc=5</link>
+<guid isPermaLink="false">bbf48a3a106ed65d0468f1f28c142364965668937380c9a185a4e6d15d04558a</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 23:44:06 +0000</pubDate>
+<description>Holiday Gifts For Musicians And The $8 Billion Business Of Making Music Forbes</description>
+</item>
+<item>
+<title>'Let's get our downtown back': MU president, business leaders privately push to oust downtown businesses - Columbia Missourian</title>
+<link>https://news.google.com/rss/articles/CBMioAJBVV95cUxNd3Z0eGVOQ1R0VFFEN0MzR1J5S3lhZ3lsUGI2NTJSTWdDTksyNnduZFEzeGNlQ2drdjJXejQxTF9OSDZhNzZFTDFlS01zbnZpMlcwSUwxZG1rVTJqSnA2OUc1ME93RG1oejA0YkN2U0RQdmI3YlRqb2pFbjl5RUlaY0lHRHhsWkI3QkJCdDZJamF1VkZRZmg2R1lfaExmYTBKdHBOX3lGd1N1NUZVN1M4dXdoRFc3SnpXUEZIRHBUbTJ5QjJfWTlHRExuckI4UmFVUmphV1NVbVZvbDJKb2kwZ1haZXBWTzBFRWlvVGpRTGpNVjBlV2FQeFVvTG96T0NBeHM0N3B2VGZ3MTFOaHo0WnpHU25ENVhNVmlSRUJ5dDA?oc=5</link>
+<guid isPermaLink="false">0ac41db8ac9d3f63bcd7f83067efbc3c844223588277b74b98c4a1330aab1b2e</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 23:30:00 +0000</pubDate>
+<description>'Let's get our downtown back': MU president, business leaders privately push to oust downtown businesses Columbia Missourian</description>
+</item>
+<item>
+<title>House passes bill to ban Chinese vehicles in the U.S. through at least 2042</title>
+<link>https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html</link>
+<guid isPermaLink="false">45194ce6ad99f912817e4f8d5866450d6509ba097d29f9773c82665b1756c71d</guid>
+<source>CNBC Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 23:24:09 +0000</pubDate>
+<description>Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.</description>
+</item>
+<item>
+<title>Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’</title>
+<link>https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories</link>
+<guid isPermaLink="false">55e90c9430163055635626872f681193e9ed688acdf7ec3e7dc72e12fc8edb6b</guid>
+<source>MarketWatch</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 23:24:00 +0000</pubDate>
+<description>Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.</description>
+<enclosure url="https://images.mktw.net/im-73509334" type="image/jpeg"/>
+<media:content url="https://images.mktw.net/im-73509334" medium="image"/>
+</item>
+<item>
+<title>Lansing regional business roundtables gather for year-end discussion - WILX</title>
+<link>https://news.google.com/rss/articles/CBMingFBVV95cUxPUXdVMzBrTC14SHlKbDl5cVFjT2VRM1NMbXp4WWltalpPSGhDM0h6c0FyOE94ZHRWXzd6TEJTWFJBTUN6d01TbEVWZk5PdG9nd21Pd05OTzNtTnB6aWwwaHF0eW9Lbm1jOVduTGF5NFhCX2c4U21pdXF6OFF2cGlaYTMzSTFHX0FFeTdEMUFXSG5wdHpHeWkwVFNGaXk5Z9IBsgFBVV95cUxNVWlDeXRvS2h3UXhaZk5yUi1Kc2wzVmEwVHBkYi1vVUpEN2xXbExNSlJya0Vrel9JVGNHUWdOTXEzVEl4WlFiX3UyMmxWR1BmcVZ0SG9aVGNzc2Y4RlZKbWNoQ1BudEtvX3NoUElHMFllc1hldGlkTzVZQnN1VGlWZGQ2d0hxNkpNVktJRnVjU3hPaGl6Z2ZXN3VrVFVPcnJoeGdLVzBaSm5kdG9qT1BVMVhn?oc=5</link>
+<guid isPermaLink="false">20ed16b86ceeb0b8bfca90f2b629ef5e200dc076f48c949fc2595eda74b1df99</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 23:17:00 +0000</pubDate>
+<description>Lansing regional business roundtables gather for year-end discussion WILX</description>
+</item>
+<item>
+<title>‘This was my best friend’: Small business closing after former employee stole thousands of dollars - WWNY</title>
+<link>https://news.google.com/rss/articles/CBMixgFBVV95cUxOYzhra2NyZ1B1d2pEMW5ON2V5T2hqb3p0eE5VOVVjb0hISWhwM3dJLWd5bGFXa01yc0pkTWVRMGlYYlNTVUJzdzEyR29RLVRFVi1OeEV4TEhFNVNZaEVmYzVtOVQ3aWJ2SEw2YXlXQzNaQlVlbVRvQ2cxUUlNcXFGNEVPWmMwQjJmME91d0c0NnBydDMwNGZRQkdKanJHcTlTUXg1dmZaV3dkbDFtek9mMklzSnNGNFM3VlZzVVVBZGtjTGRueXfSAdoBQVVfeXFMTmY0UXhUMEJPTzIyWEtKcjF5Wjl6WnFBWTdWcy1vZ1ktQUFXS2F5Z3RqMkZUZ0dSZVMzSkFaQTBsZnl5WWNvenRmd05DNUViMEtDQ1V6NUlHQVZOSkVaMWRNdEJiN0pQVzZwOGFOTm8ycEJKRmpEa0M3VnVPMFBRdUxYc0FYWVhYQzI4eWF3dE9YQWRrQlNrbDZIcUlGRDBiQkViRGxIV0hqRnpldy10cXJ2b3gwckt0Y28zYVVESVlJZENzbEU4bGtTVnR0azI5QWRiSnFzMnpWUVE?oc=5</link>
+<guid isPermaLink="false">b609ab04f42235d33bdb627db5c030a5653321acddc84c5463fa60080b9f5a7a</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 22:57:00 +0000</pubDate>
+<description>‘This was my best friend’: Small business closing after former employee stole thousands of dollars WWNY</description>
+</item>
+<item>
+<title>Developing: Tea business raided by DEA - Dakota News Now</title>
+<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxQOXoydXVhMkFQbGlVVkFuV3ExREN6eE9jX0szZENiZ2otOXU5ZkdtUVpHVUttS2FvdkFfTlpiNUczTG90NE12SXF1elR5Q01OYUI4U3dSV1B0VVUtSzRFSFRtX2hKTVpCc2NxaWhmdzRVcVRUeUlyd3lNanlzWTlIVnB6NlNsQdIBmgFBVV95cUxPZVhLeS1fMk5hYnlFQXVDZlRvdlJmbWNYTUQwU0xPSk5TOGhPLTRWLV9IR0JJRmtPVjVYcVE0OWdaRUJmelR1cmpvbVdhQWQ1SGUwUzN3UmtkT3lLeG85Rk1EclY0Q0x2d2VJUENVY3JFUTBqSHFGSUVlektjNHFVQ0ZTSGd4WWZ2VmlRcDZ5QW5RaDVaWThLNWx3?oc=5</link>
+<guid isPermaLink="false">85843722a3160b556f25f7dfb9f973d88e85e900f4a1a710314af62e3f4fe0c4</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 22:47:00 +0000</pubDate>
+<description>Developing: Tea business raided by DEA Dakota News Now</description>
+</item>
+<item>
+<title>Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies</title>
+<link>https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html</link>
+<guid isPermaLink="false">0bb8618dc29a382d489947afdaaf5a93d929ee1e6c9c102f35a2f95ce8d4f27d</guid>
+<source>CNBC Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 22:35:23 +0000</pubDate>
+<description>Ahead of its "Autonomy &amp; AI Day" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028</description>
+</item>
+<item>
+<title>Wichita business that faced uncertain future after theft gifted new A/C unit - KWCH</title>
+<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWFrb3F2cnN6TDRNbE4zeGRWcVkxQW85S1ZGNi1mRHR3UTJPdmhfZmNaWjNUTzJuLTBwb0pudHB4QjdiUzNEdENrOTJHZ2RidnlpY0tjbVY5eHBUSUJNdHFlMWZTR1lQZnRqZThmdjFCek1DZzVsRW1rOVJzZzZyaDk3aTg2UWF0Ui02MWg3Z3ZsTjNuSTBHaEU1ZkxFQVAwSHlsb0xjdkF0WDhfc1JXY0FFNG7SAcgBQVVfeXFMUG1xR092WVRjbGtwV1lXbDh0WWJ1ZWZiQThHSXVpV3RGUm44aC1QcXNfMGJYM1loVHVBcHVFRTRrdk1LWGZGb1hNV3ptOTA2dWV5X1lZeVV6MnlkaUNsOGVGVU9BWGIzLU1SWURyYVBkV2Fza19pRldXQ1VaeFFxMUVjNU9ramtpQ0d0YkhkMDNwNV9DcmpkenFHTmtWWnlpd1hVMWVMWEIyWVEwekhrd1c5TU1Mb1NsTFlGZHQwWWRiTS1lNjNqSTA?oc=5</link>
+<guid isPermaLink="false">5dce1e11674ce2445ce27032165103d76eeb190c220e4c51998a4ee9947f5d02</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 22:22:00 +0000</pubDate>
+<description>Wichita business that faced uncertain future after theft gifted new A/C unit KWCH</description>
+</item>
+<item>
+<title>Nvidia's delayed quarterly report squeaks in under the deadline, confirms SEC probe - Business Insider</title>
+<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxORl9vbmcxdXRmUFp0UEwwc25lQmpJTTJIendBUmFzOWJHRTFfNXJKdVFNbFp5cTA0MGdTU3JtRmxlM1duTVk3aExBV0FBZnh1UVIxMTdDNHZERjFCaUlsemdDejAyWjBwdkwzZy1EY1kzMkpLc0l2NHlWOGFxU3hLYTdpU28wdDJY?oc=5</link>
+<guid isPermaLink="false">a468a1dea173bddd9a247522d2764cfb2b768ebec930edaa79619f398d32aab2</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 22:21:00 +0000</pubDate>
+<description>Nvidia's delayed quarterly report squeaks in under the deadline, confirms SEC probe Business Insider</description>
 </item>
 <item>
 <title>Students win $10,500 in 4th annual Business IDEA Pitch Competition; Demange claims first-place prize - Troy University</title>
@@ -109,26 +838,8 @@
 <guid isPermaLink="false">7c0c805caeb7ba9ff35a3644475af3205ef4aca34cb8ca5d196e62d167553dda</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:07:46 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 22:12:30 +0000</pubDate>
 <description>Students win $10,500 in 4th annual Business IDEA Pitch Competition; Demange claims first-place prize Troy University</description>
-</item>
-<item>
-<title>Casey’s raises earnings outlook after strong second quarter - Business Record</title>
-<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjNOd3ZEX0xuZ2hEWE9nNjU0SElqVFFuMlQzZnN1OXNLTnAycnZBbE9hTEdISXphZUpJdWRJX3lOT2hkbndhMkpxMVpGWS1vS3BtaDhxVnAzY0xsZTdpYTk0MjAtdVhGcTlvaVdfQmU1UzRMc3pJMVpPeTBsWGJrellZODFqTnIxZy1FcWVSNXQyVzgw?oc=5</link>
-<guid isPermaLink="false">2b981b12b0cb78caf75de80be1efc7c0f336803b5a9c670f1f2098eb4be98e2d</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:07:10 +0000</pubDate>
-<description>Casey’s raises earnings outlook after strong second quarter Business Record</description>
-</item>
-<item>
-<title>Hawai‘i’s 2027 Economic Outlook: Slow Road to Recovery - Hawaii Business Magazine</title>
-<link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaTZyN1NtUERaRUlFRm4tajY4TWN2N3FNQlVISUJtOGJzTFdsNWNUZ181SDlIN2g1cXVJenkycE5QeGs4bkRjODlsbUNFRGw0OWVmMFc0NnNWVlR4bGltT0tBWTR6UkdfLTRFTUNaM2xWVWExNGhhMms5d0hZQjUzdmFuTXctLTA2YzFN?oc=5</link>
-<guid isPermaLink="false">7a48f450fed898b6c95d4a4e7df0d75606372712d6eace3e8c71d5d8efd194cc</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:02:33 +0000</pubDate>
-<description>Hawai‘i’s 2027 Economic Outlook: Slow Road to Recovery Hawaii Business Magazine</description>
 </item>
 <item>
 <title>Kentucky small businesses face holiday, tax and technology pressures - Spectrum News</title>
@@ -140,82 +851,13 @@
 <description>Kentucky small businesses face holiday, tax and technology pressures Spectrum News</description>
 </item>
 <item>
-<title>Octagon secures DoorDash’s business with its tasty portfolio - Sports Business Journal</title>
-<link>https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3UwNUxqbFhpd3lzS2dsRGVfQk50elhWYWZLQUJmVVF1ZzhMUk9TcnpOelp0dnRqV2NZRjJZcDdsNFNsNENKZWFaMnF1eDV4a05ZSE03WWwtbGlEdlplLVVoSDRiVlB6TGxob0dnLXlzVjhUMTFsY0dRSWVCMVE2WkN2WGNEUnJRZUc4SWZacXp3RzU5WnIyR28yX0M2cjJjVnpGWUZPQkZFaVU4YUpNdE1PVnBWMlJxYWc?oc=5</link>
-<guid isPermaLink="false">980dbe0ffb22c387e918a57b3d98ae6d48d748e51f0aa9317b04b8de64fdbbd3</guid>
+<title>Broadcom Tops Q4 Targets, Continues Quickening Growth Streak - Investor's Business Daily</title>
+<link>https://news.google.com/rss/articles/CBMijwFBVV95cUxPNG81UmJqeFZpeHViVExodlVXa1g5QlIzR1ZrYmZoUDVmTTJZNVZfTzczS1BEM0d2VVJPTmFqck9rVkFmSkdtS1RNaHh5cFVpZzFWTl9OUVBjLXlxVWpPUWlWMUJYTy1Id1l3SzJuaTc1a0M5bnRLNlYtTkZ0RGhIOXJ5cGZKNHgyamhGeUUzNA?oc=5</link>
+<guid isPermaLink="false">eb5394a2722d9ccee5c661df9b3edd904dcf123cd30c3d5d79a00c7340ef5f0f</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 22:00:00 +0000</pubDate>
-<description>Octagon secures DoorDash’s business with its tasty portfolio Sports Business Journal</description>
-</item>
-<item>
-<title>Nvidia has finally published its quarterly report that was delayed - Business Insider</title>
-<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxORl9vbmcxdXRmUFp0UEwwc25lQmpJTTJIendBUmFzOWJHRTFfNXJKdVFNbFp5cTA0MGdTU3JtRmxlM1duTVk3aExBV0FBZnh1UVIxMTdDNHZERjFCaUlsemdDejAyWjBwdkwzZy1EY1kzMkpLc0l2NHlWOGFxU3hLYTdpU28wdDJY?oc=5</link>
-<guid isPermaLink="false">a468a1dea173bddd9a247522d2764cfb2b768ebec930edaa79619f398d32aab2</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:56:00 +0000</pubDate>
-<description>Nvidia has finally published its quarterly report that was delayed Business Insider</description>
-</item>
-<item>
-<title>Adobe’s stock falls as weak outlook adds to the software sector’s gloom</title>
-<link>https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">8e81f5b12a8d897db41117e0ba57cc3c20c13e479dbae9f5f4ca77c1bcd21539</guid>
-<source>MarketWatch</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:55:00 +0000</pubDate>
-<description>Software maker’s revenue projections, growth rate are red flags for investors.</description>
-<enclosure url="https://images.mktw.net/im-801806" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-801806" medium="image"/>
-</item>
-<item>
-<title>Mesa businesses and residents to pay more for utilities - The Business Journals</title>
-<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzFhdXVVVzd4bzQ2d3BJZ25PQ0NQWUN4cURYZEF5bzU1LXdGUUFPWFpPcEZVRFQ5WUxrYzJNVk1jdXNDb1ZIY1M4eDAwcFhjWTBPQ2FsbUpiX2IxRm42OVUwbXhiRmJ3M3pDQ3NJd1FGS09mbzBWTTg4bmRqVW00TXQ4V3dGc2M?oc=5</link>
-<guid isPermaLink="false">d5d7a81f3f1c78b5c7d7e019e3458aa2f4bf55ecac381399812b6a5cf53f3d1c</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:53:00 +0000</pubDate>
-<description>Mesa businesses and residents to pay more for utilities The Business Journals</description>
-</item>
-<item>
-<title>Broadcom’s stock rises as the chip maker expects revenue to double</title>
-<link>https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">5abfbf12665bd778be1ad95c765c80746cd1a473e756626952415fd2587ca5fb</guid>
-<source>MarketWatch</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:48:00 +0000</pubDate>
-<description>Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.</description>
-<enclosure url="https://images.mktw.net/im-93154663" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-93154663" medium="image"/>
-</item>
-<item>
-<title>Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue - WSJ</title>
-<link>https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5</link>
-<guid isPermaLink="false">f9bd9c2f63d003f75e0d708e1fb0ce8b6aa87d277b42690bf035ff7c18cea486</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:45:00 +0000</pubDate>
-<description>Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue WSJ</description>
-</item>
-<item>
-<title>Steelers' Cam Heyward's Big Business Move May Point to Retirement - Yahoo Sports</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxOY1lTOUF0MUtjaHM4TFd2R3h0akJYV1FOSmt2MlBQRzBnbkFaeGo4X1ZSbEUyNmZQeXlVeFdMYk96T3VQQXdBbk44R081V1hjMC1PVkprZzRoenlHeU9CNGs1QUhGMVVqaXJpblZheWMzcGpwWno3TjNGbDJPVkZ5VWd6XzF0WEhGdTVDdjZOMGFYUy1mQm9YeW55RnBGcXdT?oc=5</link>
-<guid isPermaLink="false">7d0a6d7490fc302faf6ae82f529bfc67ef8d002c836566d25f7b9d322afed12b</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:41:18 +0000</pubDate>
-<description>Steelers' Cam Heyward's Big Business Move May Point to Retirement Yahoo Sports</description>
-</item>
-<item>
-<title>Microsoft security chief says frontier AI labs won’t win the cybersecurity battle</title>
-<link>https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">5677d4a005cfc460e0ba5e89267cd542e170ec1b6a3cb0dd6f6b9913da27f1e1</guid>
-<source>MarketWatch</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:41:00 +0000</pubDate>
-<description>Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.</description>
-<enclosure url="https://images.mktw.net/im-99465391" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-99465391" medium="image"/>
+<pubDate>Wed, 09 Dec 2026 21:50:00 +0000</pubDate>
+<description>Broadcom Tops Q4 Targets, Continues Quickening Growth Streak Investor's Business Daily</description>
 </item>
 <item>
 <title>I've been laid off 3 times. I've learned I shouldn't rely on just one stream of income. - Business Insider</title>
@@ -225,17 +867,6 @@
 <category>business</category>
 <pubDate>Wed, 09 Dec 2026 21:41:00 +0000</pubDate>
 <description>I've been laid off 3 times. I've learned I shouldn't rely on just one stream of income. Business Insider</description>
-</item>
-<item>
-<title>Micron’s stock leads S&amp;P 500 gainers as it rebounds from a bruising selloff</title>
-<link>https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">960fddc2e3ec5cabe7f0ec110e6cda1c18902fc0c6b610937937a74dbefe6d9b</guid>
-<source>MarketWatch</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:36:00 +0000</pubDate>
-<description>The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.</description>
-<enclosure url="https://images.mktw.net/im-82381137" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-82381137" medium="image"/>
 </item>
 <item>
 <title>Microsoft's big US job buyout deadline has arrived. Here's what we're hearing about who signed up. - Business Insider</title>
@@ -256,26 +887,6 @@
 <description>Vendors, business owners push to get video slots into Pa. bars and clubs ABC27</description>
 </item>
 <item>
-<title>GVSU, JC expand transfer pathway for business students - Jackson College</title>
-<link>https://news.google.com/rss/articles/CBMiggFBVV95cUxPZi1qRVRpeFV6dm1oQjZnRk80eHFrVUstVU9reS04NjRYZlFjM1p5bGtLbndLZlJQSV9GSkdCS1BwVHoyRkNROW9nYUxXSjJzNC1pQUV1aWVCTzRUX1RHUGZVcWpvdGxuNUFlNDFyZm5wZjFjT2dNQnRKSzBLM0tYNXFB?oc=5</link>
-<guid isPermaLink="false">be465a291fe58f231f3431332af1a896aaff3eeaa86cac92930e023ac6d7bc87</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:07:48 +0000</pubDate>
-<description>GVSU, JC expand transfer pathway for business students Jackson College</description>
-</item>
-<item>
-<title>Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says</title>
-<link>https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories</link>
-<guid isPermaLink="false">5253b9c5f580268ff34b6e6683f393a337c18a29ebbd17adfbe2d694ab3bb09c</guid>
-<source>MarketWatch</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 21:06:00 +0000</pubDate>
-<description>Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.</description>
-<enclosure url="https://images.mktw.net/im-29058987" type="image/jpeg"/>
-<media:content url="https://images.mktw.net/im-29058987" medium="image"/>
-</item>
-<item>
 <title>Fed raises interest rates as Trump demands a cut - here's what it means</title>
 <link>https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">417e8ea5f8739dd61880d2bc65d0186ddc3b9df12e8d794747bcaaaf3c650292</guid>
@@ -287,69 +898,13 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg" medium="image"/>
 </item>
 <item>
-<title>Opinion: Prediction markets aren’t casinos. Illinois shouldn’t treat them like they are. - Crain's Chicago Business</title>
-<link>https://news.google.com/rss/articles/CBMinAFBVV95cUxObTVncDBHQ1JuUlVRcXFYWE91em1GSVR0MkVoUGMzLXFLdHdoMWhyclVnZmZsbkJOZDdNNWNTbEZ1Sy1ZbXRDVXRVZldlR1I5QWdlMGdVRnMtQ2Jhc05EdzAxU2RIZ3dzWlhocHJIRzVLSU1ra0xRUVAyRmNBUWpnODRHUVhqQUdHaUM4VUU4a1g3TWxKdlM5VHFieHQ?oc=5</link>
-<guid isPermaLink="false">66588503f9865047122a7cdb7c721eb25a3477e2af157cfe401c21dfd4e7df10</guid>
+<title>Federal Reserve raises key interest rate amid inflation concerns - Fox Business</title>
+<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHY4NldhWnVKZFdGOVlPalYzcEREVktxMHMtQ1hveGt6aG56aFNDbm5faHZBQ2NjdFAwZUpNaUhpTjBOUGVaV0VVZGlQeHAwWlVxQzdFS3NCNENQTnRibXkzN1RuT2J5RUNHcU5ZSWJBSHhMRlNBc3FTSTJzWW91UHZvRGNKdkxZNEZOTGl0UlMzYnFr0gGaAUFVX3lxTE5La1NTRk4yX0o5SDV0encwWm42anhRc2ZBaS1hc2poVE40NjhZSV83NE54UTYxVE83Y3llYlo4ZlVQYjJqUWRPcXdGQ3ctTDc1dmVPWlVSVnV4RnctZXlxb1pGSHF1c0J3NVBad1E3V3ExNC15ZWJVRnBaTndXMTZ5VVdqamxrZVNzcmZKQjlCRG52bl84R2lpdkE?oc=5</link>
+<guid isPermaLink="false">348f074101dcd8d4a82ec37eb072b11c16eed91a4a8ebfae828536c29b53f3a3</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:56:30 +0000</pubDate>
-<description>Opinion: Prediction markets aren’t casinos. Illinois shouldn’t treat them like they are. Crain's Chicago Business</description>
-</item>
-<item>
-<title>Sentara-Anthem insurance negotiations stall - Virginia Business</title>
-<link>https://news.google.com/rss/articles/CBMifkFVX3lxTE5PNjZ2ZVlmNzcxVEpPSm1mQ1liXzZtNTNqajhxQ2pnUE1KaVVPd2pGcU03emJhcDB6M1MxRXZMVkRsODBreUQ4Y3p0cTg4MjNqbzFnS0VVWWZ5WkZDdXhSYkV5MjZSeWh6dWVyejEwXy13eDRJdXpla21kTDdHUQ?oc=5</link>
-<guid isPermaLink="false">229381c7bccfc075a85da9f6022975b124d6ffaf5726e5b2985d7e6944224280</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:53:58 +0000</pubDate>
-<description>Sentara-Anthem insurance negotiations stall Virginia Business</description>
-</item>
-<item>
-<title>What Smart People Are Saying After the Fed's Rate Hike - Business Insider</title>
-<link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNSDVRbWg5SDN2a2I4ZXVvUVc0eWN0ZWNUZy1Hcng2YzRRV295cFV0UndMcmw2NmVuNmpobVpDNHhiSzdRUWhKUU03V3JrbDRKU21xOXJJa0VHRWFJTWFLVUV6c1dwUVduMHlfSmY5M1B4a1NMT2RMX3VPbmhDT3RLVklrMHJ1a0pLeE1QSS1MN0w4cVZTa1E?oc=5</link>
-<guid isPermaLink="false">956a947547564a82289aa69a7ece177ffd68ce943fc0dd4c55ebe1bb422c324e</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:46:00 +0000</pubDate>
-<description>What Smart People Are Saying After the Fed's Rate Hike Business Insider</description>
-</item>
-<item>
-<title>BofA adds business payment tech as rivals boost their games - American Banker</title>
-<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxQRktaSEN2NE5BMVBpaWkyMkFhWEdidUhQTUNxZ3NycWN6SE5jZVpUYVZhS1ZCZVB4RFl2NTVOdFFlU0xlUG0tcFNoYXpTYjJyNTMyaTYwYk93aHRPZHRra25yT3VzMDBwTm1uNDE1N2pyWjhsNVgybmEybkZkVHFZV1I4dWhSY3QzWDNGMGZZZlhfQnlEZE5FLWlsdXducWdSdDBSSDJvNA?oc=5</link>
-<guid isPermaLink="false">63feef4ccdf61ca49cce6528a92116e0c091621230c0a5bd9fc6546262f26998</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:33:05 +0000</pubDate>
-<description>BofA adds business payment tech as rivals boost their games American Banker</description>
-</item>
-<item>
-<title>Norman Powell's return moves Bulls closer to being open for business - Chicago Sun-Times</title>
-<link>https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0w5M3A4dmppZS1MaVJyY3gwUzFkUVo2SFZXVGgwTGF1REc3cVdaS01mT01sZUxRVmI3V201SzZ1aTJqci1OWnRKOTEwXzU2TFVTLS1TQTlyYXQxc0tEY0wxWTdsUVpBQzEzVHVvZ0NkazlyTk44RThHR0ZWNTNCMG5iM2hhNzJ3dzZmVjVfMHBFRmJOYXlJajZvOExtaWs?oc=5</link>
-<guid isPermaLink="false">96a001453a91363144b06e375cd20a705bcf6c8e82afdf4c39b62f4ace9eb058</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:31:00 +0000</pubDate>
-<description>Norman Powell's return moves Bulls closer to being open for business Chicago Sun-Times</description>
-</item>
-<item>
-<title>UK government drops JCB from event after claims it sold diggers to Russia</title>
-<link>https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">387e00ce4f74415cdcd742f5658f79bc93d35642de31aa5a701843d87063e072</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:30:14 +0000</pubDate>
-<description>The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg" medium="image"/>
-</item>
-<item>
-<title>NFIB Survey Finds Drop in Small Business Optimism for November - Texas Border Business</title>
-<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0tJcVRRLTdaUncyV0x0aEk4WldodDBKTUNpWWNxcFBxajRNSTVUQ0ZNZ1pCRVNOVXEwNHhnQi1SekNJOWNWUFYzSHAyakktUlJ0Z2FXLXZWSDJndTlwN2FPQVdoYXBJNlc3UDRqcUtZSjZmNERCNFNGTzQ2Mm1yUHoxMmV5NjBaSnpYeFowUms3WGpPSm1PaU5iRQ?oc=5</link>
-<guid isPermaLink="false">6db17aafea49c1504a09d2de51f1f91480db549fb1381f971b06a8bf3dc9490e</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:17:07 +0000</pubDate>
-<description>NFIB Survey Finds Drop in Small Business Optimism for November Texas Border Business</description>
+<pubDate>Wed, 09 Dec 2026 21:01:00 +0000</pubDate>
+<description>Federal Reserve raises key interest rate amid inflation concerns Fox Business</description>
 </item>
 <item>
 <title>Federal hemp ban puts THC drinks, brewers and farmers in limbo</title>
@@ -370,96 +925,6 @@
 <description>Geodis acquires Deret Group’s core logistics business in France FreightWaves</description>
 </item>
 <item>
-<title>BUNNY IN THE CITY: Small Business Assistance Corporation’s Awards Luncheon - WJCL</title>
-<link>https://news.google.com/rss/articles/CBMirwFBVV95cUxPTjhkNE8wUTRWblNDVy0waDFhalh3VW5Pc052RFl0LWtnN1BKZ2FyVGVnMlJoYkRQbS1sVzIxdGdZZ21mV1Z3c1RTQVdpTFBmVVJDcHd0MWdSSzhSbGoxTzB5M1J6cUxhUWpfUG0xV05VNHJzc3NLeFpWVTV0RjJ0NE5JYjd1MC0yUXhaMXNSX1Z0ZHlnVGM1TmFYRGEwckptVDRzMldoaVFyVWRia3Nr?oc=5</link>
-<guid isPermaLink="false">1f308f3e1770196aedd17f114f0888a6dd5a1d1cf4fb07ed0bf40bb64a77969b</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:00:51 +0000</pubDate>
-<description>BUNNY IN THE CITY: Small Business Assistance Corporation’s Awards Luncheon WJCL</description>
-</item>
-<item>
-<title>Huntsville Chamber To Host College Career Fair Dec. 16 - Huntsville Business Journal</title>
-<link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDVwc2xmUzctNF9Nc3gwRzBMajBFT25MYlFJSDRpTXZCejd5Uk1RMGZsZUZZRUh4a1dIN3doOEo5RnVkYjh2YU81Smg1MmhNUlFWcGF1anlOR1VTM0t1cERPSUJWeDBzY2FTWGc2aHZBdGpSTENkeVpScmcwMGtJbHhtSmJGSktvOFJnMGpfZXpoeTJXS2Z1U0hYdnJfMlVZa3VfazBlRUhRZVk4?oc=5</link>
-<guid isPermaLink="false">6beff97cb69f537236d626ce7cca85a1eff7136fbc33f6b4306b72b42b030a3f</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:00:43 +0000</pubDate>
-<description>Huntsville Chamber To Host College Career Fair Dec. 16 Huntsville Business Journal</description>
-</item>
-<item>
-<title>Big business blamed for bad food at U.S. prisons : Here &amp; Now Anytime - NPR</title>
-<link>https://news.google.com/rss/articles/CBMilwFBVV95cUxObmFBenloZDhrbkUtVm5hY2wwNEEtMU9OSUpNQlN4NW9aUVVGQWl2UGx2TGc0SWE4TXBWV1RYMkEtRlRCSVpJclBVSHJoeFNzb1hPbWJtNnVsd2Z1cm94cG1RQWl3ekpTVUtUdVNsaFVJbzBsNk1Bb3RFbFdJVjJBZ3lZWkVDbzNEUUFPdlcyREpYbFV5Ym1J?oc=5</link>
-<guid isPermaLink="false">4c355a2f22c51d7bab733014ea2bc71387df1e136ba450fa49dce0fa5fc783e6</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:00:01 +0000</pubDate>
-<description>Big business blamed for bad food at U.S. prisons : Here &amp; Now Anytime NPR</description>
-</item>
-<item>
-<title>Small Business Roundtable, in Partnership with Public Private Strategies and Novel Strategies, Puts Entrepreneurs at the Center of North America's Economic Future With EX26 - Morningstar</title>
-<link>https://news.google.com/rss/articles/CBMizwJBVV95cUxNVjR4VzhnRXh2Wi1pMGJVODZldGQ5VUNMVGxuTDg0RkxXOFYtV1I5UUxBTWhsM3N2N1Z3eHl2bF9NNGR0MWdaQUtna0huNy15dnh0ZHg2dXdTdDNPdEZ3M3BHekgxeGRZdVpuNEhSVXBRR0YtRDNzQlp6WGp4S1Zranl6dXBfcTh0N0RiOEFZcENrQ0VMQndwZmswTGhoZ3NEMlZ4b05zLTJyMlVHb0ZwNHZWT0d1WEduTTZPYXdobm0xRVBodTR0cUF0M3drZFoxcDM2eVduWmpxVnEwS29oSzktdjB2MDZtR0dHOGhTd3ZsMkM4OFZ6eUs3bERMMDRTUmRqUG1SUmdYZl9GbDBVbHBwbGh6RVBlREhWdjA2UXVsREhwa0lnMEp5ZmFCLWQ1bjdHYzl6bG5OU3VNdjBSQnlpRmVQVWxrMDhDZTJ3RQ?oc=5</link>
-<guid isPermaLink="false">80fe6ba968eac73477e38c51e8a8c90ce93eb06790f251e8cf771e921bb55ec5</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 20:00:00 +0000</pubDate>
-<description>Small Business Roundtable, in Partnership with Public Private Strategies and Novel Strategies, Puts Entrepreneurs at the Center of North America's Economic Future With EX26 Morningstar</description>
-</item>
-<item>
-<title>Sidewalk restrictions impacting Lancaster business; City officials update on partial building collapse - FOX43</title>
-<link>https://news.google.com/rss/articles/CBMirwJBVV95cUxPcGxoVzFEUDhlalRxMUw1ZjV3TTMzV0o0NW5QVTFOT005TmJVZldURnZKT2dWc3JHOElBVDRUcXRnMEV5NW90SnpNNlRxRm9hRUVjZmtKM2djUi1qQncwdllZcnF4ZEhQbzRJaS1HWHByVGRTQkxjZl81TldDUGEwQzVmMmRVZDZ5S2dGcXVTZ29adjF1bEd1T05kMGRwSVFHeFNQUWE5a2FHeU9wQU5ucEUwV00wTVBGRS13SVRudDZpZUp1bDg4bGJTOU1VNmlfWHgxNnd6cndxdmRrWWZvYlRWN1JTaEh1NHduam9XZDRGU3FEVldTUjZXZGdWVi1ENVJBaVBCTlhKa0UzQ2Y2LUNhQXRMQy1GY0FMbS1PMjZqV0kwN1FQUDJoVXdtSFE?oc=5</link>
-<guid isPermaLink="false">65b1a0a77b38659bf6da285b0064f3d2d5fb6dff33dd3054acd6ac6eb1caa86d</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:57:00 +0000</pubDate>
-<description>Sidewalk restrictions impacting Lancaster business; City officials update on partial building collapse FOX43</description>
-</item>
-<item>
-<title>Data center regulations find support at Oregon Business Leadership Summit - Jefferson Public Radio</title>
-<link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcm5EV1dsaGNaaUFZazM2SzZRc19DNGljWjRJUTNob2RjS2lrVmFIdGh3c1J4Wm1kTnNOX0FnMU1TU1QwRS1iRWluWXNuN1RoX2Z2R25xaDVudmhMVFd2bVBiS0Y5eHBPNTRIZWVrdjdvT1dTd1d4UU9Xc3FtdHZudkw4MklETWQzeFpjVWo1enluVEwxQVF1T2lrRkhOMldvV1JHT0VFX1FSX3RfS09laThWYjlHOHVwcEREVnAtaHJmZw?oc=5</link>
-<guid isPermaLink="false">8afe95d6239c8a80bb7129f491aea63516e897f097e85a4d42430f09e9b2b353</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:55:00 +0000</pubDate>
-<description>Data center regulations find support at Oregon Business Leadership Summit Jefferson Public Radio</description>
-</item>
-<item>
-<title>Mixed-use Project Pitched In Carolina Beach's Central Business District - WilmingtonBiz</title>
-<link>https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ1RTWERqQlo1dEdZQlJQRnhueGthdXhickdpTFdZaWx3QlNfYURsWkMzQkkwbnJMNV9ndHRjMTNXN29Ib3oweWRoTERFVkpubEV5T0JReGs0R1RrSmZlVUFVQlowX2ZaLXppczZObXUwdG1nNEZBbTh0bVg0NlgtQzV1WmVVdHZzcFkzUDdwS3IzSzMwenNYNlVhNHVBM0NkQWlCMHpZRzJtU0ZMOC13MFZ5SVVJMDNFSjdwNXBlQzdCZ0kzbWdzalJDNFpCcG1pYUJrWjVORkZSaUU?oc=5</link>
-<guid isPermaLink="false">7e0791e6eacb5107b06a7a22d109e5b8acb84b98029bf80ff36726df7f9f6cc1</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:51:37 +0000</pubDate>
-<description>Mixed-use Project Pitched In Carolina Beach's Central Business District WilmingtonBiz</description>
-</item>
-<item>
-<title>St. Pete business crash: Driver injured after vehicle hits building on 5th Avenue North, police say - FOX 13 Tampa Bay</title>
-<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRzZKcTE4MUlnYjdYdUdXRzktRUdXTC1VWnpDUWFSWmtFa1hfS2JSQWdrbGY2NFRWVVRCLU81Z1RheUR3US1GazI4bHJDbnV6YU9qREhmMmNKLVFOUXNfY0RzUnhkR1VWa3ZyMDNBVm5CRTd6YzIzVWdTazVBdjBwR3ZJNURxcVJQczlidGlxSkxZSV8wOXFSVnNQOGdPY0h4ODEwS2VGaTZ4OHFDT0RoVy1hQnRIbWgycFZn0gHAAUFVX3lxTE9yUHAyLXVoVElWbWdZRHJid3pmRnY3OG1IYWpLLXQxdVVCYU01SVRwUEoyZXVJdU5hQ1RQVmhsU2pOZEU2MV9UU0lVSEJ4SnpXRTdFZG04UEtOdHpFUGZmMk9NSTBpa3c4VXh3UU5pRWpiNlQ4dk9aRDFHclpQMGJTUVByRVpPS0wyS2ZJSHhEdkRnRWxXWHd1bUgxcXNDSkRIUkVLR1lEcWVYVGo3bTlHc295eHZuMlE5ZG5lZEZYUA?oc=5</link>
-<guid isPermaLink="false">a176ac46904d63b7b1cdcc7a7ade4f929ee48e2f2743a04a16325208b054804c</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:47:50 +0000</pubDate>
-<description>St. Pete business crash: Driver injured after vehicle hits building on 5th Avenue North, police say FOX 13 Tampa Bay</description>
-</item>
-<item>
-<title>West Fargo massage business under investigation for suspected prostitution, licensing violations, warrant says - Valley News Live</title>
-<link>https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZEc4czdmNFBBSmlQZGhIeDlrcW8yZV9XLVZNbTNfN1RlTjB5Q00xTnRaTkt3dnpwYkhIUDdDLW5CRVcwYVpQOXowdW42TjE1UW92Q2JQeG9oanQwVlA5dFN3R01uRHNvNVR4UC1qWXNwdlpxMnQyR05DcnRjMlo0TGlsVHBkS19wclRYT0EtcWxwZGZvUE81c05EWG9WRTdxektjT201YmlUR2stdThFRVFSNFB2YzVtaWtRR0Zld20wRHlzYXEtT1o4Skd5OWJ3TGgxanN2Z1B2cnVBbUd1Mw?oc=5</link>
-<guid isPermaLink="false">6491a9a5c77c4fc6e5d037f8a4013cf17126e8da146da61f63fb794e8d62ddd4</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:42:00 +0000</pubDate>
-<description>West Fargo massage business under investigation for suspected prostitution, licensing violations, warrant says Valley News Live</description>
-</item>
-<item>
-<title>Moore proposes 3 MD agencies merge to speed business - Maryland Daily Record</title>
-<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnJMYks5UnZoLWg5VUNqN3U0clFVSEFxU1V6SFROd2FBcjlRX3kzVGVNeU5jZ1BvYk84d1JacWd3bWhaYUFhNEMxYWN6QmxXMUpLd2ZnMF9yVjdRUi1hczdoODkxeGg4QjVlWFllb0FIR3dSSFNyNlZwMGRLaURqTVExX1A2VnFUNzNRVQ?oc=5</link>
-<guid isPermaLink="false">0d3e4af2e5ad06b98ff1adaeafc6cd377f88defea1a8a7bfcf16db29734c6df2</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:41:15 +0000</pubDate>
-<description>Moore proposes 3 MD agencies merge to speed business Maryland Daily Record</description>
-</item>
-<item>
 <title>Uzbekistan Is Where America's Eurasia Strategy Gets Down To Business - Forbes</title>
 <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxQNmh3bkJUcmRFTkpvRTVwdVJYczhXZGVBWU5VUWpSR2IzSFdjUWFucWFyQ1FPdGhEbHQtYjRiN05aSDZVT1FGeXAwT2d3QUw0LS0ya2Jyb1ZQbnhKRnNSOGFtQlBYNlRRNWoxWFNEVG5Kb09tdFRwbXdZWXZOZ1hPaEVRd2R0LUd4cnppQ1JBMzVRSVE4ejV5Mm5zVlVQYXkyTEpPZkhxODU4a0l4LVJnYm03MkVxUlZvTnR4SW5LNA?oc=5</link>
 <guid isPermaLink="false">af6116561c41dd3b03b7910ebb143d382193830b20ff33a43aa5f841cf7a5dd2</guid>
@@ -469,58 +934,15 @@
 <description>Uzbekistan Is Where America's Eurasia Strategy Gets Down To Business Forbes</description>
 </item>
 <item>
-<title>Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies</title>
-<link>https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html</link>
-<guid isPermaLink="false">0bb8618dc29a382d489947afdaaf5a93d929ee1e6c9c102f35a2f95ce8d4f27d</guid>
-<source>CNBC Business</source>
+<title>NI numbers and account information stolen in Hargreaves Lansdown cyber-attack</title>
+<link>https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">505938985f46da939780e69f17ee305e037b9567e6f1f5172073cb80a5774c3e</guid>
+<source>BBC Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:38:02 +0000</pubDate>
-<description>Ahead of its "Autonomy &amp; AI Day" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028</description>
-</item>
-<item>
-<title>The Big Business of Women’s Tennis With WTA’s Sarah Swanson - Yahoo Sports</title>
-<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWhKZm9XVFFnNmNuNVV2Mlotb3ZuRnJ4dEF5NWlaRjc2MGJCZVRuWU1uWjV1TDZIcmEwQnNWdGN0YktxbGtTUXQ0TzJkb3BBUW9hTTNqQnAxZnAzenpmdF9ISjBVZW4wbTNaLVN1am93Yll6cFdFYWhpMHZlY3Y2SG9rUzEzUTl0S245cg?oc=5</link>
-<guid isPermaLink="false">2c56df44ce1c6a68262cec0ad4edad21702d251c8c68bb8201fc6f81334348e9</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:32:47 +0000</pubDate>
-<description>The Big Business of Women’s Tennis With WTA’s Sarah Swanson Yahoo Sports</description>
-</item>
-<item>
-<title>Advisors should court business owners 5 to 15 years before exit - InvestmentNews</title>
-<link>https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzgtREZ5SndFeFJGa1ZMMGdZUTR3bWM1d1d6TXRiZWtqOUJZYUlEWDdFLTkzRnpEZTc0UGpSOGotZ3ZNR0pPSFUweGtHVHBUX19KbkFLcjYxbUt1azVNczVHVzRaeWJMSzNEVVBSd2ROSmdoTUpoaTNTVGZGMW1IbVY5RzZDV3d5U0U3Z1RMYkU3V1ZwaWF0dTRkcDNzVzczSGFmSEpnclA1RHZ2a1F4bGQ3UTRBYW9iSDdjZ1V2LWFMVHE5MGZXS2x3?oc=5</link>
-<guid isPermaLink="false">1787d6a3b3ee4678a2aa010970e89af8d86870a33258f2195fde7c476dc8bffd</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:29:37 +0000</pubDate>
-<description>Advisors should court business owners 5 to 15 years before exit InvestmentNews</description>
-</item>
-<item>
-<title>Amarillo business owners connect at AI workshop - KVII</title>
-<link>https://news.google.com/rss/articles/CBMi0AJBVV95cUxOYVhIYW5KNWpYdFlXcjh0NEJIZFBiUjYyOGd6M3BFSm1WMWdlbTZNTzhLMXJTRlM5b0tEYjZ2LUZhQ1RpSE9OdjJUa2VHWVNBdEtNQVR1ejZtMjFzTXd1UVZsUGhIVndBZzVHSTNNZnVsbmtSRXg4Q1RKT2dTdXE0YXd5SEMtWnF5QURnRmNmYUxOSm9aR09tUlhBbm41OHFhNy05N1BSV1VvbUdZMV9OVWhWZHdKOXAyLWlHa0lwdWZSMkpxaXFHR0dFMHdBdXNLQzBseHUzSkFXTTMteTJsRlVWZmpSM19YZE5GQmhkQ1lLX3JidjZJMkpKTWwxY21OZ1ZSTFB5dlFVa1dPSFJrRERwcl9Ja1V3ZW52c014SkxGaXdjRGtsUUtsTkV1Tm5ab2dVT3VCQUdNMVE5MUVmRWpqbFE4N2pxMjlyWDdmNDQ?oc=5</link>
-<guid isPermaLink="false">e851a7cfef2868fce94dd5035a808824c9e76a08bb40443a144ae32ba558a587</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:23:35 +0000</pubDate>
-<description>Amarillo business owners connect at AI workshop KVII</description>
-</item>
-<item>
-<title>Local businesses benefit from LSSU students’ marketing expertise - Upper Michigan's Source</title>
-<link>https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDhrNlZTYWp6QXBRNGU3TzBPeWFOUzktNGs5b2NWdTVSUVY1U1ZsdzlpcG9SSDlNUlVrbVZCMzZlM3F6ZFBHMWJtdGNxX0d0TlhFWERVVDVwV05Ea3dWbXpRdHc1THJUU0JxeTQtLXl1enUweUtIM0JvN1drTjMxWTgtOEFHemoxVGxPYjdfT2dpNmlZdHdNMVIwX1VPMVlaTGhV?oc=5</link>
-<guid isPermaLink="false">3bf7f3d3c3642fa1f15bd8b60a10b3618af4db9a177004059dae515149e54767</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:19:00 +0000</pubDate>
-<description>Local businesses benefit from LSSU students’ marketing expertise Upper Michigan's Source</description>
-</item>
-<item>
-<title>Helping Construction Contractors Build Their Businesses · Babson Thought &amp; Action - Babson College</title>
-<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqaHJEZFZRcTRJVVhIbXBZcDlCQUdMNkFlVEZyRGs3RkFqSEE1R2M2VDY2cEQzQWZOXzFDbi1IcUxlNDM1RWJfWEhnM2NFbXJhN2JkeFFtaWE4Vm92T0Nxc1ZmYjg?oc=5</link>
-<guid isPermaLink="false">b8478e4332bc8ef1b452fbe9d528df437a5299c5ba8be08d46a4ed400a857899</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:18:45 +0000</pubDate>
-<description>Helping Construction Contractors Build Their Businesses · Babson Thought &amp; Action Babson College</description>
+<pubDate>Wed, 09 Dec 2026 19:19:54 +0000</pubDate>
+<description>Other personal information including names and dates of birth was compromised in the incident.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg" medium="image"/>
 </item>
 <item>
 <title>Why the US central bank has raised interest rates despite Trump's call for cuts</title>
@@ -534,15 +956,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg" medium="image"/>
 </item>
 <item>
-<title>How Global Organizations Are Using Cisco to Keep Their Business Running - Cisco Blogs</title>
-<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQamhRVVlCa3gxM1RlaElwQ0tsRG1zNkNrR3dKWEZxM2xlZEJiS1U0enJoTkUwajlOUTdOcVdBLVNwV3pwVkRwQWpWZjA4NWtoVzIxaDZvWHVtVEVPaXdCem5CaGdGWDFTU0NSdF9XNW1LRmlKR0xwWlptdGdfU0ZTdnh0ZWVGdGRGUlB4My1rcWFwUlliSTNiVDczRm9hVWRZdmhuU1RqUEZRaTktNWc?oc=5</link>
-<guid isPermaLink="false">4b312cf87b33879d0cca9a9c254598dd97bf218d5fbd12b3c0d574c7c58d454b</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:05:51 +0000</pubDate>
-<description>How Global Organizations Are Using Cisco to Keep Their Business Running Cisco Blogs</description>
-</item>
-<item>
 <title>PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround</title>
 <link>https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html</link>
 <guid isPermaLink="false">24a8e5a27c20b88b3d99413b749d411447a4942ad80ace9f78ccc4b6f1ea565a</guid>
@@ -552,94 +965,24 @@
 <description>PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.</description>
 </item>
 <item>
-<title>Bravo announces 73 grant awards totaling $6 million - Business Record</title>
-<link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOTE42ZW1iM3V1ckFSamZjYzNITm9mMWQ2OFZLdldRMExBbldaSUNkR213cm5BSTExUTJ6M2ZFMzIta3M1U0tTSkZwRi1Vd1pBeXh6bzZseUQ5RUJCYzU4X1EzNUV6S2RlVXl3N2JGam1neUh2TWdMRnltbmJGczZ4RVhxVFAtamlxVFE?oc=5</link>
-<guid isPermaLink="false">5a4c181fb50878a13e38ea98e3f13230210fc7d03ad3c025418548910e92fe4f</guid>
-<source>Google News Business</source>
+<title>Businesses told to patch systems over vulnerability in Microsoft software</title>
+<link>https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">099188dc1b6a776668185660094193d3b2b30ebd7eb845391246d8334abc97fd</guid>
+<source>BBC Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 19:02:35 +0000</pubDate>
-<description>Bravo announces 73 grant awards totaling $6 million Business Record</description>
+<pubDate>Wed, 09 Dec 2026 19:05:08 +0000</pubDate>
+<description>The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg" medium="image"/>
 </item>
 <item>
-<title>CIBC forecasts higher return on equity, expects savings as it bets on advice-led business - Reuters</title>
-<link>https://news.google.com/rss/articles/CBMizAFBVV95cUxOM09mWXhUV1B2ZHI5WmpucmZnTU9BYlFkZF93TXdIc1YzRWhIcm1yVUNFZlo5U3FDUzR0Zk16QnNqQUtIT1ROdUJVaW9HWEpqQmw5eERFV01pUFJHWnl5bHI4WWF2aWdwTno3NDg4eEJBQTBhSzBSMzYxbkVQdG9GU2NDcndRWEdja1FsVWdDdmV0dW9PejBTb29IdGFDZlRJMUR5ejYwSG9icGZ3Z25MUEo3SGc2amVjbzF2c1VOS2V2NnUxRWZ2ODNfMUM?oc=5</link>
-<guid isPermaLink="false">cbee559ef72187c2a2f2e63adfc350194040284693d2e4bb893b76f5ca5737b8</guid>
+<title>Businesses told to patch systems over vulnerability in Microsoft software - BBC</title>
+<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRk9VYXQydXZjVHRsNWxlaFhwSGdrSlVwWGxrazZCZFpycFk0ZmFSM2ZkNG1KSUFWak5xdUF0S29oaDlhUnFGZ3FhVUFyc25xZHRlb2htc19halk?oc=5</link>
+<guid isPermaLink="false">36d2be58d36480de249f8cd121f7617a55051556ffb04a075fb8d65698251d31</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 18:57:35 +0000</pubDate>
-<description>CIBC forecasts higher return on equity, expects savings as it bets on advice-led business Reuters</description>
-</item>
-<item>
-<title>Hidden in Scope: Why Your Business May Face CCPA Privacy Compliance Deadlines in 2027 - JD Supra</title>
-<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzZPX0ZhVEZDVms3ZEU1b3dZc3RTSTgwZGdJYWs0OW9KS2t4ZlZOSkR6eVpINUQxYnZ2TlBCTk1YMnhtblhRdXdYcUQ2d2RLbHdfVjMxRC1HVGxoMGVSOGpGSWY0Y1BfcGdpNGpVYjd2WkVhamFQazZtZDlsdkRFWFFjM2xBT0U?oc=5</link>
-<guid isPermaLink="false">a411493a3bf34f74104ceded8abad19a8356bbca491a7aef82cff1d2bd259f87</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 18:55:18 +0000</pubDate>
-<description>Hidden in Scope: Why Your Business May Face CCPA Privacy Compliance Deadlines in 2027 JD Supra</description>
-</item>
-<item>
-<title>Spurs aim to take care of unfinished business in NBA Cup final - San Antonio Express-News</title>
-<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzgzRU5ZMWhZZjB1WFgwZmtiVmlIR3B3Z3pfQ2xsUHpYeWZacFZaOHFOUHVqbFJocXNDZkl0V3dmcFRVa0szNkQ3TTNGMlhNenRRdmtsUzBJRm02V2h2ZGstckZLVWFhSmZxV0lmM004aW5Mb19TSW8zcVlOT19RQlBSdy15X3diMy1uMWUzRnVRUjI1ZDUzbnk4czBtSnU0aUtKc1JvdGRBa2ZxZ0E?oc=5</link>
-<guid isPermaLink="false">9d2933869b2f3df28b1144d39d8ef809adc6fcdeb6f7cbe238b14e632382684f</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 18:40:46 +0000</pubDate>
-<description>Spurs aim to take care of unfinished business in NBA Cup final San Antonio Express-News</description>
-</item>
-<item>
-<title>Florida ranks as easiest state for small businesses to hire support staff - WFTV</title>
-<link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUFXQ1NTSEF0encxUjEwYXVTWWduN28yVTdCUTBtV3RhMjNtQkIxWWpsajJjbFNyd0ttUEpOYUtlQXR0SkI0cDgyM3BrU1p4OVVXejFORWxDOVhyRU56MVhhdno1cVRsdEplQkg1bjgzdVdmeFh2NjI2UG1fbEdrSFR4Ti1nbFZzTmhZLVBZSkxtMl9hUlJmc2pQZlJQZlFxNUZzYkNZVVpKQUZ2SEdEYXVwdUFjblY4TFNKVTg2X2LSAdQBQVVfeXFMTUNQTmNhWXF6QlRTVDlfZmJDeXVmTkpocWdwVU1DNVVfVm9OaWhPbmFITHJ1SVA0Yy0wMHlvUWdKeTROVUVrZXQyRjdmM3RlZmg3czEzdEFlOXQ0S28wNTkxLTJydVEyV3Vzb01BUkJNWWtDVEdfMHZ0YzV0U3o3cHF4MExZbExZTjdwZ2RLT3dta2xjRFlFc3RhVmhkYUE4QkdxLW9pSEI4SnZ6bTFuR1lodFlGSkRTUENPcTBLZHZCV0hMWWswUHE4anhyVkdPd3g5UmQ?oc=5</link>
-<guid isPermaLink="false">469948bbacfbd45aca1c7b322aa4639521e650c99fbb014217587be3d38668a6</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 18:22:01 +0000</pubDate>
-<description>Florida ranks as easiest state for small businesses to hire support staff WFTV</description>
-</item>
-<item>
-<title>New Business Opening: Laney’s Bakery &amp; Boutique, LLC - The Taylorsville Times</title>
-<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNUTFaV3g4dm43dlBndUp2SDZBMThGOTdOaXhJclZVWjdIS2FEanNfQnFFRmFMTGpYT2NxWGlVb1FvcEhqYWNIeExkajNDRExqVlNTemZZb0YzUHZ6amwzYnpMdi1XOXducVBLT3JndWhheUZXQVE0WE1STmo4MGhJbjZzbzlfdlVIczRJOTZ3UWpWeTBuQ0hyVQ?oc=5</link>
-<guid isPermaLink="false">c7401242a293c590d925867fc736d57fa7f4a28c8d86f245a38665ee91cb4507</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 18:11:21 +0000</pubDate>
-<description>New Business Opening: Laney’s Bakery &amp; Boutique, LLC The Taylorsville Times</description>
-</item>
-<item>
-<title>Fed poised to unveil rate hike, updated policymakers’ projections - Virginia Business</title>
-<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0xWR1psVTQ0ZXFLT25FOGtsT1FjRFNGTlZtbmlKUFpNUFI3X25oSEp0NTV0R25LT2dfckstVlhvbW4xUTI2NEVhTUdpa3ZiTlVuclpOYlJGWGlfUFFXQkdoSWNUa3BHMm43U04yRVNKaUw5VXhXd2JYcFR3ODFjS0JnUQ?oc=5</link>
-<guid isPermaLink="false">6d160512c048dc9bf4c5407f6ae642dd4ae18fd84fb8041d7278bfdc0b7f6804</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 18:01:21 +0000</pubDate>
-<description>Fed poised to unveil rate hike, updated policymakers’ projections Virginia Business</description>
-</item>
-<item>
-<title>Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates - The Decoder</title>
-<link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTZ2bjNRWS1OZ09XYkxPREdaYW1uU1ByUXl4MDRUaGt6RmVCcWNtMGU3TXotZF9MYXJCdXdkc0V2dDFIUmdZTXdXRHJtUWkwMk1tVXZnRGhOTEJZd1JuMWpDQVc1OWR0NktieV82cXlvQjFqRVZwR05OV0F5NkFVZ2lYQXYwbnVIYmN0QWtkaE1LamhGMXlwN2s3aEpyalJQMWl4TU4weW4xMjZOclNKdHpIT1ZacnQ1blRfN1EwUTk?oc=5</link>
-<guid isPermaLink="false">71b5a5ceaa5dd57cb9160ce41a59236aa1ac74e9b28ff893d7bd610e58590a78</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 17:59:47 +0000</pubDate>
-<description>Google brings rival AI models into its Gemini business agent while launching "Minis" as AI teammates The Decoder</description>
-</item>
-<item>
-<title>Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban - Business Insider</title>
-<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0w5c1dnd3J5MlUyX3BHQmZEdmZ6ZWxwRmZSSWxON3ZCMU50dDUzUjFuc0tPSU4tV1UzWWhMa2QxSnJwWlBNZTdTTjhtdXctWWx5V1VlSWdDY0FQVlJRTzVudlBaNXB3OGplcmZNZk5pa0VLSkxzQlAwdXFLMjJYRjRqTm50OGJWR1FLQzNFZko?oc=5</link>
-<guid isPermaLink="false">058673c8f03b5938009aeeb5d236227de1cc1481329c3a83a67372597c387745</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 17:58:00 +0000</pubDate>
-<description>Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban Business Insider</description>
-</item>
-<item>
-<title>Small business optimism hits a low point in Louisiana - Audacy</title>
-<link>https://news.google.com/rss/articles/CBMilgFBVV95cUxQVW9jYzdmLS05X2VGTmc4TTlBTVpUQ1NVMEd3cWx3eUFaMHpYcUVnYlVGSEl0c3pSSkNjN0hUdUVZUXZSUzhtOU95LVRRajU5dXRnQ2lJdEVDZV9LMElNWVJTSnplU2g3akgwdDUzMzQ3bC1lN001TGtWUEdSQ3ZOdDA5MWFmMjFoQnRrQnFkZkVjblpySHc?oc=5</link>
-<guid isPermaLink="false">03ede2c6c9d2f34e2ac4011a324bb0656e891ae7cc3909515b4a876c29d9761a</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 17:55:00 +0000</pubDate>
-<description>Small business optimism hits a low point in Louisiana Audacy</description>
+<pubDate>Wed, 09 Dec 2026 19:05:08 +0000</pubDate>
+<description>Businesses told to patch systems over vulnerability in Microsoft software BBC</description>
 </item>
 <item>
 <title>Megaspeed denies links to man accused of diverting Nvidia chips to China</title>
@@ -653,24 +996,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128c/live/34719bb0-f3ef-11f1-b8ff-c92a45682c89.jpg" medium="image"/>
 </item>
 <item>
-<title>Kerry Washington and Pilar Savone on the Business of Taking Creative Risks - Inc.com</title>
-<link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOT0JZYXRkcF9pRjVmdUd1elBfdFNqMzZZZXlYZzhCbUllcHRmUWNHSlNNcUc5R3p4Q1NFNGZHWk5JRHE1b0t0MkY0V2dLVlhLT1hXZGpfdTFJM2RkUTY1bHRZOGhTRXF6dkVubTBycG1vajdaZzl3Q2EwQnZqc0dDZTVSWG5kNXFxOExSRkNzbUg3SEF2ZUpETGNrWURoc3pCcTB0Z29ITGl1c05ONUpRQTNhTQ?oc=5</link>
-<guid isPermaLink="false">195b676a5faf78c466878ac084c0f6047aa20d4a2c721de8dff2f2935fc99301</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 17:34:22 +0000</pubDate>
-<description>Kerry Washington and Pilar Savone on the Business of Taking Creative Risks Inc.com</description>
-</item>
-<item>
-<title>Shop 605: Knotty Gnome Variety &amp; Salvage - SiouxFalls.Business</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1pUzhSdnNLMEtQb2s5V0hDSWU2S1ViWFE2U1BYVU5ueXZtbzd6dm1sUXpYSFRCa3g2dWpmeHM4TmJFeUtLOTFLZW1ZMGJwWVNJZ28wR3ZNLUlNTDNCMk52N1RDQkEtV1VDV0s5b2hTY2U1Mmg5?oc=5</link>
-<guid isPermaLink="false">f33c879c9d9376c3817c53cc8626a1174f9de72f926bbe77d276139a68158cc8</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 17:32:31 +0000</pubDate>
-<description>Shop 605: Knotty Gnome Variety &amp; Salvage SiouxFalls.Business</description>
-</item>
-<item>
 <title>Southwest Airlines to build largest airport lounge in the U.S. in Denver</title>
 <link>https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html</link>
 <guid isPermaLink="false">c5d9bc9030cd08f04ea3d33adc2d5f3c0bb87bea856e58e3f9b658a6f1a7961b</guid>
@@ -680,67 +1005,13 @@
 <description>Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.</description>
 </item>
 <item>
-<title>The big interview: How to win more business in 2027, according to UWM exec - Mortgage Professional America</title>
-<link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUG9mZnJMMTgxWHY0ZTZrZ3hDWDJGaWh1cndGanh5TlZEcDFmclJldVRGUnRybWRWeDRNWDlxSmU5WFMtNGFtQ0VZVXNyVjRMa3lqX2I5bUVoQ3RTR1BRVDJUcXFxT2d1MnlDbDBuS1ZtWHo0cTZyT0FqYl9mOFNmOC1fUWRkSnFzdG9jbjJ4Rmc3THVyNnhxMHVOWGtYLUhCellKWERhb0Vpek9yOGFYTHlxblJsOEo5Q19QUE5pNmpCSFk?oc=5</link>
-<guid isPermaLink="false">45cf71c8bfc48633382e4eaf3e7188b317330c72f32b29044bd963521ccbf0ab</guid>
+<title>Now Jefferies closed its EGB business too - eFinancialCareers</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE0zN2hYaklPTkYwUnZmZjVncTNlaWNuRGEzUnZzVUFldnRWVkllNWRjMFduM2N4YmVsOG1hdXlrYXJtaGQ3VktxUHgzYTBBQ2EwenlWbUd5SG5aZ1FnUVJZSmtVUENtR1R2VnJV?oc=5</link>
+<guid isPermaLink="false">ada7cb6edcf24c529c38fd8226ddcb9b080d3842a168b43f2b55a375ae704de7</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 17:19:17 +0000</pubDate>
-<description>The big interview: How to win more business in 2027, according to UWM exec Mortgage Professional America</description>
-</item>
-<item>
-<title>Lenny Boy Brewing weighs legal options as White Duck Taco abruptly closes - The Business Journals</title>
-<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxPal9fLXJRTUlvd2hSSjR6cUF6TmRFOUNyY0d5TkFJcVJFbEFGMnBxSEJNVXVGcVlaQWFvcXlxdjN0b0tBdk5CRUM0VkdGODNUWnN1cl8yVEgza3dRWElBX3RKQXY1WjdwQzVTQzNpMjNpUXBOX2pjY0ZQMkhjMThSYU82YUJiUDNjeVpCMVp0dHBPYUE2RHpEeGJqNXQxajVRYWIwbWh3dw?oc=5</link>
-<guid isPermaLink="false">25d432221a0ba8fbc727e2cdf2b4e2f714014aa92d15704d17889f771bd95388</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 17:19:00 +0000</pubDate>
-<description>Lenny Boy Brewing weighs legal options as White Duck Taco abruptly closes The Business Journals</description>
-</item>
-<item>
-<title>Massive police presence spotted at Charlotte business: What we know - WBTV</title>
-<link>https://news.google.com/rss/articles/CBMinAFBVV95cUxNQm9mcmpvaXFJb2lMS1hCTU9BbVZNMDRCMU5Qb2lmRkNQdEg5WnlaY0FUNWxINTRaYWFvR0NrT1NlSEJvX3dDUlZRbjRwazVUdDlPUEhEN1dvbTUxUTljTXdvV3VQekgzS3I0bTRlR0tSVmVHYlFVNlpsUVpyMzNWNmFibDhYS0xJUi1JV3lFTExGLUcxY3VmZWJIbU0?oc=5</link>
-<guid isPermaLink="false">68b4898cbbfe45da497a11dd1a32b4c70b66a017370ad774a2602b657933d060</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 17:17:00 +0000</pubDate>
-<description>Massive police presence spotted at Charlotte business: What we know WBTV</description>
-</item>
-<item>
-<title>Is it time to abolish the business school model as we know it? - WBUR</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFByRHIwUER6LXNBY250a25LN0V6bHpPWTNHLTVhYTRYZ2UxVXBXUnQ5OHVxd0NBTGFDaDZKYnd1QXJCU1lmUGFkQjQwd0gzbkhBamZnV1NBdVRfV3hSUGg2TnNPVmtsb1I4b3BWX2tzNERLVzBJ?oc=5</link>
-<guid isPermaLink="false">3dc4d53396c4c97d7a73937060a7736d4b87fc7f5c9ef727a42a82b22e184d84</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 17:03:31 +0000</pubDate>
-<description>Is it time to abolish the business school model as we know it? WBUR</description>
-</item>
-<item>
-<title>Des Moines schools project $19.3 million budget shortfall - Business Record</title>
-<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxNcFBrbTRTVzFPLUZ6VVVfLTNucEtYQXdRUU9xNzNaS1pHV212YTZRanFXMnNfbmF0RlNhRnFEUDIwbF9sbHVyaFBJV1NQMlpPZFpoU3BOVXd0eHp1RE5MOXgzMHNSZ25GSUNoZTVvTlMtSFVLcUdZVndTeVVndVp4QXFTUnhOck0tSUhqcGZUQ0V5Zw?oc=5</link>
-<guid isPermaLink="false">aef70fc0ddd80dfb7effaf210ced4f3ccd2552b2d005f7b1b7f2be369930f126</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 16:54:45 +0000</pubDate>
-<description>Des Moines schools project $19.3 million budget shortfall Business Record</description>
-</item>
-<item>
-<title>EveryStep moves to permanent office in Urbandale - Business Record</title>
-<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNSk5ldkxtUG41eHpVN04yWGREM2ZKQ2VlQmhaZ1BXTlhxM1BidTZDYl85Z0NxU3VLQkNMU3RYZXZpY0hNU1lwa1BMS3ZxVGl3SjJ3VXVydmJaRlBxSDJfcUtOdlV6RF8yczJpeG90LWc1VGZIS2ladkFOMFJib3psWUowbkhtMlE?oc=5</link>
-<guid isPermaLink="false">cfd3c298a981fd88b287ae8d47622c2587e4b5c62403b0da136867db2047b398</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 16:54:01 +0000</pubDate>
-<description>EveryStep moves to permanent office in Urbandale Business Record</description>
-</item>
-<item>
-<title>Aboon Expands Small Business Retirement Plan Access - 401k Specialist</title>
-<link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTZfWXBxZTBJcG8yalRkaEMyTmNKdjdSN1hCeWVOSFM5QWxXWnp4MVZETVJDYzNNQ0paYUt1cm1aV1R5MmVESjBZcEJJMDk0Zmc2Wnl2SVk0TVc5Y1FaeG5MazFhYzdHVlI2YTFNR2s4T01uQWt0bUNiOTBQUHVxa1M5SnJZYy0tSnc?oc=5</link>
-<guid isPermaLink="false">a06c086208f0819141b2c52f7c9db9183722dc20d7c90991a6a994b5c58425be</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 16:50:32 +0000</pubDate>
-<description>Aboon Expands Small Business Retirement Plan Access 401k Specialist</description>
+<pubDate>Wed, 09 Dec 2026 17:04:06 +0000</pubDate>
+<description>Now Jefferies closed its EGB business too eFinancialCareers</description>
 </item>
 <item>
 <title>Student Spotlight: FSU student turns discarded fabrics into sustainable clothing business - Florida State University News</title>
@@ -752,60 +1023,6 @@
 <description>Student Spotlight: FSU student turns discarded fabrics into sustainable clothing business Florida State University News</description>
 </item>
 <item>
-<title>Do small business insurance buyers want to bind without an agent? - Insurance Business</title>
-<link>https://news.google.com/rss/articles/CBMizAFBVV95cUxQTW4zRlR1UnF3aHdwLUFKVDljLXkwdEptVEs4VktrRnppM1JUbWdmNEREbTFhSEhOSk4tRkVzWW1fTVBBaHZlRXBVOUFabjJVM1pxQUQ0QlNGamNrd3pydnNXZy1XdUU4bzIza1prcS1OSURPMEhaVDBpRGRoejJUbXhOR3lCTXYxa1hqWW4wenlzcDY4V19BZFFFZVg4LVF5bmNvTEYteEgwTG4yXzF5UElOZTNZV0NYLUdNZFI5cmc4UmYwTVlyVTFKX0M?oc=5</link>
-<guid isPermaLink="false">1752fdbf9d2ea6d794387a75e18a0a59ef7e9987d67767f486b3ebdfca0ca5bc</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 16:41:53 +0000</pubDate>
-<description>Do small business insurance buyers want to bind without an agent? Insurance Business</description>
-</item>
-<item>
-<title>Maryland to merge 3 departments into one 'first stop' for business - The Business Journals</title>
-<link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHRHcVppV0ZiMXlQZDE5aS00NmdpN3BrTG1qR1pzeHZZa0dGRHNINFdKTnR3YWlNNHN5Q2JrU1JrUlJmejE4bWlmd2szd2kyeVB3UWl1S2JMODdVdkFsdHpkR0RrQXJXbW50SmJrQ0pWN1Itbm9WVEVCQ3JSd2hJS3FHTWdWa1RHemxmZVoySklZMzNSVW9DNUN0NllrWVVEcl94cjBjaTFjUmM?oc=5</link>
-<guid isPermaLink="false">30b0c59bc8f58d44a158fbc4bc886ab859a990224f7fb36c48ab211f58ea3cad</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 16:39:00 +0000</pubDate>
-<description>Maryland to merge 3 departments into one 'first stop' for business The Business Journals</description>
-</item>
-<item>
-<title>Policy Matters: Oklahoma’s business leaders want a strong workforce, not tax cuts - The Journal Record</title>
-<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWgyYmdBckY3SlNiTTZjN3NkLUhRQ3pRdnlQdm9aaE5lV0ZIWm0tWlhvTDJYMFlpUHRWaHd6cWtNYmxlLUdxMzBPZDRZaXkwbk41bzAtTVdtVV9OY09GZWI0MWpZZXgwejdaS1o3WFBNdWpsUEhXTVBBUlVmLWtXTFdBV1RmeUE5emlhbFVsd01Kdw?oc=5</link>
-<guid isPermaLink="false">50cc83c67edd59d9d9a458ffa86e23bd74e5efb1ce84e053c306fa4dc4faccf9</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 16:33:33 +0000</pubDate>
-<description>Policy Matters: Oklahoma’s business leaders want a strong workforce, not tax cuts The Journal Record</description>
-</item>
-<item>
-<title>German AI business intelligence firm that tracks brand reputation opens Seattle office - GeekWire</title>
-<link>https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGZlZkU3Ql96LUJiQ0RqNVFYTHNUbEoyQlgzVlBXTWRQNG5VNEtUZDV0SWl4UE01cno3c3FsQThISXFGVExwUjhVblVyS1RybGtJSjNYTUl0dlBMSG11dURDNHBrVEN1SzhPc21ROFdERV9wVmd3cjN0UUJxbl9HbGZlSHoyQkZ0M1dMNWt6djd4djVxVWUybjNNN0dyRVZuMUVFbUVYTHRzSmVXR2UwdkR3?oc=5</link>
-<guid isPermaLink="false">804359894b6a3c4c4f12c6dc4bcbe231d426a987a9efba1c51963d7df59904a9</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 16:32:23 +0000</pubDate>
-<description>German AI business intelligence firm that tracks brand reputation opens Seattle office GeekWire</description>
-</item>
-<item>
-<title>Cheesy Eddie’s owners selling business to son - RochesterFirst</title>
-<link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbDhkQXJRdTZZaW0xYTZoWjR2emltMGNma1ZkQzN0bk9BX1cyeS1fczFvclQ2bUl4dUhpRUVEX1Y2dng3VU9UMXZ2SElZS2JWTG9tWjBwdkxERjBQTU96STI0MldJM2pmS3NaSXlUbDJXa0NWNDQwUTVneHRLXzdGVTJOVzB3XzZlZ3M3YmlPNVBBVkNZSG02eUtULVZzemhrRUVGWHItQUfSAa4BQVVfeXFMUEFJeWhkQWpURVVEY2Z0MVlSREZKa04xdE02ZkZ2dFVLWFFkQ0lQTzNyZEloSmJadG9WS3hwV2l0ejZHSTRuZENyZXFxOURxRFRxcG1uZTJfZms2aDJ3RWk2VWFQLXc2S1YxRjhxQVVGY2hNRzlwdC1mbVc3UklsVDFlT3J2NUNGakp4eng4cnAxaEY5ZHllRXRCa25RSl9OcHduV3JIM0s5dGhISzJB?oc=5</link>
-<guid isPermaLink="false">bebf44bd36de6ba4983f4da5d21c0a796791165160fc969aede1ad376c51e126</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 16:01:21 +0000</pubDate>
-<description>Cheesy Eddie’s owners selling business to son RochesterFirst</description>
-</item>
-<item>
-<title>New business intelligence reports and training videos for managing grants - Marquette Today</title>
-<link>https://news.google.com/rss/articles/CBMirwFBVV95cUxQMkwxbG1YZklPczVVOERYQlpmWnZmcGR5Q3Vtd1MxVDBZSS1XNV9vV2xWX08weEVhZmxVZEhocDRZTjNYY2lpZ09qU3VRNXd0cGZwSVlERmdZMjFfejhvcmhyaWx3clZMRDhXWDVERExPc2dLSzZQMnBhN1A3Ri1xM0tMVVczc01LUm93TERnSUphUnBmVF9ldXNjQzQxMHg5NlN6UUJBZmZOMDkwQWVJ?oc=5</link>
-<guid isPermaLink="false">90bb2b4accdd118d44a40cca061be536cd8422e054a01880da33b553a2f9a94a</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 15:59:22 +0000</pubDate>
-<description>New business intelligence reports and training videos for managing grants Marquette Today</description>
-</item>
-<item>
 <title>Third of adults struggle financially, survey says</title>
 <link>https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">9047e0562381dc827ff8dc384dbb11d81eb164d5603fa279817618c8f1259f25</guid>
@@ -815,24 +1032,6 @@
 <description>A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%).</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065e/live/8b4fff40-b8c1-11f0-9350-555203861c0e.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065e/live/8b4fff40-b8c1-11f0-9350-555203861c0e.jpg" medium="image"/>
-</item>
-<item>
-<title>Five weeks. Big moves for your business. - ARLnow</title>
-<link>https://news.google.com/rss/articles/CBMihAFBVV95cUxOdG5FY2p2ZzU4cnVXbFNvbTdMTmxzbzVBcVp0TU03SGQxUU9mRXVvLXFxVGJ4S1FHWGVubXN2UFhRQkVWY3U5UEc4Z09YX2VzRWRTMDl2SnhlU2c3SENKblMtaWFMMDNVZW5fUVl5UVQyczE4N25kanNlNEhFYVhNcTVmbUs?oc=5</link>
-<guid isPermaLink="false">8e86de2c008af9c54ca185ebf9bd7bbbd23a88eebb651cff5509ab6d2c6cb5d2</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 15:45:00 +0000</pubDate>
-<description>Five weeks. Big moves for your business. ARLnow</description>
-</item>
-<item>
-<title>At 57, I'm retired and traveling the world. I never imagined this would be my life. - Business Insider</title>
-<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1FpYzhsMGhTVWhSQWEtUFlxQkltdW1QRGxxaDR1bnpOZFhJdnFBT3BhWUppdk1sZHRhYjl5MkFhVHRYVVFPXzFYU2hDRFV6dXhGYVY4M0FiYTFjTjVnXzhiVnNNckFuRzV3SEtQc240OXR3dU5oNi1ZeW1CbGVLMkg2UU5ROE1pSzE1akNKYVNvUQ?oc=5</link>
-<guid isPermaLink="false">ad23948da1f1c520f58cc96cd851f1340e776d94db259d87e14fd938bd907ad6</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 15:43:00 +0000</pubDate>
-<description>At 57, I'm retired and traveling the world. I never imagined this would be my life. Business Insider</description>
 </item>
 <item>
 <title>Hotel heiress Nicky Hilton Rothschild has given us the world’s least relatable controversy - Business Insider</title>
@@ -855,15 +1054,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bee8/live/90665f80-f31f-11f1-b94d-ad6c8e568ee6.jpg" medium="image"/>
 </item>
 <item>
-<title>Beyond the Uniform: Military Values, Business Advantages - TBBW</title>
-<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWp2MGVoMjVYTVVJX2VzWFhjb1A5TUZ6R3VJeUVRTmRJa1M4cWFSSFVTZjA0eHNCbk5QMF9iV2hlYk5kUVRUM2tqa3Z6bTh4ZzlVTVdLRUdwTlVXNFpQT1NwV2Q0ZW1wYUNNTEZkSnVqd1U2WVFGVkRUM0pDMXdDNmRKOA?oc=5</link>
-<guid isPermaLink="false">f81812b90a391262429f724f34ff90ae5c3ef1430b219d9a8a16ef8abaaa2a78</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 15:37:48 +0000</pubDate>
-<description>Beyond the Uniform: Military Values, Business Advantages TBBW</description>
-</item>
-<item>
 <title>Bloomington Business Forum builds community - City of Bloomington MN (.gov)</title>
 <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlF5U3BpSHNpYWtCVm9vM0M0RlktRUVtQVRtMXpnbHA0U1VGckFHekZ6MmtJSVUwV1JLb0IzS2t0b2JSenRBVHNrbHZUM0pRclhVVkdWdjhvTEhDajNNQm41djFvcGRlZWxBT01xNklZbVRoQ2JPZU5adFFkQWtIWU01UHpCMmNyaEQ5QTJuYnM1Q1FqMWhSMk5lSE9pRms?oc=5</link>
 <guid isPermaLink="false">60e4de7bdb01592a232be6fd3d2cfd6af57fb9d6a0a0d0b6c5c95c64bae3345c</guid>
@@ -882,33 +1072,6 @@
 <description>Effort to permanently shrink Wyoming Business Council fails, but organization still faces 'reforms' and lacks a full budget WyoFile</description>
 </item>
 <item>
-<title>Choosing a Business Entity: Is a Partnership Right for You? - Forvis Mazars US</title>
-<link>https://news.google.com/rss/articles/CBMipgFBVV95cUxPYkdoaV9qcVRrMV84alF0bXFFckpvT2ljR0JDMTRzSzhkek0tMWZrd2laMkQxcFBiOVYzaTBQWUNWWHhTNmVJX01VWlN1d29tX1haVkYzWW9yOTdXZTQ4OVFEeHptUW1PQXZZYzZrRHZ4MWlCQjJXRzc4ellQUGtNb2gxQkZ3ZHNzNkhSNjNEVWFYYWp1SmF6Y0dNMkdMd2lhYWdyWkpn?oc=5</link>
-<guid isPermaLink="false">307921193316eb58117a603fb8bdfde54623e6ed7e7d86ee52b28e8277c98624</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 15:14:12 +0000</pubDate>
-<description>Choosing a Business Entity: Is a Partnership Right for You? Forvis Mazars US</description>
-</item>
-<item>
-<title>Now Jefferies closed its EGB business too - eFinancialCareers</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE0zN2hYaklPTkYwUnZmZjVncTNlaWNuRGEzUnZzVUFldnRWVkllNWRjMFduM2N4YmVsOG1hdXlrYXJtaGQ3VktxUHgzYTBBQ2EwenlWbUd5SG5aZ1FnUVJZSmtVUENtR1R2VnJV?oc=5</link>
-<guid isPermaLink="false">ada7cb6edcf24c529c38fd8226ddcb9b080d3842a168b43f2b55a375ae704de7</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 15:09:49 +0000</pubDate>
-<description>Now Jefferies closed its EGB business too eFinancialCareers</description>
-</item>
-<item>
-<title>LAI: Vanderbilt needs a business major - The Vanderbilt Hustler</title>
-<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNNVR4NVRWR09fLUhyMnBxNkFMd2Y5XzdqdHo5eFYyMUloR2JBRUxWNnJBNHNXSF9oQVZEOElJZWVhTXoyNjV3eDVUOXZIRmM1NUI4cVZoMi13YlVibnFqeTZzZTVUSC1IRVR0cTZXUlo5aDktUWR0OGVGVzk2S0VqMExndk1FZw?oc=5</link>
-<guid isPermaLink="false">43ba5af7704363529c02f21439c2ef9a5f6265c205a3b81ee78c7f34050ed00e</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 15:04:48 +0000</pubDate>
-<description>LAI: Vanderbilt needs a business major The Vanderbilt Hustler</description>
-</item>
-<item>
 <title>Whats new with the Gemini agent - Google Cloud</title>
 <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDA4cXkzajMyekJXaXJtaDF3VkZSYUtYVkVoMG5SZWk1VWpjVk91UERfLUVLY1ZCdmNBZktDSnNfcWFzc0R0OTd6RGp4NEhfc0lVYVBkZ1Z4YXBIMmRBdlBjdTJ4cEw4eUtVM1IxTUQ1dTV0Q2E5bUtGLXlmYllpR25nT05Db2M1?oc=5</link>
 <guid isPermaLink="false">2ff58ae14783beba4fe567c2aefe4071be1930fbf175724024270e1e7bd74c90</guid>
@@ -918,7 +1081,7 @@
 <description>Whats new with the Gemini agent Google Cloud</description>
 </item>
 <item>
-<title>How could you get a £10 Christmas bonus?</title>
+<title>Are you eligible for a £10 Christmas bonus?</title>
 <link>https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">993af833b5a6b966f9c416e9ab3a7a497a35284d0834efb220fc14fae35da767</guid>
 <source>BBC Business</source>
@@ -929,13 +1092,33 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a96/live/8b877b70-f3dd-11f1-8195-9b194497d3ab.jpg" medium="image"/>
 </item>
 <item>
-<title>Samuel Greenwood (’16): International Business - The Institute of World Politics</title>
-<link>https://news.google.com/rss/articles/CBMingFBVV95cUxQZ0tkb2VBLWU3aTFqRTNxOHVRYjRBMDlMa0ZaaFFQb3hPekhFRFYwekt2U1FIbkFINjZqMnh0bTB2MDhtTWRqMkQydXpGblFNOU91Y25zYnlNRENvei12UHpPREVsMFZ4TThiX2FxVVNaOWsxQWZuV3ZrTzB3ZjBfdkRGOHNKMnlYVER5X19SQjFQMDhKS0F6X2tlaUdLZw?oc=5</link>
-<guid isPermaLink="false">7537d70bd4cc8ef543f986ea3adbb7c3ea6584e6834723425cae1ad2f307aaab</guid>
+<title>Bringing the Gemini agent to businesses everywhere - blog.google</title>
+<link>https://news.google.com/rss/articles/CBMiigFBVV95cUxPQXlYYXpFbXhLaTVFNHczSlBocjdCdmViNkVzWU5ld0ZUcHE1UFY3V1kydFBTaFRpY1ZLODZsRV9TUHdaeDhqYkVRWWtFWS16LVQ1TmJUMjhSMEs1Y0d0eWVsMEVWNnNURm9uQ0F0Vld3aTJSVGhvU041bC1rN2Y2N0l3Tm1xaVkyclE?oc=5</link>
+<guid isPermaLink="false">1764272c4384057e53ea5daf9246e21a8a856c1a35fb18baf69de7501983b792</guid>
 <source>Google News Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 14:45:07 +0000</pubDate>
-<description>Samuel Greenwood (’16): International Business The Institute of World Politics</description>
+<pubDate>Wed, 09 Dec 2026 14:49:29 +0000</pubDate>
+<description>Bringing the Gemini agent to businesses everywhere blog.google</description>
+</item>
+<item>
+<title>Why the Man City scandal's been met by a wall of silence in Abu Dhabi</title>
+<link>https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">8cb15b294d6cd3f16240633a259a61841afde2f03250292e35e61fe49d36e762</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 14:44:10 +0000</pubDate>
+<description>The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg" medium="image"/>
+</item>
+<item>
+<title>Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models - Axios</title>
+<link>https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5</link>
+<guid isPermaLink="false">48f7b83bbd44f037c376065080f272ae4f745fb4c5a98ca69ea36f8fd1083f25</guid>
+<source>Google News Business</source>
+<category>business</category>
+<pubDate>Wed, 09 Dec 2026 14:24:21 +0000</pubDate>
+<description>Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models Axios</description>
 </item>
 <item>
 <title>CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11</title>
@@ -965,15 +1148,6 @@
 <description>Truist aims to exit $7.5B insurance finance business Banking Dive</description>
 </item>
 <item>
-<title>Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models - Axios</title>
-<link>https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5</link>
-<guid isPermaLink="false">48f7b83bbd44f037c376065080f272ae4f745fb4c5a98ca69ea36f8fd1083f25</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 14:04:32 +0000</pubDate>
-<description>Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models Axios</description>
-</item>
-<item>
 <title>Growing in the Family Business - Kansas State University Athletics</title>
 <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxOMmZuV2U3bkgzTnFkbHBaU09fUnVKY1dFalhkRHU4M2N3NEhsYkQ2RmhPdWl0WGlFS2NCZjNTYlhoNVJzcF85eHVKdGRZSW84cEpMM014Z3pXZ0dudzZra09jZWdVM1gxak5ZWENWMWJqcWVQaTMzUzZmTlppaWFVZDVMTVJiV1AxZGtLZjctS2w?oc=5</link>
 <guid isPermaLink="false">0d80b8971d9862f6a178b7201b4a6613965975fd7f798c3f97f8eebeee8dd94d</guid>
@@ -992,15 +1166,6 @@
 <description>Rivian Just Unveiled a New Robotaxi Exclusively Made for Uber Business Insider</description>
 </item>
 <item>
-<title>Nitro brings no-code document workflow automation to business users - SiliconANGLE</title>
-<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFRIQ0YtWXlnT0FTeEVxY1FrRnlZc3FFRmJKbzhOdmQtZUh2bjVvN3pySkNNeXNyWHlORTliVFlrSnNzejBWWWlVMTBOS3hydUpmUUhwMG1KR0libThXUFZMZkU1RFRwT3pkbGMxR3FxRUZyWFo4TUcyblJDeVh0d0hSS05PZy1VUDFpZjVJV3UySjA5VnEtUTVGZjRGSFhMdUY4bjRuQQ?oc=5</link>
-<guid isPermaLink="false">c8b8da62037ea999b7ca532e3a36a57ef1f88f0929ad4426fa9c8afaa7ee77f6</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
-<description>Nitro brings no-code document workflow automation to business users SiliconANGLE</description>
-</item>
-<item>
 <title>Huntington Beach’s Outgoing Mayor Advertises Family Business With City Resources - Voice of OC</title>
 <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ2N3d3FHaGZNb3dUYW1ldHdiT0wyemJ4ZWxKNFBrTDc3SVpzTDJvRV85WVdsNDlTZVROWjdabjQ3dmJka0p4SU1VdmtsczA0aUtDbGROVl9oSjByX0xqc284dzVBZEdyZUt6ZjdhUk5FNk94MnZmQU1wdnJ3MUttVVB0TmNuZFhoOHRnTGdDMHZnRjZOWFFrVk1NTQ?oc=5</link>
 <guid isPermaLink="false">74c9ccfb168ab91dc1b25c9c8b4b8d082cb294e33dcf9b7934fea7293c4e5bd3</guid>
@@ -1008,15 +1173,6 @@
 <category>business</category>
 <pubDate>Wed, 09 Dec 2026 13:58:00 +0000</pubDate>
 <description>Huntington Beach’s Outgoing Mayor Advertises Family Business With City Resources Voice of OC</description>
-</item>
-<item>
-<title>Pope Leo XIV ‘means business’ in defending Holy Land Christians, Palestinian envoy says - OSV News</title>
-<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNQU5sT0JIY2hNRU41VDhHOHpYaDVpV0tONlZFMUdQWDdzOVVCQlJQRm5pRVo3VkNqUV90bjZYTmhlckIwdEpZSlFuM1hHTVZ2Z1pIaDBTdnZJMVlLQnl1TzZObTFjdW1JQnJmQmhEX2YyNmw5cDJnNUJwT0FEVDExS0xuTWE1LXVNLUFmSnpyZF96TXBRUkNUSWl5NFl3cWhNOVFYVVJ4emtQRVdVM1E?oc=5</link>
-<guid isPermaLink="false">8936adea37f3b81e61ad06f28a1927f1bea54bda4a63624e090b62836b648233</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 13:54:01 +0000</pubDate>
-<description>Pope Leo XIV ‘means business’ in defending Holy Land Christians, Palestinian envoy says OSV News</description>
 </item>
 <item>
 <title>Rep. Adam Mathews Celebrates Ohio's Ranking as Top State for Business - Ohio House of Representatives (.gov)</title>
@@ -1046,24 +1202,6 @@
 <description>I spent 25 years in corporate leadership and eased into soft retirement. I didn't expect to miss my old career. Business Insider</description>
 </item>
 <item>
-<title>Melbourne business owner arrested after shooting burglary suspect - WKMG</title>
-<link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTTVWbDZvaWlkNTRqT1FKcHpiU251VHZyRF9yWlNOMnVzSUpNd3k4YkEyYm9tWVVic3lrbDI3c3VGT1ljakgyRzBYb1dvR1hqZHg5VFRKb3VvLVNZVnpmOEJqeXNENWpOZm9HTUdDVWdWRGVabTB5d0dJcjBYR3k1d04tQU5JdmNxc0JwTWljQ1BnOS14X0xLVWJyc0FHd1RMRHEwNjFQbGtXMjRxTnlaXzBPX2hZWmdx?oc=5</link>
-<guid isPermaLink="false">2898776e4c46bb70fe053430cbe17801b91aeb9a2e8e305bf901e970f7c2421e</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 12:15:01 +0000</pubDate>
-<description>Melbourne business owner arrested after shooting burglary suspect WKMG</description>
-</item>
-<item>
-<title>Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters</title>
-<link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5</link>
-<guid isPermaLink="false">f16174e21653849ae50f59bf94ee5635db6a039443ec3869107acd1f8016d1bb</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 12:04:42 +0000</pubDate>
-<description>Iran’s sanctions-busting oil trader is off death row and back in business in London Reuters</description>
-</item>
-<item>
 <title>L&amp;G confirms it will lose more than 300 staff</title>
 <link>https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">4d072d73ae752ba415830a3912fad868b796d2d6fa4fda386582c4dd3b4bafd1</guid>
@@ -1073,24 +1211,6 @@
 <description>The latest announcement is part of the company's job cuts plan unveiled in September.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ed5/live/e6f62bd0-f3bc-11f1-aa6d-cfaee771ca81.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ed5/live/e6f62bd0-f3bc-11f1-aa6d-cfaee771ca81.jpg" medium="image"/>
-</item>
-<item>
-<title>Robotics startup Microagi in talks to raise over $100 million at $1.1 billion valuation - Business Insider</title>
-<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFFtWXA0R3FmaHBBWTA5S1FGVlpycS1HYm5WampreGdsZ1luNkRPVWtBOV9CZVVmT24wbE5CTDVNTzdkRlNxTVNHbEgtaUotRm8wSVRaajhWWHV0VGNVQzZqX3FIY0ZVWW9ZSWViZEFOS3NYMHg2eWpNaEtidG9xMTk4Y2Z4eW1l?oc=5</link>
-<guid isPermaLink="false">45aa17ff0de4c732621e0e5dc4034152fedb4ea7e60d9ef65aab383baed1e91c</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
-<description>Robotics startup Microagi in talks to raise over $100 million at $1.1 billion valuation Business Insider</description>
-</item>
-<item>
-<title>Small Business of the Year Awards promotes Richland County’s best, not biggest - Richland Source</title>
-<link>https://news.google.com/rss/articles/CBMiggFBVV95cUxPUzVsOG5aT19FVHFEM1FpMTBjcnBaNERBWlVpcmRvTlZDZXQ4UzNRN20yRlctU0NHYncxMUFrZUhBT0sxek5GbjU1NXhwc1FHQTA5Z1d2UnBCV0JTNE1IZ09QM0VsbnVQWERCSHNyU1dWaFRxUDBPZzVoeUV6aUxWelJ3?oc=5</link>
-<guid isPermaLink="false">361ef71be34bb2dc796d7f5592d0f7a1222f47d465dac32e7ad489d2d89ea370</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
-<description>Small Business of the Year Awards promotes Richland County’s best, not biggest Richland Source</description>
 </item>
 <item>
 <title>Ferrari boss says controversial EV was launched in wrong colour</title>
@@ -1104,24 +1224,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d750/live/61a08e50-f388-11f1-b1cc-9feef72b348a.jpg" medium="image"/>
 </item>
 <item>
-<title>The business Intel considered selling is now a $5 billion operation, thanks to Lip-Bu Tan - CTech</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ISERERWJObUtqTjBlWVVIR0dYN1Vfb0xET0Vad0J0LV85NWtFVFhOSDVpRGVWTllrOG9wdC1TR25fRmhVSzB6bldWSlJtd3VPOUdKVVRqbHY0dzJDNHJoUkVhMGJEV3M?oc=5</link>
-<guid isPermaLink="false">43f0361b4023484105d6304edf43bc64083ca1dcb32429e74c296143d5a5c5ba</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 09:52:00 +0000</pubDate>
-<description>The business Intel considered selling is now a $5 billion operation, thanks to Lip-Bu Tan CTech</description>
-</item>
-<item>
-<title>The hardest job in the C-suite just got harder - Business Insider</title>
-<link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXVWcTJMV1pnNkpJSDdzdGVxSUJnVl9kQkdfVlloREtTWlhxeW1OWHVGQXBXTDVjVlhYdjJ3SkRwbTJfWGhuV0hCX3Jnd2ZBcm1EaEY4b1NrUS03QlEzSEZ5SGlMLVBEcmtUTkstUEJlM1F0XzNEczI4NGNheG8zYlp3UHA5SXlsWGhhLUxReVJnTFc2WGpQdkpoRkowQmxpUzdSYUc4OU0?oc=5</link>
-<guid isPermaLink="false">46cb08e8be5b5c5347595cd7678bd69673e5405ab43752cb501263a095c8099a</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Wed, 09 Dec 2026 09:20:00 +0000</pubDate>
-<description>The hardest job in the C-suite just got harder Business Insider</description>
-</item>
-<item>
 <title>'Oil costs are so high I boil a kettle to wash up'</title>
 <link>https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">6863c154b711d5f5e663ce109683e6490bcf866fdfe455264cc5bb928fa3f794</guid>
@@ -1133,15 +1235,15 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cf1/live/fda18d60-f273-11f1-bd79-bb64d71299ee.jpg" medium="image"/>
 </item>
 <item>
-<title>Could climate change push up sugar prices?</title>
-<link>https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">bb87ee4d5437b37edab1e9c8ae17403da8db1104a53c9df7614d236ea6a3e017</guid>
+<title>Are you one of the millions who will get a £10 Christmas bonus?</title>
+<link>https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">842ef9e7b689cf9916e06046369ebcf9de67150e599542886c2f6f55fc540bef</guid>
 <source>BBC Business</source>
 <category>business</category>
-<pubDate>Wed, 09 Dec 2026 06:25:53 +0000</pubDate>
-<description>Slough sugar factory warns climate change could drive up prices.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e3/live/c0e15ac0-e8f2-11f1-8808-1d4222955d7e.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e3/live/c0e15ac0-e8f2-11f1-8808-1d4222955d7e.jpg" medium="image"/>
+<pubDate>Wed, 09 Dec 2026 00:00:11 +0000</pubDate>
+<description>Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7e0/live/76c59ce0-f3d2-11f1-8195-9b194497d3ab.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7e0/live/76c59ce0-f3d2-11f1-8195-9b194497d3ab.jpg" medium="image"/>
 </item>
 <item>
 <title>A resurgence for the soap that grows on trees</title>
@@ -1173,24 +1275,6 @@
 <description>Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked. Business Insider</description>
 </item>
 <item>
-<title>Anthropic’s latest discovery is out of this world - Business Insider</title>
-<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWFWSFB1cWlNbnVlOGZlRkZHRmRUYWFOUHhDUUoyTk05WGlubUQ3b0FLUFVfRUZYaXg0MzMwV0Q4ME1ZUGY0QndqeGdRVlMxMnJaNDlEOHY5alVlYmlLSnloUDcxRF9KbXkybGVsSEJBZmRwV192Ym4tdlFtZnVqdGtsbDE1ekdYbjBxZURFWkdWZEUwMk8waEZva3VMbDAydFpkOThWNA?oc=5</link>
-<guid isPermaLink="false">2f1e5070277af550c391f00b4d68560cfc57ed89132aa9f2b4fcc2141671038f</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Tue, 08 Dec 2026 22:33:00 +0000</pubDate>
-<description>Anthropic’s latest discovery is out of this world Business Insider</description>
-</item>
-<item>
-<title>Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade - Fox Business</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGQzWGxuZFFYLU55Z0ZUaHk0cUR2WXcydzFTQkptd1NxRHZlUGhmV3NnUW9oMTVBNE56UVVaZHhSN0ptS0hHSjJ0SXpSMlRBOFFvcFpCZXpHNTJmY0IyZmw3UEpJa01HeGY1NGVFbUgyVmhqWGs4QWI2dXByY3RXY29CczdINnlUMzAtajR4NGpVRVNCRnNsaVR0TDJ6RXNz0gGmAUFVX3lxTE14NXFESW1wVEtWMy1jdzJCT2poQW52czhxM3BSdHZYUS1sZmNNS2tUR25ZbHd2V1hrazZyWE1tSG5QaDhKS0ZybmRNZFpZSEc0ZGM4SWpwbG40Z1BzVnRGVlgtRUJXbW1UMGVSb196b2oyRWhyeVhkRDlkcUlTdUlkXzUxMi1CSjFyaWdUMnk1dDNaWnZVU0pIeFQ4X3ZoTzl1NlRwRlE?oc=5</link>
-<guid isPermaLink="false">3f1fd1b9e9cc41911ce3f78673e253dd99fc917e966e421463e66f0b24701bfb</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Tue, 08 Dec 2026 17:42:00 +0000</pubDate>
-<description>Bessent tightens noose around Iran by targeting shadow oil network, as US military ramps up pressure, blockade Fox Business</description>
-</item>
-<item>
 <title>Vevo shock: Video service to shut down in early 2027 - Music Business Worldwide</title>
 <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxQc2M5YU9INURLLVhMLUZha2NWenl4RjhrRlNLR0xkQ3lCeE53T2J5TnRweHVtb3duZ2JibVBabWhvV09LM2ZVN1JnS0xNNzZ2YXVzS3dLSkluQWMtYWNaRlY1eXRLUlRua3hnYWU1N3JacFY3YmFPbjhGNlNnd2EyWFo3YXJuc3dPRTVtXzJzUkstcDljd1E?oc=5</link>
 <guid isPermaLink="false">ff40db552c8ce7fe872a2936023129ccf07b2b1bcc7c3568d2bacf185185eb85</guid>
@@ -1198,15 +1282,6 @@
 <category>business</category>
 <pubDate>Tue, 08 Dec 2026 17:08:10 +0000</pubDate>
 <description>Vevo shock: Video service to shut down in early 2027 Music Business Worldwide</description>
-</item>
-<item>
-<title>I live and work in Antarctica at 60 years old. From early wakeups to nightclubs, here's what a typical day is like. - Business Insider</title>
-<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxQcWlKX011cms2ZzV0UkZKeUF1RFZJVHpHZ0F1cjBCX21pZlktbzZkeWFaMDlJSi0zWjFwYmNMTE9jUmNWT1lLRTVFZDV2dTAxbXlQdmkzcktVQUNPVGhheVBqaVVfNk9lSWZVYUZDZWpTMk9wNGU1OC1yMHFxR0s2Z2gwbDlTYXc?oc=5</link>
-<guid isPermaLink="false">f53a4045f4714a1eb55f3230345c992f6d38d8f57732a5fff2c0939b5bfb3541</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Tue, 08 Dec 2026 16:18:00 +0000</pubDate>
-<description>I live and work in Antarctica at 60 years old. From early wakeups to nightclubs, here's what a typical day is like. Business Insider</description>
 </item>
 <item>
 <title>Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video</title>
@@ -1262,6 +1337,17 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg" medium="image"/>
 </item>
 <item>
+<title>Retail giant Woolworths and Australia Post hit by suspected cyber-attacks</title>
+<link>https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">c23905bb232b34cc899748714c5da74d4851415752af3915c2dd4b9b62b3517a</guid>
+<source>BBC Business</source>
+<category>business</category>
+<pubDate>Tue, 08 Dec 2026 11:35:44 +0000</pubDate>
+<description>The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg" medium="image"/>
+</item>
+<item>
 <title>India to release bulk whisky held in trade tariff row</title>
 <link>https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">46a3e596920cde11dc3ffc093ba403f05cd7f8768be47da6ab40e113f7db1c3d</guid>
@@ -1282,17 +1368,6 @@
 <description>Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg" medium="image"/>
-</item>
-<item>
-<title>Moment French billionaire is slapped in the face as he arrives at court</title>
-<link>https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">24c743fc6882a79877edc6b9d9f5d03839a61a61f8b77a713a9982394883d1ba</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Tue, 08 Dec 2026 02:05:35 +0000</pubDate>
-<description>French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/474e/live/148c60a0-f2e6-11f1-a094-5fdc692f3e33.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/474e/live/148c60a0-f2e6-11f1-a094-5fdc692f3e33.jpg" medium="image"/>
 </item>
 <item>
 <title>More than 10,000 homes built on flood-risk land this year</title>
@@ -1317,17 +1392,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg" medium="image"/>
 </item>
 <item>
-<title>Nvidia shares fall further as Huang's affair delays financial filing</title>
-<link>https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">493b00bdfd78656bd1563f7429b254b5b8891d6ac6c9351ded7bf74301ae92b1</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Mon, 07 Dec 2026 21:16:30 +0000</pubDate>
-<description>Nvidia said it found "material weaknesses" in its internal controls over financial reporting related to Huang's affair.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg" medium="image"/>
-</item>
-<item>
 <title>New York Times to acquire film review platform Letterboxd</title>
 <link>https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html</link>
 <guid isPermaLink="false">9b784be93a584739124e902b63b8bacdcaa53a51b0f1427ffd011a1705004ac5</guid>
@@ -1335,15 +1399,6 @@
 <category>business</category>
 <pubDate>Mon, 07 Dec 2026 17:15:51 +0000</pubDate>
 <description>The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.</description>
-</item>
-<item>
-<title>'My business is losing £1,000 a day due to boulder road closure' - BBC</title>
-<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE02NlpCS1VDeGw5YXF0cEctcklIdFlzaUFweUk4UWZQcWpGTjY0TzhUOXlfNmtoM0RJaldzcGpBX0RTRV8wS0x1M1A5Smt5bldqeWdURl9VSmMtRmc?oc=5</link>
-<guid isPermaLink="false">99408ca6e5c5f8400cff4b327269beb642f69a71ad7f9bbe575a701f13d7e351</guid>
-<source>Google News Business</source>
-<category>business</category>
-<pubDate>Mon, 07 Dec 2026 15:37:19 +0000</pubDate>
-<description>'My business is losing £1,000 a day due to boulder road closure' BBC</description>
 </item>
 <item>
 <title>Elon Musk's Tesla and SpaceX call off talks over mega-merger</title>
@@ -1364,17 +1419,6 @@
 <category>business</category>
 <pubDate>Mon, 07 Dec 2026 11:30:01 +0000</pubDate>
 <description>Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.</description>
-</item>
-<item>
-<title>Warning ticket prices will rise if more budget airlines collapse</title>
-<link>https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">e298c5fdaa780e126332705768d7d8cba3b7ef94c0a184ecda97168364ab6f1e</guid>
-<source>BBC Business</source>
-<category>business</category>
-<pubDate>Mon, 07 Dec 2026 09:09:20 +0000</pubDate>
-<description>Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg" medium="image"/>
 </item>
 <item>
 <title>Potential government shutdown could derail holiday travel</title>
