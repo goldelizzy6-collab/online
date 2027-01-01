@@ -4,13 +4,467 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>AI in Aviation: Contractual Risk, Passenger Data, and Biometric Technology - Morgan Lewis</title>
-<link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2tWMGkwUUg5NlloSFZUOHg3akxfV3gxYUxqQnJjenZfQjRsM0N3N3g5UWVfX1RYSDdxcER3dFcyZEhzcGxDSF96ei1Ob0Zoakt4SExQZ3ZvN0FJaWk3YzJySkYwM3l1ZUJ0eVlISXRKMXcxT29vT0M1aVdwTzQyc3Z1cjZERUZVV1hTYWhRdlBzTkxZRXBXdkNSMEFtSTRVanFsT0I4bXZTTDY0c0Rab05KUThUbmt0TnhuMUdoQ2prSDVTd0Q3OEJ5cEFyZ1Va?oc=5</link>
-<guid isPermaLink="false">d983ce5cc817cb8018dcdabedd54d27d0e897d44fe759d34f7d1c8a99e9ed0d8</guid>
+<title>Unkernel</title>
+<link>https://simonwillison.net/2026/Dec/31/unkernel</link>
+<guid isPermaLink="false">716bb1da2d4dc130f5e49b20334a66e4c03e54de8b2da6175f6b724103a47c87</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 00:35:26 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>The $25B Eigenvector [pdf]</title>
+<link>https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf</link>
+<guid isPermaLink="false">3233199b4d1b29c85f368d1fa3af534064449e33fa783e918f817d868ce9d25c</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 00:33:49 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>FAA finalizes deal for potential stake in AI startup Air Space Intelligence - The Boston Globe</title>
+<link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmt4clVac09KUGZPYy1sVnlhcEh1VTdfNURuXzRrU19ZTUNzeGd2R0k3eUctS1BrczBpYzZfMlJfMGxuOTZITzlzZkk3c0xZVzc1Z2s5TnM0SjRBU1hTUlFoNGJxMVF1b0RmSU9VZmJING9ZYS1fV0hUVlJjVlZnMU1lTkQya2daZ2VRQU4xcUVJRlh0ZExJMktKcGg0a1hSQjVBTzlIdjBKTHZiUm1iLUdlTUowUUtk?oc=5</link>
+<guid isPermaLink="false">a272f352551c9ea10635ca70d404f0124b745e5647e6301fd3d6ec1bc3aa05d5</guid>
 <source>Google News Artificial Intelligence</source>
 <category>technology</category>
-<pubDate>Thu, 31 Dec 2026 18:57:48 +0000</pubDate>
-<description>AI in Aviation: Contractual Risk, Passenger Data, and Biometric Technology Morgan Lewis</description>
+<pubDate>Fri, 01 Jan 2027 00:30:38 +0000</pubDate>
+<description>FAA finalizes deal for potential stake in AI startup Air Space Intelligence The Boston Globe</description>
+</item>
+<item>
+<title>The government squeezes in one more startup stake before 2027</title>
+<link>https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027</link>
+<guid isPermaLink="false">1b8c5ced9b3e87c516f7e8302aa272e9a73934a6d9979fd881528ce12ced1b0c</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 00:27:13 +0000</pubDate>
+<description>The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.</description>
+</item>
+<item>
+<title>State, union reach multiyear deal to increase wages, protect workers from AI - Maryland Matters</title>
+<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQbGJPN01Vdm9lUFYyNzFFMHZtWjZNN2kyaDJwUExmc1ZXQ0lTQU1BQTVxQ3JFVGp5M3dkWGtkZ08xR0JEVzlKWnZwTEd1MldXcWgyaEYxV2I2SVdzTUxNT2dGZkhoTG9jZXFpRXlfVEI5REVJSllxUUMwNzVZdXZjSDI0dkRxd1lWSU4zaEhWc1EwczN1M2dpMi1TMkxnRGxObXdQRnUwTENpNU5YZ0VvNUdhM1c?oc=5</link>
+<guid isPermaLink="false">c8d50bd658488c66001986e7da87443ebf6f4c76348647122be784425230a86a</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 00:06:11 +0000</pubDate>
+<description>State, union reach multiyear deal to increase wages, protect workers from AI Maryland Matters</description>
+</item>
+<item>
+<title>Sovereign funds cut US investments as Asia and AI attract more capital - Reuters</title>
+<link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5</link>
+<guid isPermaLink="false">4c0157089144f8deab569cff6008e85725a0ec738e6da5134e6bc894212a5c31</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 00:05:03 +0000</pubDate>
+<description>Sovereign funds cut US investments as Asia and AI attract more capital Reuters</description>
+</item>
+<item>
+<title>Ask HN: What explains Anthropic's recent string of unpopular decisions?</title>
+<link>https://news.ycombinator.com/item?id=51140488</link>
+<guid isPermaLink="false">1fd4b643ae643c80a9c5f3d32e15d599d650b922252f995a1948291cfea9c3d8</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 23:58:38 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>NSA issues rare public warning on AI's threat to digital security - PBS</title>
+<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5</link>
+<guid isPermaLink="false">294983b58a1993641dbe6ea25b619770e5cf76fd65831867a15097c1533229e0</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 23:55:39 +0000</pubDate>
+<description>NSA issues rare public warning on AI's threat to digital security PBS</description>
+</item>
+<item>
+<title>Artificial Intelligence Predicts Who Wins The 2027 Trinity League Championship - Sports Illustrated</title>
+<link>https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHhMNFpNUXhRM1BHY3d1VmJJTGJ0MXRBa2hjTW1SckZsZlhpZ2d0UjVkSGtGZEozZTYxWl93Y0xva3R3YUhVM0ZVbWlfcTB1aXpOU3hheDZzakhtQ3E5Wks2ajkwRktMcnZqbnBCVWtwZHRFdHlYOEtkVmRMMFVTVlgyUXVLN1RpR0dJS2FadTVUUGZEWTJYbkozbzhIcGI0VEhTLUtNcnFGcHlhT1VYd1FGLUFfZFluYndBc3VtQWtzVGlCUm10QzRUZ0JpQQ?oc=5</link>
+<guid isPermaLink="false">3a8f0c8380314bbec44d0bee585a3b7bc9618157206f568c330530f3043c7851</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 23:55:39 +0000</pubDate>
+<description>Artificial Intelligence Predicts Who Wins The 2027 Trinity League Championship Sports Illustrated</description>
+</item>
+<item>
+<title>Artificial intelligence, security, misinformation and deepfakes - The Register-Herald</title>
+<link>https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZ2ZEWlQ3azRmZ0hxeUl5TGl5WlpmTUJMLXE1dXFEUENDUFVtY2k5RmhYWXViMV95eU11T0VTNWlhYjQzeGp0ZzF2TlpXQTNIR1NwRWNZbV9McUNOVnphbVNsOGRYZHh4X2l2elRBakpfN25vbUNWR05sODJ3dHpwTFY0bmRZSFJPb2tibzhHWjhfVVVlYkxSVTdLVzFVNVRwSldXSWpXV3VhUk9QZ2Y1djhzQXM3bWYtSG9BcmN0NXBnajF4UHlDbjBVc1gzcE5haEI5bm5aZFdsUjFIeFY2YzdEVTU1S0tJbHpIQzBxSU1fbTQ?oc=5</link>
+<guid isPermaLink="false">ec360ba28d43f0d2a8a74fdea22fccd1edd86ad2fd21531d7441ecadebd35796</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 23:52:00 +0000</pubDate>
+<description>Artificial intelligence, security, misinformation and deepfakes The Register-Herald</description>
+</item>
+<item>
+<title>New study raises concerns about AI skin cancer screening apps - 10TV</title>
+<link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcFBjM1dEWDdya3puNHlPS0dpSEppZGE4NE54TVZmcUpJbThTTzhqczgweFBCYXUzd2xBWW9ETnZVQlpsNGxXZkJISGtiZUF0ZHY3YVZ5QUM3NG1TSl9zSm14TktuMVdpRWJvVlZJQXRZQnNQZXlTR25UMU10SlMxNFJpNllVQmlIX09zZDhhalNxbGFzUEdLQ3d5ZXhKeWViSDVMa2taT2hWVVR1bE5zZGctWFpjZHJJZmRxY3g5MTd4LXpSR2hvNUo2SkJVbGd0SkZLZHhZUURsa0ot?oc=5</link>
+<guid isPermaLink="false">0082d1f109f0b1b7ec6e8bc12461141f8f1317a6469061c94be7499fdab3395d</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 23:47:00 +0000</pubDate>
+<description>New study raises concerns about AI skin cancer screening apps 10TV</description>
+</item>
+<item>
+<title>What Do People Do All Day?</title>
+<link>https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day</link>
+<guid isPermaLink="false">6850f3a52bed85166aaa5bac27b07c87caab0baf314435d913e7f26b45b9ca9a</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 23:45:18 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Grok 5 and River-1-Base</title>
+<link>https://simonwillison.net/2026/Dec/31/grok-5-river-1</link>
+<guid isPermaLink="false">1ccd002b76f4572a309aad40366aaf00c22955908494ebb8414995f06f0593c8</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 23:40:31 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Plaud – Cybersecurity Incident</title>
+<link>https://security.plaud.ai/notice</link>
+<guid isPermaLink="false">70079174d1ae7aa2aa28dcd06ad8c3c47841205424a6437a6c7fca55cc5151dc</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 23:32:05 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread - WSYX</title>
+<link>https://news.google.com/rss/articles/CBMixgFBVV95cUxObHA4UnZ0clc3YWRTOVYwMmtwVm1PNlZJZjBZR0E0ZGI5UGstbUlCU2J1VVVFdm1vNW42b19YamtnVGpDdDZfdU5vZU83SzhLOWtRUmNjX2JoMURKYnJnNXR3RXFueWx6RGc2ekpPaDhTeHJvZ0htQlNKejhxZVhnLUJkSnVhVEVsQ3lvQk5qSi1lX0lrVGlCdHNHaGo5SzhUWEZwU21DTUpxaDg0Q0dDQXhiNzFDLTUtYjhzbVA0RGlTeUNSU2c?oc=5</link>
+<guid isPermaLink="false">12de952cb9da232c9ff39c2b236b5a63d1a1aa34e56efaf0e2925b336cd28179</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:40:50 +0000</pubDate>
+<description>Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread WSYX</description>
+</item>
+<item>
+<title>SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests - SiliconANGLE</title>
+<link>https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFo2V2Y1OGRmMGlNcXVBalMzOGxxNUJGWnJzcmdSbmZPY0xUX3Exekh3U2JKd2E3Mk9BaElSWFAyWjZWVHJZN2llR0l1Ql9LeFVYb1Y3NTNJVVZtWnNMX0paR1l4dDRQRkFKSk9HbU12eVRMdDlfR0NZUHRsNEIzRW5TMG1TQUgxNy1yT19NeXhCWjJNNlp6cnVVRXAxdUNBRU42M2RvS3JmMzNOMjlkRmRlMUJBQXg3RS15U2JoQQ?oc=5</link>
+<guid isPermaLink="false">0cf801f3f274e4439d2820743e868ed6cbae53bb43df9a44f07804367a4726f7</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:35:00 +0000</pubDate>
+<description>SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests SiliconANGLE</description>
+</item>
+<item>
+<title>Tattle HN: Opus 5.5 is aggressivly checking licenses</title>
+<link>https://news.ycombinator.com/item?id=51139671</link>
+<guid isPermaLink="false">352237b72561a0d128a7e529055ebfb3677163142d49343da7dc2c61c7eb8c89</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:33:02 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Open Problems in History</title>
+<link>https://historyproblems.com/about</link>
+<guid isPermaLink="false">4dea9335562c59e79ab137ea9b39447935fd22b50f3680a47a3e9e5a0b88e393</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:28:34 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Cambodian scam compound exposes AI's role in human trafficking - The Business Journal</title>
+<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxQalN0ZWFmck5rQ05hODYxaG9TQVRtUkpIR25qZ0xBMkZFREQ0T0VjMUpXUDhLWHMtbGhUazlUUXp3UV81WkYwUDBSVGVYcFNyLUNQR19sTVpOUXRnaWRlc3BpcnJqbW5xWXVFQVhXc1hCZmRBZlVlcERlQnhuczd3aERycnc5dw?oc=5</link>
+<guid isPermaLink="false">6e57bf2d27510305f6c3ab04d6952c983495433204e4baf03212ee2b0f5dab3d</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:27:33 +0000</pubDate>
+<description>Cambodian scam compound exposes AI's role in human trafficking The Business Journal</description>
+</item>
+<item>
+<title>Satoshi's miner, the PS3, and a 17-year-old memory leak</title>
+<link>https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak</link>
+<guid isPermaLink="false">610543bedce497715340fe2bf20ac4bb44940d3150d38ef35abcdc0bbad5168d</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:13:04 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Honest errors or fraud? AI audits of scientific papers raise host of questions</title>
+<link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+<guid isPermaLink="false">6503424f519c35ec7463388a024501547e54b259293a1a9093c0ffc727096cad</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:05:10 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Ask HN: Good Alternatives to Claude?</title>
+<link>https://news.ycombinator.com/item?id=51139409</link>
+<guid isPermaLink="false">47bc13f02e6a31c32f7d016fb93ff9a069cd7327196dc25f0c7374a32e6fa302</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:05:00 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]</title>
+<link>https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</link>
+<guid isPermaLink="false">67cfbbb11d2d2b4e0c4410c11fc87f1693d1b2d2eeedf911992c130c223641f9</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:05:00 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>The future of AI is in China, says computational psychologist Michal Kosinski - South China Morning Post</title>
+<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdVlsaThxVkJsWGpXX3QwN3VNc2FQYnYxT3QxZmpTZWFnaW5uWDN3V1U0Y1Y2WUhoOVVNZkRJaXVXZnotTjVfNWxmd0JXQk5FRjlkcUZqNEZvd3o2RHJHVzR6WXVlTjhwaFhTU1A4aXpERnRKb0poVHdxcXphYmpQT3ZaTS1MZGdBR0xHT0NwY2JjMmdUb09ITVh5UkIyd3Y1UGdzRUJ3QUpNNG1neVNpUzYteXlTaHdkUl9v?oc=5</link>
+<guid isPermaLink="false">2d957d59c530c549d8f332173bedee186df3e8038801d3271b7eff9af5f07ece</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 22:00:18 +0000</pubDate>
+<description>The future of AI is in China, says computational psychologist Michal Kosinski South China Morning Post</description>
+</item>
+<item>
+<title>FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and Projections for 2027 - The National Law Review</title>
+<link>https://news.google.com/rss/articles/CBMitgFBVV95cUxPVVpSc2hlanRLQklmRmxmMlBzUW5JWHU4dDlBa0pFcjRFazNlYmRQTC1WWXgzQXVtTGlnWWFzU2FLZkduZjZGNFoxU0JlUXlVRzB6TXFsalFGYklkQlBBbzlKSUdhMVRFSDlNVjJFd0FQWXRXR0xWUWhCZXRteWxDc3hlUFl3ZlF0SDl1bUszV2tfbl90U1ppbTRlNzl0d1BWVUdmbl9vTDdCa3FkUzlsWFNfbUVjUdIBuwFBVV95cUxQZnNXSUFQU1VsckhQNGJsUm9iZjcyXzNfeGNIQWRtY0xNaVlSazRTWENfbDJqWi1IdVZnMmdmT1JKWWJNdzVjSFZaZUd4MktEcElNSnFOR19tZnNTR3dVZlJwTmJXTTFUTEdjUFMxUGxpcVdEU3Z0cm9PQTZkSkdPTDJob1Q3amJVR3BmeU9ZNmFZWURweVFtVDZ3X2hlN3VybnlGcnBqcHlCa21aS3AwdGVJYm1oUWUyU05B?oc=5</link>
+<guid isPermaLink="false">5246a53963a3cc80d3f7e3cfa606923a23f05c5392abfaa0492091705337d096</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:45:00 +0000</pubDate>
+<description>FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and Projections for 2027 The National Law Review</description>
+</item>
+<item>
+<title>Oregon chip company doubled in value during 2026, leading all regional stocks - OregonLive.com</title>
+<link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYWRSQXhWSm5BV2FwbFJOVGdkTmtrd1N1bmdHbDNjUjNLNW4xRTRzY2g4dnZYY3lVSmVMM19WSjNqdWIyYVpYUVA0cVZwQ3AzY19pZEdqYmtWY1NZcTdST1hoT3VSZlV3MnpWQXZ0TG0ybFFVVHJERXN3RW52VVF6R0xCNXNTUGR5bUQ2WGdMYXBXZHFENG54bnphQzk0SDFCZ0RibjN1TG0wNm5sa2lsQUxia2JtTlhqc1NCS2k5NERReEXSAdcBQVVfeXFMT0dCczRaYzlaQV9KM0UyREtJY1IweW16WWdwbHV2LXNhaFNHd0wwQmhmZldZZExSdWY2N0RiMkc1WEFIaEVJRFdRVi1IQWJYNXA0N3JteGZ0TUtFV1lacFNFWnRNUWFwOUVwOE5kRWZUNERGRW9hTlp2ZzZRZE1peHRJZDh6WE9GeTlGb2xLblZtRktwVkVvM0dEOTF0Skp2VlRZOURTN1dKY2NfX0RvZF9LcEJ2SEZJczlObm9kRThGdmtFeEZVTUF2aTFSQjBocVYzVnFBVDQ?oc=5</link>
+<guid isPermaLink="false">a865527f7ebf6546ce54ffa51302edcc9382790a6185b2121a56ac1f9a4627c1</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:42:00 +0000</pubDate>
+<description>Oregon chip company doubled in value during 2026, leading all regional stocks OregonLive.com</description>
+</item>
+<item>
+<title>Fil-C Forks</title>
+<link>https://fil-c.org/forks</link>
+<guid isPermaLink="false">fb09bdee4b229c420f88cc7def606f4d956fe4071c07f978b59c3db1105a949a</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:41:33 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>FAA strikes deal for ownership stake in air traffic AI company - Politico</title>
+<link>https://news.google.com/rss/articles/CBMifkFVX3lxTE1JLXFhb2stQTZhcVlQZW0xOXBMNFdFbUZUbUtNMjlEc0xiaURKV0lSTnpiUlg3WG5jNk93aXd3eU5Ta01qZUlQbEtCaEFrdUFMNURtbkpxQUVzTnVYREMyeVZoMlRoUUJ4b3lMVGV0dC1hVW04bGxpV1BNSFZtQQ?oc=5</link>
+<guid isPermaLink="false">e3b5047de8e5ea67748edc92e6f812cae1719bc8e8e1d7bfa14bd22674d7b54a</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:36:00 +0000</pubDate>
+<description>FAA strikes deal for ownership stake in air traffic AI company Politico</description>
+</item>
+<item>
+<title>Artificial Intelligence Predicts Who Wins The 2027 Mission League Championship - Sports Illustrated</title>
+<link>https://news.google.com/rss/articles/CBMizgFBVV95cUxQU2RWQnBsbDZ2QXdKdnZhLUQzVVd3SzV4MTctUFh3X0szUDJuU0szZkdSZWJ6NHlGc0ZISmpodHBLOXJzWUMtVl9RSVFuUlJaQ3ktVTdVdWwyY3gwcm44Z3ZBRmRBQm1yWFRRVW9oZEJHbk5vRlFDRTJXaVFsYmM2ZkR3aEtjV3N1RkZqeWJHcHM3QUdlNlg2dHNScjdLY0MzVDMzUEl3R0tyb0JJUTM5V0E0ZVNqd19rZFFfNDlrVWptbDVKNnRFb2dNTFdOZw?oc=5</link>
+<guid isPermaLink="false">2ba5853c8d20fd9bae34dd99c8e6048e1ec53c35d015873505fa2e65de7ec666</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:35:12 +0000</pubDate>
+<description>Artificial Intelligence Predicts Who Wins The 2027 Mission League Championship Sports Illustrated</description>
+</item>
+<item>
+<title>Anthropic Blocks Breaches Resembling Hack at Google - PYMNTS.com</title>
+<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWZIaFRBQm42aW1wOEdqdUNuY2pzSXFJV2pFSldoMXQzaXhwZVJaZG1YempmOGJCaGtfR2RwN0tmODRJUE5zVmJ1RjBtNG9hRHh3ZkhmdDYzejdCcGg4NnpDeTlfWjNhWWMxX19UQl9XNkVRYWtwV0NrSUZCaHJRU3dNbnV3dzFtRnMzOTl6VWYyMV9TUUpYZ0JWRXZRNmR4M0tLRUdkZEpGR3BodEE?oc=5</link>
+<guid isPermaLink="false">c0bc25c54b52da1f1c31716111c4ea75aa5fca27dfb39f18ddd6904bad56126f</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:29:45 +0000</pubDate>
+<description>Anthropic Blocks Breaches Resembling Hack at Google PYMNTS.com</description>
+</item>
+<item>
+<title>FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC</title>
+<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5</link>
+<guid isPermaLink="false">3b638d2b34bea3cf4a56cac4cedc6fde8f28aa42d0bf29daf43f19f44fe724e9</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:14:28 +0000</pubDate>
+<description>FAA strikes deal for potential stake in AI firm Air Space Intelligence CNBC</description>
+</item>
+<item>
+<title>Opus 5.6 refuses to engage in jokes about Anthropic or Dario</title>
+<link>https://twitter.com/thdxr/status/2138493207973376212</link>
+<guid isPermaLink="false">61c0c50aa96cca9d155ac60f6b1960a885b9bb3655336a75f75de501cae1c7e9</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:12:35 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>No One Knows What's Coming</title>
+<link>https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming</link>
+<guid isPermaLink="false">dce8919401ef1e3b4e0e9f563d2c3bf617eaac1535293af95c92b4f95ea1b5ac</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:00:27 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Are Googlebooks powerful enough to replace your daily laptop?</title>
+<link>https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop</link>
+<guid isPermaLink="false">d126647b22890edea85ca8aad064911fd19e80c015f664af82c7680967a4d650</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 21:00:00 +0000</pubDate>
+<description>Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?</description>
+<enclosure url="https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg" medium="image"/>
+</item>
+<item>
+<title>New laws for 2027: AI regulations, rideshare safety, new driver’s ed rules - Colorado Public Radio</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE9WVk51NFVQNzlpNFVkRTM2QXZlT0x6ZGo1UEo3dno1WUhMY1JqbVJvZmZOZjBJM1RaQUtMdEh4R2F6RERINldycWQ0WDBMSUhzai04VnItdlR1YlRrRlFhWGowTmtlZ25HMFhDTTNB?oc=5</link>
+<guid isPermaLink="false">643e25496fc4207296381af01220829ddfe1eabd5324e34a836102af0c144231</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 20:52:21 +0000</pubDate>
+<description>New laws for 2027: AI regulations, rideshare safety, new driver’s ed rules Colorado Public Radio</description>
+</item>
+<item>
+<title>These 5 states have declared emergencies over AI-driven cyberattacks - The Hill</title>
+<link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpnSzlhd2ducDd3bzV0Tkk3UDRHUzdGcGg3dUtiYTh2YklUZmdBV3I4NmhXT3ltSVVMWUljV0xHZnlOU1RsYl9WV1lOWWtMbGswOVVTX2NBX2FwSG12bENUNmRtYTh5b3J5cW1CYVdfcnV5cTRRVTdSWWJtUms5cU1peUN1Z2JMekJGeWtEVnJYTWp2ZkwtS3RVclo4eV9JS1BQdEV4TE0xQdIBrwFBVV95cUxQZ3ZXb3ZKNTNEeXBha29jSjZVTVlwRDBPLWpYSkhSMDFzVXc5ZXNYeXdTc2E0Z1dsRUxaSVk1X1hwSFR5c013WkRreHlIeW43X21Cc1J6QlJoVXdoYzA4d3YyblJ4WHZ3RXNNVGMxLWVWSGZJclhMcGFuUERQZHFCSUpvLUtDOEhNOGZQRzVIa0F3RHZwaTdJY2pzZ2EyZ2xLdXZRWEVLRUplVHZzeW8w?oc=5</link>
+<guid isPermaLink="false">01632a1c49c20b68ac5b9305a33ef0e7f4ab53e78478a08c8cbec75522d41a2d</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 20:49:00 +0000</pubDate>
+<description>These 5 states have declared emergencies over AI-driven cyberattacks The Hill</description>
+</item>
+<item>
+<title>Grok 5</title>
+<link>https://spacexsi.com/news/grok-5</link>
+<guid isPermaLink="false">a9bb8718d103af4c394370db3d35a47fc8bc4beb0cf85b82825eeea6a10feba5</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 20:43:39 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>FAA finalizes deal for potential stake in AI startup Air Space Intelligence - Reuters</title>
+<link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5</link>
+<guid isPermaLink="false">19b4f326e477898ffdfec69033bf746a0961fc21e0fad956bbf3bc1e3bf67cc7</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 20:26:07 +0000</pubDate>
+<description>FAA finalizes deal for potential stake in AI startup Air Space Intelligence Reuters</description>
+</item>
+<item>
+<title>New year, new laws: five bills going into effect on January 1, 2027 - KATU</title>
+<link>https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNTV6dndhVk4yUS0ySzByc1FBZnJxQXVVN1hZU0pwOVl5ZVE2UEpkQzFZRU1qQnFaX2VFRmUyUEZ4bmRvRGItc1g2X3oyWWJxTTk0Nnk0UEVZWF9wamtSZkktbGl0emVrdWZYMW5YQ245UHZMNWQwQ1JyZHV1X0kzdkdlaGVOU2p1NjBONnJ4dmplSFBEa3ZxUGxsWjFmUDVwMEdEWmpWdUJET2RUbnBNVXEwRFNXaFZIVnZCTWU1NkdUcDZNSkR1cy1lelBDOVpvWkJuYzVIdWNiVGpIaTM5cTdlUWZMME00aTJDa0xocUxGVldTcHprdEg1NlI?oc=5</link>
+<guid isPermaLink="false">4418699996f427fe0c971863cbc05f8920b90cdad5ee904c9d6bdb7e2efdd69e</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 20:19:33 +0000</pubDate>
+<description>New year, new laws: five bills going into effect on January 1, 2027 KATU</description>
+</item>
+<item>
+<title>Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)</title>
+<link>https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</link>
+<guid isPermaLink="false">6372b3fcb47f8bb01e0bb41a98b3e6903c37f66545a91059cfe0a864d5a37735</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 20:11:10 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Jay Philbrick ’25 selected for 2027 Marshall Scholarship - Brown Daily Herald</title>
+<link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWFlUld4dTJvUXlHaXJINE4tVEJLMGtuYXVDei1Sa3BsNGNOTXNKN0dyMXpDem9CcnRGMFJqTWVmd2FKOUt0VUFVdW03VmFQMWlKSWxKcGd0NC1DR1ktNmlxMU9JNlg0aXpKemNPUjk0SjdLekN2ODFRQnZobzZ1OFJ0OE5Pd2c1OWpUbGdBcm1HcU9lR3FMV0l2NTNBWEVPSXdJel9QNHo?oc=5</link>
+<guid isPermaLink="false">9b83d107da8890be51e92ac32f8049a466f4716169ffecac2fad55c6f472ee11</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 20:07:06 +0000</pubDate>
+<description>Jay Philbrick ’25 selected for 2027 Marshall Scholarship Brown Daily Herald</description>
+</item>
+<item>
+<title>Roastbrief and brandheat Announce Strategic Partnership to Enhance CES 2027 Coverage with Artificial Intelligence - Roastbrief US</title>
+<link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcl9CYk1NUmh3RTBoVzZGei1YTTJnMC1zbzVVR2hrQXR4WDB1a2t0bkhiM2ZCOERpOU92S1Y3WVl1dW1OZWYydWNzQURPN1g1RzF6el80WGpoZjdERzV4UVEzQWxpekxSWXZZRVJtblJPOUJzaGx5QnpobHJIVEhzZFYtVDZHZ3Y3Z0pGRC1NOWU3VTh0eVdwQ0lfeVpuOXZFNFVlMUFaUEFhRl95Ry0zNTFjN2RablpnRXpYV0t5SmdQYm1pTTN2RUNNVkJHUV9qemc?oc=5</link>
+<guid isPermaLink="false">767fbdedbc3f9fc6086278a544f8e953796fb27d9caa0e217fabd6fa006a5ff9</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 20:05:11 +0000</pubDate>
+<description>Roastbrief and brandheat Announce Strategic Partnership to Enhance CES 2027 Coverage with Artificial Intelligence Roastbrief US</description>
+</item>
+<item>
+<title>AI in 2026: The year the race for artificial intelligence reached its boiling point - Ynetnews</title>
+<link>https://news.google.com/rss/articles/CBMibEFVX3lxTFBLeFpKTTBFcWdTMWNYa3FrRFRHSVQ2WWdEa2taa3ZSOFA2b1NVY3RSUjI3dEktMFVwdTlGNXFpZTBRMXZ0MlRXdmMyM3kyWXU2V3F3bnBjYXkyU3F5N1lIam1vUTAwOGozSDVIOQ?oc=5</link>
+<guid isPermaLink="false">cb3bdfd586ef8d3990209007c7033b0740b0198057595a485a09940892124c85</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:38:33 +0000</pubDate>
+<description>AI in 2026: The year the race for artificial intelligence reached its boiling point Ynetnews</description>
+</item>
+<item>
+<title>Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks - CBS News</title>
+<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXN3UzZxOFJTcUdiY2lXaTN4LUhTbXVZZGpkR3A5YnVDamNNaU85Mlc0cU40QXh5ZFlYSWh2eHgzaW5QR0lweWdKUGh5bEJIX2tmZWhiSEsweFdvQzFyUngwU1VBaXpqaHBrMzdTRlpBQ0J2M1R1TU1xWUV4czFWWS05eWFQRW1qdEpxbw?oc=5</link>
+<guid isPermaLink="false">2a9e3fb4d304b815fef8da17f6b50911ac22321066742edd1d498b030dffdbc0</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:36:00 +0000</pubDate>
+<description>Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks CBS News</description>
+</item>
+<item>
+<title>How do you feel about artificial intelligence? - thepress.net</title>
+<link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFlnT2JuOWw5eEZBci05eGlxalZzdlJuRHliODJqQUo1UUpmN1F0SVR1MWVSZ0M5TXJlb1NIc255OFpQTTdtQzMxMnpZbExzamRndWNPQ1poWmFPZGY0Q2V6UHVadmJSbDc2T0FhNUgyY0g1WkdOZi1RdTJJZEozNU8tS3RJc19MWnRpS0VNMUs1Y19HNkVrVEg5a0ZYR2RRbnBZMk1wd1h3ZUktX1R2SzBNUE15Z1lD?oc=5</link>
+<guid isPermaLink="false">093fd058b68bdde352182c8bf0618f058f9cc7e8d9e10d1533ba5b844f2ad542</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:35:00 +0000</pubDate>
+<description>How do you feel about artificial intelligence? thepress.net</description>
+</item>
+<item>
+<title>AI is coming up with math that even experts find strange</title>
+<link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange</link>
+<guid isPermaLink="false">0a9da094656c9387d1ccbb73bd3558cdcb406ee444c59cf4a7e28ce2050b14cb</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
+<description>AI may be coming up with ideas of its own now, including a strange new kind of math.</description>
+</item>
+<item>
+<title>What made California storms bad enough to postpone the Rose Parade</title>
+<link>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</link>
+<guid isPermaLink="false">b7a8ebb1a76e555ee074bc8120a14f64f0702dfee4edff7c157b2a436e332817</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:24:54 +0000</pubDate>
+<description>California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting "extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California," officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Anchorsort: Simple Stable In-Place O(n log n) Sorting</title>
+<link>https://orlp.net/blog/anchorsort</link>
+<guid isPermaLink="false">fb76d997eb167cf0c2e3ff9d47d66f7fe80b35c6a8291421b226a517568405a9</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:20:25 +0000</pubDate>
+<description>Comments</description>
+</item>
+<item>
+<title>Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio - Tom's Hardware</title>
+<link>https://news.google.com/rss/articles/CBMiqwJBVV95cUxQdWtwR1NQX1ZYTzRpeDBRYVJ4VnBwTW9aRnNhSENQS3BBOGpVaHNsaV9ucm5DY1dHR0UzcTdfQW1aRDkyYW5FMmNOeEdJMVhGcjEyWHQ2XzBFTXQtWGlNODd1SGI5a1oyWl9CdEl3TF9scEF6cFZFTmdUTTFFYmRvUW9jUjlLX3NsX0UyRl93emlOUjI4ZzNIc1E4eGhnVEVzcVAzY2xmMmJJVFU3SFdYR2FCSHdYeC1HZGh3aTg5MEhyLVdfYnVzdFhTZEdKR0NWRzZxYm1lNlB1YUJkSFpackVxX21JU3hPUjllemZWX0dTc0UySXdkRHNTeC1CUWFmcWZxQ1l2OV9tQnRFVHhjbUJyMmJ2bl9FNlJ5TkRGNHdmcm82T2kxTFhQbw?oc=5</link>
+<guid isPermaLink="false">56e7b642f9b762d789404c9de23797a2a6cdd3757f7490c14b68d20934e7b554</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:07:12 +0000</pubDate>
+<description>Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio Tom's Hardware</description>
+</item>
+<item>
+<title>AI cannot deny healthcare coverage starting in the new year - 5 EYEWITNESS NEWS</title>
+<link>https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnk3enFUREFZZVVXT2ZxNnh5RHRFWXRabURXVDVDSThMN2h0b29NYlhMTzZPSVcyd3F2U0RmQkJweVZVVmZJQ084UWw4QUE4aEJZUWUtUFpYUUxfeTVsd0tZWUk3RlFIc3hSc01zWk5qeG1DSlVMN2pseWhldzN4V05CWnNTaGktS2RXbmpLOXR5aS1BbDdr?oc=5</link>
+<guid isPermaLink="false">7a8d42f777bdb6d880f062f52ac72ca85a7b13d824b390fb7b5113bd5f160242</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 19:04:21 +0000</pubDate>
+<description>AI cannot deny healthcare coverage starting in the new year 5 EYEWITNESS NEWS</description>
+</item>
+<item>
+<title>River-1-Base: 2.66T-parameter open-weight model</title>
+<link>https://river.ai/river-1-base</link>
+<guid isPermaLink="false">37ed4be5160f9311afcd25ff60f54564304852005e1e54f07c7dd2c58163b9ce</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 18:35:42 +0000</pubDate>
+<description>Comments</description>
 </item>
 <item>
 <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
@@ -20,6 +474,15 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
 <description>From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.</description>
+</item>
+<item>
+<title>The Next Advertising Gold Rush Took Shape Around Artificial Intelligence - Roastbrief US</title>
+<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3VsVGhMUFhMQVF0T2xwSXhJNGJpM0VydS1oMXBqWE43c3EzV2dwN1p5SXNMdjhJWmlsUkFUUm5HZDFtd2JlYTFEWWcwb3c5ZHZvQm0tMHFhUXlydmV4aUx0cGs3NmYybnpGX1U3Q1Q4cGlYSms3VVZHYnBkQnotV0FmcGJmRzQ4NThMTmxVTzE2cXhockx5U2xObw?oc=5</link>
+<guid isPermaLink="false">3418422329a97c7d04efd4ba6464dd7163cae35f551063c810b1130d342d50d3</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
+<description>The Next Advertising Gold Rush Took Shape Around Artificial Intelligence Roastbrief US</description>
 </item>
 <item>
 <title>How artificial intelligence evolved: The Year 2026 - Modern Ghana</title>
@@ -58,31 +521,22 @@
 <description>Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.</description>
 </item>
 <item>
-<title>Packages.ubuntu.com certificate expired on 12/30/2026</title>
-<link>https://packages.ubuntu.com</link>
-<guid isPermaLink="false">ebd822c3755f896c591b0630ee999dfc0a31a67720738256208462ab3f62abbc</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 18:04:40 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>AI whistleblowers seek protections as US Congress looks to regulate sector - MLex</title>
-<link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSjNuU0lSOV9KZHBwUWx5bV9sdF91SEtYTHI4djVNSGZFbWsxRndxRkRLQnp2SmpNZ0dnTTVpRHhRa1lRMUtsZC0xT1htNTdGZnVVTkdIaEt3MXF1aXlFT1B6MUJZN0xENThDMThoaHJNYnozTXNWcE1vdnRMVjFueHdRQ3RWSGx0WGU5b2tULWFmelBaUFd3QTRMN2kxaEpkVDY4QXM3Yk5zQjNvckhDdVFhdm8zY3MyN2JXY0VzclFsdmxBaDc3S3hVQnNuVVBSbld5dWNFeFrSAVpBVV95cUxOZGpNMnBubHNHcXFNd3kwbjlvRlBaWWlfQVVJRTQ4ek40dEVHR09ZclpqVVl5YkFkMV9uMzF6RF9vU2tpaGhleWx6MUpMVXJZLUV0SEl1aHRvWUE?oc=5</link>
-<guid isPermaLink="false">aa31daf2fc09c4e365c59cb1f4191ece46070b4bf7cb37a8eb12ce7f0e694e04</guid>
+<title>This AI ETF Has Beaten Its Peers Over 1, 3, &amp; 5 Years - ETF Database</title>
+<link>https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzlrdXBYVmFTM3NSSUR6Vzl1d2ZmZlZsVWplOWptWnBrTE5neWJiaG1FT2JienJkdlRnRG9kdXZ1U0hpQm5QcndOZHpzdGNkUWVyN0RPd0FNWXpUSTE4bE44QmpLX21mZzJXQzljU0NQZ0VRME5Ydm5jb0tSdWI5NEduNHdwWUFQN1oyeDNJZFhTaTA?oc=5</link>
+<guid isPermaLink="false">d456b1d5741fae6790f73f664c262e81aa395eb7f7725aa0407f71434e1053a4</guid>
 <source>Google News Artificial Intelligence</source>
 <category>technology</category>
-<pubDate>Thu, 31 Dec 2026 18:00:09 +0000</pubDate>
-<description>AI whistleblowers seek protections as US Congress looks to regulate sector MLex</description>
+<pubDate>Thu, 31 Dec 2026 18:12:51 +0000</pubDate>
+<description>This AI ETF Has Beaten Its Peers Over 1, 3, &amp; 5 Years ETF Database</description>
 </item>
 <item>
-<title>International Day of Education 2027: The Right to Education Throughout Life in the Age of AI - UNESCO Institute for Lifelong Learning</title>
-<link>https://news.google.com/rss/articles/CBMirwFBVV95cUxPcU1LZnJYRjlwbGc1eTA3aVY1Y2Y4VENFbDNlWHE1VDF0UFc2eGhoOUJ1NmItNWk5cjFPUUhZWnhPMVgzQzdEQVYyamowMmFCTTVOWGVuakFHcHJzWktWb0xoVEJreDkzVkRyOTZKazZsM01wVjA0VGk1YmZDNWxHeEY3S1V5UWxQSFdHYnpwU1R0dWxJNEhadWJXamE5c2RUR0I3U0dlb1l2bkxIYnFr?oc=5</link>
-<guid isPermaLink="false">64f3a4a55de9bb2f9413c5d5e8d6cac9bd2bdee293ba60a9e07017c345921b47</guid>
+<title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform - Amazon Web Services</title>
+<link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV3ZPd2FmRUZ5Zkw0MlB1NE8zVmRBM1g2RkZIbF9aY0NRZDB4NEc0UW9TR3pBcVdhU1VTYTkzNGJ6eUNCUUNibzVuLXpuOHlQRWJsd2liV3NPRy1tVGxGVmpPd2JBbWlueVVVaGJTR1Y1cFp5WXI5cEdQSDZjS0s3Q3hvR2ZxZ2o1QzZaRVFSRFEwMmg3eExaR2Y0bGFEa2tDa3Vxa0FONzJuQUlfdmNURnV6VFhnZG4wa243dW5YMlJlQQ?oc=5</link>
+<guid isPermaLink="false">c83c577da66afe94513e2ed5cdd3548521096286f67654ee94eecfc64da5db09</guid>
 <source>Google News Artificial Intelligence</source>
 <category>technology</category>
-<pubDate>Thu, 31 Dec 2026 17:48:20 +0000</pubDate>
-<description>International Day of Education 2027: The Right to Education Throughout Life in the Age of AI UNESCO Institute for Lifelong Learning</description>
+<pubDate>Thu, 31 Dec 2026 17:56:15 +0000</pubDate>
+<description>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform Amazon Web Services</description>
 </item>
 <item>
 <title>5 free diagnostic apps any PC owner can use</title>
@@ -96,15 +550,6 @@
 <media:content url="https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg" medium="image"/>
 </item>
 <item>
-<title>This AI ETF Has Beaten Its Peers Over 1, 3, &amp; 5 Years - ETF Database</title>
-<link>https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzlrdXBYVmFTM3NSSUR6Vzl1d2ZmZlZsVWplOWptWnBrTE5neWJiaG1FT2JienJkdlRnRG9kdXZ1U0hpQm5QcndOZHpzdGNkUWVyN0RPd0FNWXpUSTE4bE44QmpLX21mZzJXQzljU0NQZ0VRME5Ydm5jb0tSdWI5NEduNHdwWUFQN1oyeDNJZFhTaTA?oc=5</link>
-<guid isPermaLink="false">d456b1d5741fae6790f73f664c262e81aa395eb7f7725aa0407f71434e1053a4</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 17:40:05 +0000</pubDate>
-<description>This AI ETF Has Beaten Its Peers Over 1, 3, &amp; 5 Years ETF Database</description>
-</item>
-<item>
 <title>2026 was the year that AI became impossible to ignore - NPR</title>
 <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5lT3QwX1NVV3dxdWlyZmstZ1NmVzJ1MVF0QV96M0QwamtMS3pPTUN2NlZ6OXdUNmplWU02c2poWmFScWJISFZfbWp2Ml9HS2pERXBRZE1SUW1nOEJYRTk1Y2xYZzNaMW1SYlBqQQ?oc=5</link>
 <guid isPermaLink="false">139c335e0844119ce818c6372ea8b0e41790ef5358cb6d028faf23875fc60fda</guid>
@@ -112,24 +557,6 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 17:31:03 +0000</pubDate>
 <description>2026 was the year that AI became impossible to ignore NPR</description>
-</item>
-<item>
-<title>NSA warns AI advances threaten traditional encryption systems - upi</title>
-<link>https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmtoSl9ZZllrakJOZFJfSTdiN3hWd0NRaVFkbTdPcFJ0Z200R1pJZmJzN2dic2oyTEV2YWlrUTFJTDdPcXE5dXJ0ZFh2djJ4a3pXRGVFR2JZTlRjRjZCMEtZZXc3VUdtVWtSU1N0RWY0aUJCWDZka2pMNzRiSWp3Ty1MSFBPbndtQ3hMeDB2aWFmQkXSAZgBQVVfeXFMUHNzOHJYRkRvSlpvRXlRQnBIam9jVVFQOURDMmNROGplWEFCLWtmZVJNNkh2ZVI4MFlpVjB5S0Y3ckFBMHl6WU5uTmd3V0FIRFJTODk5ZkdsWGhmWGx5VVJlMXc2S3pqWml2NTlKTEw1R3BLVkpDei1UVm1IS2ZLR3dJZGhjS0VLVzd1QTg2LWN3aElEcnJ5QlM?oc=5</link>
-<guid isPermaLink="false">5abff7c82cf3fbe2135afa923d1f6d90940b120c74a11383945dbe98a50c4a8b</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 17:30:09 +0000</pubDate>
-<description>NSA warns AI advances threaten traditional encryption systems upi</description>
-</item>
-<item>
-<title>Most frontier labs are tracking you, and you cannot stop them</title>
-<link>https://awfulaitools.com/blog</link>
-<guid isPermaLink="false">cf51ae6c2b08624445d67929695764f890d3574cf906af858d4ab74b78d7dfc9</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 17:22:05 +0000</pubDate>
-<description>Comments</description>
 </item>
 <item>
 <title>BigBear.ai vs. Innodata: Here's the Artificial Intelligence Stock to Buy for 2027 - Nasdaq</title>
@@ -159,15 +586,6 @@
 <description>Comments</description>
 </item>
 <item>
-<title>Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology - وكالة الأنباء السعودية</title>
-<link>https://news.google.com/rss/articles/CBMiSkFVX3lxTE85TUdrUURlcEVMX2QxUnNueHBDMXl2dzlZcEdIQWV2MXZ0ZjU4d0lYSmtKQmt3UGJ3V2Rkdi02LUx2My04elgzYmtn?oc=5</link>
-<guid isPermaLink="false">7b9ab3dfc4258f12f25ec48917e4277442dd0e03597eba127301dbd3b5bb3410</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 16:33:11 +0000</pubDate>
-<description>Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology وكالة الأنباء السعودية</description>
-</item>
-<item>
 <title>Commentary: Fearless predictions for 2027, from artificial intelligence to actual stupidity - Havasu News</title>
 <link>https://news.google.com/rss/articles/CBMihAJBVV95cUxNemZVNkMwdVo3emp2WFUxZlNnWjU3em5MYmlHc01zQVlIQ1Zrcml0SG9QNkloR21ua2I2bWx6c09CNHRBUXlJQ2RyWXp2SmxBcXRQTE9vbEpDNTluZmNJeVRZQjFnM0NpdjR0T0VOTjJiTlhYd2RwaU11cGpDYkRERnd4NlRUdjF3YVFicWpjMGZHSjFnMHJpOTUzZENiUFFFZTdqZ0ZHSkd0V3hFN0txc1lXa0lmelZkeWFWcE5BYjhZNGQ5SlQzc3ZWZ0RucTZQeWhxNE1CS2xZRUxtcVZadC1Fb0pNb29kdFpvdUlYZlJMUzBfUmVObS1OazVnTC1DMTZnRg?oc=5</link>
 <guid isPermaLink="false">06882ac475a3dce424213659c8b137589366e2272d2eb55a719150aad3ce6620</guid>
@@ -177,40 +595,49 @@
 <description>Commentary: Fearless predictions for 2027, from artificial intelligence to actual stupidity Havasu News</description>
 </item>
 <item>
-<title>Seven Bold Predictions for the AI-Powered Workplace in 2027 - Bloomberg.com</title>
+<title>Artificial intelligence prominent in 2027 New Year Honours - Computer Weekly</title>
+<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1JuY0RLMGo0MkVhcWFhaFVhckRCOVdHNmtaeEI5YWREQlBSakk4RFFfaHVwMEZ4LXZEaE9VbEJKelhIbGhQNm9CNzBQMGpyTkZIVUtMckFEeGEzU1JSWlFZQVphcVMwTHVsS3d6clhndWlTZDRVSzI2RW5uMHktYUxfMm1Mbi1ESWRNUUN4Q25sM1FDU05PWFN1VTRTdEJQM1pWTWVyOA?oc=5</link>
+<guid isPermaLink="false">b1cdf2d31359c4577d16ed66c22ffabb13e1d4d39b01708705cd8f9919ccec0c</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 16:31:43 +0000</pubDate>
+<description>Artificial intelligence prominent in 2027 New Year Honours Computer Weekly</description>
+</item>
+<item>
+<title>Seven Bold Predictions for the AI-Powered Workplace in 2027 - Bloomberg</title>
 <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEZwMHpjMFE1QmgzbHhTdEN3R190azlyRUdtb1RxNUxqMmI4T09kTXVwXzJ2MFRjaWY3MjNkbGZjcnNZeGJic1JJUjUtWkxfYmRxamQ1UGNEaFpVcEN0ZXkzb1VOcF9XLTVXSERnNEtOVkd1MDdld2l3NG5ac1V0UlV1SFU4cmNZdXNCTk5pZEt6NEpXWUxJVUdR?oc=5</link>
 <guid isPermaLink="false">31ba8dbb47dde10da580d964ad7d01e8cb294bf515b79e9bd5aada0ed7c15c3e</guid>
 <source>Google News Artificial Intelligence</source>
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 16:26:38 +0000</pubDate>
-<description>Seven Bold Predictions for the AI-Powered Workplace in 2027 Bloomberg.com</description>
+<description>Seven Bold Predictions for the AI-Powered Workplace in 2027 Bloomberg</description>
 </item>
 <item>
-<title>Claude sent plaintext chat titles to third-party tracker via cloaked subdomain</title>
-<link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
-<guid isPermaLink="false">63f092ec6cdcd981f9badd4b84e420145bc92108092dead1724d391a1322ec1a</guid>
+<title>Claude Sift Beacon Evidence</title>
+<link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+<guid isPermaLink="false">d6da1f75ced862066da878518053457c681dc6de384f8d984036be430637b678</guid>
 <source>Hacker News</source>
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 16:22:24 +0000</pubDate>
 <description>Comments</description>
 </item>
 <item>
-<title>Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027? - The Motley Fool</title>
-<link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNGl2R1kwUnlHSkk1ZmhfQ25haFhtYWRSM0Vfd0ZBT1ZGdVFVU3RXd1BVeXQyMDRLVU40TDZWVmhKaEVKUVZEVS1ySUs0U2lrUEowSDkwOUtlR0J4ZktCNm5jMzZXWjZXMnVZVDNTRUFvN01QVk9DaHB6Q0UwbngzZlVMenFYbVNERXA1dlUta2FTNFpPWjA0R0hPaTdmNy1XZ1ZkMHNZeEVkN04xOENUU04wdFdMUHdjb214QXl2ZS1Bakk?oc=5</link>
-<guid isPermaLink="false">2e534c53182c439152becdf03e090d27c229ecf20f6a2342244aa7629f0b76c0</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 16:15:02 +0000</pubDate>
-<description>Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027? The Motley Fool</description>
-</item>
-<item>
-<title>The next wave of fusion power startups promise to do it cheaper and faster</title>
+<title>The next wave of fusion power startups promises to do it cheaper and faster</title>
 <link>https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster</link>
 <guid isPermaLink="false">f6cbd15ca35f112ea15e98990abd05aad0889ee10a1d2456b2a437d0213824e5</guid>
 <source>TechCrunch</source>
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 16:10:00 +0000</pubDate>
 <description>AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.</description>
+</item>
+<item>
+<title>Open Source is Not Nough: Doug Moen on Curv and STEPS</title>
+<link>https://alexalejandre.com/interviews/doug-moen</link>
+<guid isPermaLink="false">7b569d273e123fdb6f5883513110f67ce28d6fb28ffc004c8609454519d0da4e</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 16:03:25 +0000</pubDate>
+<description>Comments</description>
 </item>
 <item>
 <title>Nearly 190 new unicorns were minted in 2026 — here they are</title>
@@ -222,22 +649,13 @@
 <description>In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.</description>
 </item>
 <item>
-<title>AI in Medicine: 2026’s Top Advances in Oncology – A Year of Transformation - Oncodaily</title>
-<link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaTdsOXZDWktsXzVmZFVBcDFxdC1CQnNTdll0bEpFZUktb2szQnhDd2ZZOUNEYjRrNTlfNHp2R19PY1Z5WUtjbVc0ZkFETEQxQlJTQWthY1ZjcXJLUWR0Ug?oc=5</link>
-<guid isPermaLink="false">04c81535d76050a24d64cdd6492576f6574a10367cbf482609596e3b11048381</guid>
+<title>AI-powered approach could unlock more powerful magnets for fusion energy - MIT News</title>
+<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU9fR3hfQTEwcWFCXzNucmhsQzFBNFg0XzdqMVdwdnBHUjZOTjhuSjBWRTR6OFY0VmZ1NzBRY3ljX19COGdCdmhBTlpoblFtS1NHWVc5b0UtVmhHdFhqcGtfNXpaUEZfMF9xRlJ5S3pxQURXbXFiYmlEMHZvTDc3U0thZHlrdVpySXdGdUhwZ3hyWmFaejBpc1FYQTA2MVlh?oc=5</link>
+<guid isPermaLink="false">d11005e8bedd9a047700189db2379594c5cefd07e2265b5f89410be32502d8f1</guid>
 <source>Google News Artificial Intelligence</source>
 <category>technology</category>
-<pubDate>Thu, 31 Dec 2026 15:50:03 +0000</pubDate>
-<description>AI in Medicine: 2026’s Top Advances in Oncology – A Year of Transformation Oncodaily</description>
-</item>
-<item>
-<title>Top 10 healthcare AI stories of 2026: Fast-moving on all fronts - Healthcare IT News</title>
-<link>https://news.google.com/rss/articles/CBMimgFBVV95cUxOYndZX0M5NTBmcTFhV1dqTmx2dVBDYWVNRFZGVnBuZ2JPNjJNaHhsektmY1NIQ2czOUdObjJ5d3c3ZmJjWHRWUUV3SndCX0VDRU9JczBEMzJZMEhSX3MyLTVIMms2eFlCdU9IOTVyNEVWb0ZVT1FiQ0pDWmJLYVIxTW1BUXNMc0JKQkI4Y2V5cUlSZFJpV05sZDR3?oc=5</link>
-<guid isPermaLink="false">7a7160173ce31f002ef8a879dd3774220e164d9c9c54118cd58a9bc32b24799d</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 15:50:00 +0000</pubDate>
-<description>Top 10 healthcare AI stories of 2026: Fast-moving on all fronts Healthcare IT News</description>
+<pubDate>Thu, 31 Dec 2026 16:00:00 +0000</pubDate>
+<description>AI-powered approach could unlock more powerful magnets for fusion energy MIT News</description>
 </item>
 <item>
 <title>This Hollywood actress helped pave the way for Wi-Fi and Bluetooth</title>
@@ -249,24 +667,6 @@
 <description>Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.</description>
 <enclosure url="https://www.engadget.com/img/gallery/this-hollywood-actress-helped-pave-the-way-for-wi-fi-and-bluetooth/l-intro-1798004732.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/this-hollywood-actress-helped-pave-the-way-for-wi-fi-and-bluetooth/l-intro-1798004732.jpg" medium="image"/>
-</item>
-<item>
-<title>Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore - Amazon Web Services</title>
-<link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcUxNX3AwZExkT25Fay01NkttX290Uk5tNFhqZFNtZGpLSnZYQnRSd3NKWXVpZjlMQlVNTXRTRy1uZWJ1Y1dLb2doVDJlSWFHT2k4V0VCc2JhX18tNUFvSklYSnljc3ZzOE9NVjd1TG1SY2JJY1JpT3JSUGtLeTlfQnlCbXkxUG85c2ZPWGhJRWVtdl9XSDk2UUIyU2F6S09peU5oejdfRE5telZ2YjdRY0xXOHJYSHpMbzktM21LbXgtN211cVVBUEVLVDFDQ1RVN3ctcjd2Z2Y?oc=5</link>
-<guid isPermaLink="false">51088e203847c6f114df7b3d7009cb273f92540d5bc7eda6b37e779d12c4e36c</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 15:38:20 +0000</pubDate>
-<description>Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore Amazon Web Services</description>
-</item>
-<item>
-<title>Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore - Amazon Web Services</title>
-<link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR09MMnE2MklRYzlXelY4aGZCaVBNQ1NXd1I2OGFLTkF0WlFkN2Rkb3B6WXplZWt4WG90a3VFLTlZZFFlVDh0UTBsZ0FURzk5Sm9faVFoVzNsN1BmVzZITUhMdDNPZ2c4bzlIUXBkWk9YQzdkd21jQnBHcnlxOXFlWjdiczhVejNnbjFPbFJ3cW1xU0JoQmVmMmJvSVk4b2FjaUJuUnJsbUpON2lESXhZNGMzMEtDT2VzelFGcE43WHotRFNORUxyZkNlOTlSamZsUExzenl3?oc=5</link>
-<guid isPermaLink="false">fda906342c5500430893b542ac4d989521350a7380b807e3cb1e7cc192467f7d</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 15:38:00 +0000</pubDate>
-<description>Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore Amazon Web Services</description>
 </item>
 <item>
 <title>Artificial Intelligence trailblazer says AI must be stopped from earning money on its own - Los Angeles Times</title>
@@ -283,26 +683,8 @@
 <guid isPermaLink="false">91a1c19c88690525defec849b0135aa8ed8e2a406c533cff258fc8e7986f5e42</guid>
 <source>Google News Artificial Intelligence</source>
 <category>technology</category>
-<pubDate>Thu, 31 Dec 2026 15:26:42 +0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 15:27:46 +0000</pubDate>
 <description>How Artificial Intelligence Is Transforming Private Investigations and the Future of Digital Evidence : A Conversation With New York Private Investigator Julia Perry Rebellion Research</description>
-</item>
-<item>
-<title>Study maps the trade-offs of quantizing diffusion language models - EurekAlert!</title>
-<link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE41Rjk4TkE5WTBwZ1FpNUdvMEkxODZjbGl5WDhCaUgtWnJUcHZUaW9vZXpPZDM5WjdYbk52TFIzdjBhMUlNdDV4c2R4dEtGZ2R2OWRRTzBsNU9fMGJH?oc=5</link>
-<guid isPermaLink="false">7ce8dc085c5394f15547258f16593a206f75f4fbc30998824a2b3e28cd96c4cf</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 15:19:46 +0000</pubDate>
-<description>Study maps the trade-offs of quantizing diffusion language models EurekAlert!</description>
-</item>
-<item>
-<title>OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</title>
-<link>https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public</link>
-<guid isPermaLink="false">8e5d8bd250222f9148b4969e5705a60cd5c7efb379402c09bc46140402493843</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 15:09:24 +0000</pubDate>
-<description>Comments</description>
 </item>
 <item>
 <title>ChatGPT Desktop uploads local code with training and analytics off</title>
@@ -314,39 +696,12 @@
 <description>Comments</description>
 </item>
 <item>
-<title>Meta AI chief calls humans ‘stupid,’ predicts AI will replace jobs. Then apologizes - Cleveland.com</title>
-<link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVFNWHpJVXpJelJVQzM2T0UxMjNVNVc3VzhkcGJmSUR2WEt0WktNQURaYmFyUUZFSUlpRFJWNHJRR0hrT0MwbFZtRnYtbjdJN0VKWDM5WHBUcjlka256MlNUQktIb2IzVWtJTFYxYWlMcE9tYjZ5aGxqdWZVVS1hMmdkeGtPX3d2enF0THdaX2lodkFxWU9Wd3h6Nzd5STJtcWtXeDNIdXJmTzdxOEhmUkJyTnpCekpqd28tNEFockzSAdQBQVVfeXFMT1QxckMxbnRkWEEzMV8wT2tnUXJTVnR5Y2d6M3YtdkdjeXl0NUlRYW5WRzNfSU1oUjJHSmR3TFp2WDdyQXpDWGR6VDd3ckFkRUNPNTRzMlk1bnpNcjQ3SE9mTVNuLW5jcDVmeUxyb1VFNnV0b0FMQWxvT3dJbEhsV3dfNkJRSWdsX1U2ejdPeVhfdnQydklCYk5ZUk9mR1FzQ1NwZzh0NUgzazdrOVY1YWpUcy00OEM4S2licmRCbmgwdEhlb2lyUkxIZ0lzOF9LcGxDaGs?oc=5</link>
-<guid isPermaLink="false">5a7be5289d28d246c0a4b20e48af06d7aa534f02db5a83d7127a98265fcd7bf6</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
-<description>Meta AI chief calls humans ‘stupid,’ predicts AI will replace jobs. Then apologizes Cleveland.com</description>
-</item>
-<item>
 <title>Niri 26.12 Released</title>
 <link>https://lwn.net/Articles/1117144</link>
 <guid isPermaLink="false">de569be5f718a445e04c69ddcc5d69fdacd665fddd848eca367e0809545e4b43</guid>
 <source>Hacker News</source>
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 14:58:42 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>Home Assistant, beyond the light switch</title>
-<link>https://dr-knz.net/ha</link>
-<guid isPermaLink="false">8dea8568d4f2b3a27d39b34cc9b426adfb4d2ca25cc98775913377f378983983</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 14:51:14 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>US enacts first law banning prediction market contracts tied to war, terrorism</title>
-<link>https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</link>
-<guid isPermaLink="false">0d589935afcafc6d112efecff00196462a38c0e883f904992b49aa20d30f53fb</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 14:48:13 +0000</pubDate>
 <description>Comments</description>
 </item>
 <item>
@@ -359,13 +714,13 @@
 <description>Modern societies are sleepwalking into an AI apocalypse Le Monde.fr</description>
 </item>
 <item>
-<title>News | AI, social media muddy future of hotel guest acquisition - CoStar</title>
-<link>https://news.google.com/rss/articles/CBMingFBVV95cUxOdTVReFRMbk5xdGRINGwyLWpsLVdyb0VyZUFMdVNFVDlhRFJSeGRsWHZFckpxZm1KXzg0MjQwZDMwX1dLald3SWRuVE56ZXg2bmUwVEtzSTRqOEhrMjBsc0hlS3ZkV1pHOWVYeXdaaW5BSGpOajJlaDdmbVZLUE5FOF9qTExqWGFHdjZ0dUVCVlNIdng1MnhrRkIzaTA2QQ?oc=5</link>
-<guid isPermaLink="false">5aec32e48b804507a69060b1b2d075dfa4929352184fee49cbc43309bb81d5ad</guid>
+<title>Wars, Hacks and the AI Race Top Investors’ 2027 International Geopolitical Risk Watchlist - EnergyNow.com</title>
+<link>https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWJ6UUE1LS1sLVdCWkFDNVg0LWtQUk9VbkZmRzlXZkZuNXVoUFI2TTVfUThKaDNvelh5akota0QybHdwaEMwSXBpLXB5RmlENHZhRFhRNTZXQ3dVUHdpS2NfWktTT1lCbV9VclZ1TzBDYW5DcThOb2d6STRicVIzVmFPM1VXT2x3Z2pHNnhQNlVHUkg3aHlEUmlPMXNtb0xGYzF6WG5EYnQxVHZqeHAtellRUGprcUg0U1E?oc=5</link>
+<guid isPermaLink="false">fda4d5d4d0ff3c6cee7a648971f9ad408d8dfd9f9f5a38edcc1235fd597d28d3</guid>
 <source>Google News Artificial Intelligence</source>
 <category>technology</category>
-<pubDate>Thu, 31 Dec 2026 14:28:57 +0000</pubDate>
-<description>News | AI, social media muddy future of hotel guest acquisition CoStar</description>
+<pubDate>Thu, 31 Dec 2026 14:21:41 +0000</pubDate>
+<description>Wars, Hacks and the AI Race Top Investors’ 2027 International Geopolitical Risk Watchlist EnergyNow.com</description>
 </item>
 <item>
 <title>"Good Enough" Local Inference on Mac</title>
@@ -375,15 +730,6 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 14:04:36 +0000</pubDate>
 <description>Comments</description>
-</item>
-<item>
-<title>Data Center Bans Will Face a Political Test in 2027 - Gizmodo</title>
-<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1JBM1A1SExKVTlPZFY4Vk4yTzRUOUg5dE9nbVlDZVJOS0IxeFB0c1FwT2ZQUkMzV2hpd0pUUEotUUJpX2ZyT0RIZExMZ1hObi0yR2hGUkMtcWNzNmVrUy1aSmZtR3JCdld2WjVfUU9weFRiMDczYllFLUZJeEtRTHlYQWtJcVd2T0N6T1hBSm5fSnl0WjlCc0pjdlF2QXRsdm5pcFQ0MkNja1dYS3c?oc=5</link>
-<guid isPermaLink="false">b8a06221fb4b952e222bf77dff3888630fe3a1cc865fb140736b6844db4ae82a</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 14:00:13 +0000</pubDate>
-<description>Data Center Bans Will Face a Political Test in 2027 Gizmodo</description>
 </item>
 <item>
 <title>Black Box: The Chatbots | Life Raft | Episode 4 - The Guardian</title>
@@ -404,22 +750,13 @@
 <description>FAU launches AI+X undergraduate degrees, bringing artificial intelligence expertise to high-demand disciplines Refresh Miami</description>
 </item>
 <item>
-<title>9,502 programming languages in one self-reproducing loop</title>
-<link>https://ghuntley.com/quine</link>
-<guid isPermaLink="false">55be1bd04d8e1412a61ada1198d0b9c0aedb5fce816b1f1625a191a5e5250db9</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 13:55:13 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>Artificial intelligence prominent in 2027 New Year Honours - Computer Weekly</title>
-<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1JuY0RLMGo0MkVhcWFhaFVhckRCOVdHNmtaeEI5YWREQlBSakk4RFFfaHVwMEZ4LXZEaE9VbEJKelhIbGhQNm9CNzBQMGpyTkZIVUtMckFEeGEzU1JSWlFZQVphcVMwTHVsS3d6clhndWlTZDRVSzI2RW5uMHktYUxfMm1Mbi1ESWRNUUN4Q25sM1FDU05PWFN1VTRTdEJQM1pWTWVyOA?oc=5</link>
-<guid isPermaLink="false">b1cdf2d31359c4577d16ed66c22ffabb13e1d4d39b01708705cd8f9919ccec0c</guid>
+<title>Ohio State President Remakes University Around AI, Says Students Are “Guinea Pigs of Our Time” - Futurism</title>
+<link>https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3hNYnh2d2xHOEIxSmFUTnBDVHNyMDlCalhXdlZicUJTOF9CSFd1SzJkTFpKOXF4ZlVzOTIxbWtRS2d5ei13WjByTl9uM1NxNmk5TmtOT3hfNHUycjJqejhKd2VGeU1Hc1RDVmdYd2lrNnU4RVBISVFqNGlBalpuRmhhQ0t3cW9tYlNaQ3lwdlhtS3k3RExiemVSbHV5bTdXVlE?oc=5</link>
+<guid isPermaLink="false">2334b3d2080bafb98bea3e41366978d826432877134182157f40a7ddb2bb673f</guid>
 <source>Google News Artificial Intelligence</source>
 <category>technology</category>
-<pubDate>Thu, 31 Dec 2026 13:27:39 +0000</pubDate>
-<description>Artificial intelligence prominent in 2027 New Year Honours Computer Weekly</description>
+<pubDate>Thu, 31 Dec 2026 13:51:00 +0000</pubDate>
+<description>Ohio State President Remakes University Around AI, Says Students Are “Guinea Pigs of Our Time” Futurism</description>
 </item>
 <item>
 <title>Every browser has to add this privacy switch in 2027</title>
@@ -433,24 +770,6 @@
 <media:content url="https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg" medium="image"/>
 </item>
 <item>
-<title>Kimi 3.2 Flash (332B)</title>
-<link>https://twitter.com/casper_hansen_/status/2138353458055131327</link>
-<guid isPermaLink="false">e02dbea2e8f735df02aaabc7128c9f55868f7637f7afdb2c0dd6f2576b3a0881</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 13:13:51 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>Maybe We're All a Bit Liable?</title>
-<link>https://leejo.github.io/2026/12/31/liability</link>
-<guid isPermaLink="false">8d9bff71c4e7daed1ca2d1d3a923610b1190bdbc74a503f850a13c61db0bb76d</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 13:07:42 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
 <title>News | Hoteliers see industry-wide impact of artificial intelligence - CoStar</title>
 <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTJZRzVnQTZhNEkxOEVFVlpDcGJ5cFp4blYteDA5THFaUF96dVM1N2l5LUxfRWk4QzdtNEQ3NThtbTRyazlVS19wRTNob2lDajJvaVNaRUJFeWlVUmZpcE5pdHVyYmR5b19VZUZDV1Ftdk8yTGJkVWdQSjhnUTJoZVNYb3hDekdIX0FrcGRPeTJIbl9aZjdKeHhDZmwzdFdHN2syYw?oc=5</link>
 <guid isPermaLink="false">d8fcd795b76fee283e57f59dd38a505a6c703b753c6041ad882716e07a6339f7</guid>
@@ -458,15 +777,6 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 13:06:03 +0000</pubDate>
 <description>News | Hoteliers see industry-wide impact of artificial intelligence CoStar</description>
-</item>
-<item>
-<title>AI cannot deny healthcare coverage starting in the new year - 5 EYEWITNESS NEWS</title>
-<link>https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnk3enFUREFZZVVXT2ZxNnh5RHRFWXRabURXVDVDSThMN2h0b29NYlhMTzZPSVcyd3F2U0RmQkJweVZVVmZJQ084UWw4QUE4aEJZUWUtUFpYUUxfeTVsd0tZWUk3RlFIc3hSc01zWk5qeG1DSlVMN2pseWhldzN4V05CWnNTaGktS2RXbmpLOXR5aS1BbDdr?oc=5</link>
-<guid isPermaLink="false">7a8d42f777bdb6d880f062f52ac72ca85a7b13d824b390fb7b5113bd5f160242</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 13:04:03 +0000</pubDate>
-<description>AI cannot deny healthcare coverage starting in the new year 5 EYEWITNESS NEWS</description>
 </item>
 <item>
 <title>Amazon's “indigenous breads,” thought to be a fungus, were actually bread</title>
@@ -502,15 +812,6 @@
 <media:content url="https://www.engadget.com/img/gallery/the-googlebook-launch-was-the-perfect-storm-of-rough-software-and-bad-timing/l-intro-1798663126.jpg" medium="image"/>
 </item>
 <item>
-<title>Goodbye EC-256</title>
-<link>https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</link>
-<guid isPermaLink="false">280058e77338996d0c678d79ef838da9acf127675fc672cae8d7b68d18f23119</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 12:59:39 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
 <title>It Seems Like Everyone’s Aunt Got Them Mangled AI Slop Gifts for Christmas - Futurism</title>
 <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFRXWFh2b1NJdV8tZFFZeHZQdU5jUkhIOGd2bFpQNmRwTXI5dWRSSkMweTAtR3ZPQ1c5Y2FBTndmV1ppaVlTMzRfT1hQMUk3bjRjZHBabmNNb1pYTWZOVmhrM3RXQjdBUTZ3WW41NnU3ZS1WLW9HRWprOW5NRTlITGlEZEl4eDgzSlYwUQ?oc=5</link>
 <guid isPermaLink="false">e853b53a7fa7a8d0b458c360fd05653bf83c3eb6a94d42a6142574f85ad881ac</guid>
@@ -529,13 +830,13 @@
 <description>MINNEAPOLIMEDIA PRESENTS | TALENTTACT™ INTERVIEWS: - S1E3: Beyond the Job Title: Artificial Intelligence, Transferable Capital™ and the Future of Human Talent - with David Edgerton Jr. MinneapoliMedia</description>
 </item>
 <item>
-<title>4chan has now banned real pornography site-wide</title>
-<link>https://news.ycombinator.com/item?id=51131916</link>
-<guid isPermaLink="false">b3c26f3e27925974b8fec7413da95ecd6b0340efb0019a809d942ccf6a1f6d49</guid>
-<source>Hacker News</source>
+<title>Experts make bold predictions about artificial intelligence in 2027 - ABC13 Houston</title>
+<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EUDM2LUI0SC1tRjZZMFlSMVNsTDlXaUZwRkNBdGZyUU9xdWlIV2Q5RGlmS1U2UFRiVnpqM0N6QzUxYTFnODZGSlRZREZJQQ?oc=5</link>
+<guid isPermaLink="false">1f92c234acf483f562dc23f39b60b67f420ebb11858752647e3ff328379977f4</guid>
+<source>Google News Artificial Intelligence</source>
 <category>technology</category>
-<pubDate>Thu, 31 Dec 2026 12:31:39 +0000</pubDate>
-<description>Comments</description>
+<pubDate>Thu, 31 Dec 2026 12:45:15 +0000</pubDate>
+<description>Experts make bold predictions about artificial intelligence in 2027 ABC13 Houston</description>
 </item>
 <item>
 <title>Artificial Intelligence Puts LinkedIn on the Spot - voz.us</title>
@@ -545,15 +846,6 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 12:19:09 +0000</pubDate>
 <description>Artificial Intelligence Puts LinkedIn on the Spot voz.us</description>
-</item>
-<item>
-<title>Transcribe Video AI: How Artificial Intelligence Is Making Video Transcription Faster and Easier - The Hype Magazine</title>
-<link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaGFnYkNtQzJUTUtyQXFSb21HNzgxbXp3SjdqdEpiTTFMY29UYjIzSTdOODQ4Tk9DamVONVRxTmFDdGZ1S3llZmNrQVAzOWZPc3M5cENiRC12UFdyZGg0RGJiSFlJRDU1eEdFVzNORkdUVmJzMzNDRHRmVXJ1WkxUTkxlUFAtZHpsRTNpM01aZWwxNy11akFPQm5tYk04Vnc4WXcwXy11WThKVmxQVG9vd1BhRzQ1U2JiSmNOSl9yV2FFUm0xdXZMUnlZU0wtUnlZbXZfbVhR?oc=5</link>
-<guid isPermaLink="false">a24f1e5e8bb3258263ac74be6c27f24a7476b12b5a1bf756e6b80551d60e196d</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 12:17:27 +0000</pubDate>
-<description>Transcribe Video AI: How Artificial Intelligence Is Making Video Transcription Faster and Easier The Hype Magazine</description>
 </item>
 <item>
 <title>Performance Prompts</title>
@@ -627,6 +919,15 @@
 <description>China: Artificial intelligence should not be monopolised by a handful of countries TodayPress.tv</description>
 </item>
 <item>
+<title>Transcribe Video AI: How Artificial Intelligence Is Making Video Transcription Faster and Easier - The Hype Magazine</title>
+<link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaGFnYkNtQzJUTUtyQXFSb21HNzgxbXp3SjdqdEpiTTFMY29UYjIzSTdOODQ4Tk9DamVONVRxTmFDdGZ1S3llZmNrQVAzOWZPc3M5cENiRC12UFdyZGg0RGJiSFlJRDU1eEdFVzNORkdUVmJzMzNDRHRmVXJ1WkxUTkxlUFAtZHpsRTNpM01aZWwxNy11akFPQm5tYk04Vnc4WXcwXy11WThKVmxQVG9vd1BhRzQ1U2JiSmNOSl9yV2FFUm0xdXZMUnlZU0wtUnlZbXZfbVhR?oc=5</link>
+<guid isPermaLink="false">a24f1e5e8bb3258263ac74be6c27f24a7476b12b5a1bf756e6b80551d60e196d</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 11:47:40 +0000</pubDate>
+<description>Transcribe Video AI: How Artificial Intelligence Is Making Video Transcription Faster and Easier The Hype Magazine</description>
+</item>
+<item>
 <title>Google, Meta and TikTok fail to block California social media law intended to protect kids</title>
 <link>https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids</link>
 <guid isPermaLink="false">c2dab25a1911f3993b70c0b7fd10d2fcb8741a75d9e1fad47110d53fff6ad9a3</guid>
@@ -671,17 +972,6 @@
 <media:content url="https://media.wired.com/photos/6b2b5d86b3c79f39b85df57b/master/pass/Review--Sennheiser-Momentum-True-Wireless-5.jpg" medium="image"/>
 </item>
 <item>
-<title>The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’</title>
-<link>https://www.wired.com/story/expired-tired-wired-prediction-markets-perps</link>
-<guid isPermaLink="false">284f3e0319de3f70d73e00cc813eae005f5d753bd43d03e821112b1948670436</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
-<description>Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.</description>
-<enclosure url="https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg" medium="image"/>
-</item>
-<item>
 <title>WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons</title>
 <link>https://www.wired.com/story/expired-tired-wired-2026-news-quiz</link>
 <guid isPermaLink="false">1d4210ddb63b8c92aab1135724fd61abe508b5cd44b6080cf483bb45aef537d5</guid>
@@ -691,6 +981,17 @@
 <description>How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.</description>
 <enclosure url="https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg" medium="image"/>
+</item>
+<item>
+<title>The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’</title>
+<link>https://www.wired.com/story/expired-tired-wired-prediction-markets-perps</link>
+<guid isPermaLink="false">284f3e0319de3f70d73e00cc813eae005f5d753bd43d03e821112b1948670436</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
+<description>Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.</description>
+<enclosure url="https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg" medium="image"/>
 </item>
 <item>
 <title>US lists which cybersecurity standards are most at risk from AI cracking</title>
@@ -735,24 +1036,6 @@
 <description>Comments</description>
 </item>
 <item>
-<title>The AI Imperative for Insurance and Pension Software Companies - Carrier Management</title>
-<link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVV3c1JrRFdxNGw3V3dRbUQyMWpkeTBTa1JSeTBSaFc5VDZlSkFjb3ZGYmpTamVoZVFvUVVsNlBsd21hTEdQRnhidUxxaDBTMGkybnI5amh6Z3l3RlhwVGdhbDB0Z0xubFdtV0F2Q1FuaGYySlloU1Y1T2hRTXRFM2dncklHWXRRNnRhSjFwbnlQb2taclNBYk8wU1J0ekd2RHF5b3Q0ZFJVQU9xU01YdzhoM252dW5HSjhibFl3?oc=5</link>
-<guid isPermaLink="false">da62ba7c49828802ac02175dbbc686e7eb4ea176a44c02974cb50e6ac450c3cb</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 10:04:26 +0000</pubDate>
-<description>The AI Imperative for Insurance and Pension Software Companies Carrier Management</description>
-</item>
-<item>
-<title>Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be. - The New York Times</title>
-<link>https://news.google.com/rss/articles/CBMiekFVX3lxTE81RlZjclNhdkJxNnQ2cVZLOWhFOUVUV2lXV1dOY2V6RWVSTVYzZ3hYVFZDbG9jdFRqMHZIYWJUcDE1N0RFOGxzS29LRms1bnZEUkZMalFGczBSZ0F1RGVQQWFvNmYyelgzbW9NOVJMX0hpSjlCSk1zTkd3?oc=5</link>
-<guid isPermaLink="false">287c02135c03b33661be7a1853baf758032a30bebbe3059aea306c6fc863ce38</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 10:01:21 +0000</pubDate>
-<description>Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be. The New York Times</description>
-</item>
-<item>
 <title>The Best US Mobile Phone Carrier: AT&amp;T, T-Mobile, and More</title>
 <link>https://www.wired.com/gallery/best-mobile-phone-carrier</link>
 <guid isPermaLink="false">21e012cf21c8c3ff876ba6c9697b3eeb2e6293b16169fa4de80fcc41019ed8aa</guid>
@@ -793,33 +1076,6 @@
 <description>Artificial intelligence in 2026: A year of shifting agency, authority, autonomy and authenticity The American Bazaar</description>
 </item>
 <item>
-<title>ARTEX attacks and how to stop them</title>
-<link>https://stopartex.com/ttps</link>
-<guid isPermaLink="false">ba394071d5db7f27f95eaf12af815945168ab9a7264609e303a89b8d6630a692</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 09:42:04 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>Artificial Intelligence Threatens Internet Security: The United States Raises the Alarm - FrenchBreaches</title>
-<link>https://news.google.com/rss/articles/CBMilwFBVV95cUxOVzBsSjVtUU9FSmVIYTJOU0RUY3lJVmpJbHlMSlNVdjl5MlI3cVV0dEIwTjRXYUNzaFZON0xGTjhaUlNTNXVyVWpRWW50SFhiSDM5VExyOTFwVTdaY25RTkJaS0EzSnNWN1JNMTJLVkVoTjlDYWZpUnlxTjJUYXc1OVpDck9RUVpuOWpWejRJYlhjWE9OTzdR?oc=5</link>
-<guid isPermaLink="false">13a99b3719fcfed66c9babf58cdcbb4d7b085fbb44053faa25a7f4c324fdbb39</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 09:21:00 +0000</pubDate>
-<description>Artificial Intelligence Threatens Internet Security: The United States Raises the Alarm FrenchBreaches</description>
-</item>
-<item>
-<title>Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate</title>
-<link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
-<guid isPermaLink="false">e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 09:16:33 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
 <title>AI is advancing colonialism and slavery. Do Americans care? - National Catholic Reporter</title>
 <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDdnSnRmY3FEYlZuZUVVaUgzRllVeFZiWWxBa0VIOHhQSlZ1bXN1UFFNRFZjbUI3S0Z0T1R0dzhQYXFOTVBzV211bFF2M0JkYkdWSnJKVVNhVGtDdjB4ZTJfWExfWDA4X01ua09Ca09kX2ZReldjME9MaENneV8wQk5DMmFOSWlybFdUaWNLNXlrcjhuVGxaMlhCbkJocEhEWkR3?oc=5</link>
 <guid isPermaLink="false">b07ddf02922506abbf8aca1bccbc4c1a52e1d651e389341b68477803221feb9a</guid>
@@ -827,60 +1083,6 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 09:04:45 +0000</pubDate>
 <description>AI is advancing colonialism and slavery. Do Americans care? National Catholic Reporter</description>
-</item>
-<item>
-<title>AI Q&amp;A Part II: Artificial intelligence, security, misinformation and deepfakes - The Daily News of Newburyport</title>
-<link>https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSDJGdFdxRlhCT2p1UDI4Rl85UWJwNG1EeHREZF9lT3lJX19mQ19qRThEcFh5NW1sTWNyejRuOXRaSjBibXBhM3FYS1BIY2FQR2VwOGpYSU12ZnpCUjdpcFIwdUxVcnphTHQzcXVGLXJSUWZsMjdVQk1qLWZWQ3ZrVk81X0U5S1ExaFk5WWJKSnVRaWNySjRSd2twXzlHVFd0UEFVNzJGRXQzaGZzbUtKeGZMQTRqM3VJRFEwLV9TWjF3N3FVcjFtNS1MNkF3Ulg3TXYxU2ZRWDlYRXRYdkhILUd6OXJFSjI1b0pSb19iS3piaUR2NTBScWw5MTU1bVlLVk5mYk1HNTM?oc=5</link>
-<guid isPermaLink="false">6714b44f8d43a3130b59343a7bc95f11f6e6292f0e3119ff32516ee392af46e1</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 09:00:00 +0000</pubDate>
-<description>AI Q&amp;A Part II: Artificial intelligence, security, misinformation and deepfakes The Daily News of Newburyport</description>
-</item>
-<item>
-<title>Claude Sift Beacon Evidence</title>
-<link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
-<guid isPermaLink="false">d6da1f75ced862066da878518053457c681dc6de384f8d984036be430637b678</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 08:50:46 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>AI Voice Cloning: How to Spot Scams and Protect Yourself from Identity Theft (Part II) - Telefónica</title>
-<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzBRbC1ia2l5akxQNEJPc2F4RzdodElFWTNSU3hlWlpoZDhaYTBKc21TcVg3cHprTkdLYmhZMnVaQ0c3Y1VzQ1lWZUR5ZGxWWGt0bDNNLWRtamF2eXBtM2pRLUdfNUFKUWp0Z3dCUGVVd3V1MVhvRFE2cng5NmxJS1NOeHlaTU50RTRxRHZ2dFhjZw?oc=5</link>
-<guid isPermaLink="false">bb7cc1cd2e81a9273b2dd0deb385aa768c45cb68f269fe8716d866209d2d6ddf</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 08:30:00 +0000</pubDate>
-<description>AI Voice Cloning: How to Spot Scams and Protect Yourself from Identity Theft (Part II) Telefónica</description>
-</item>
-<item>
-<title>Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</title>
-<link>https://github.com/sunmodza/picgrep</link>
-<guid isPermaLink="false">26dbd1c64f7727fd1edf5bc6395047f4a77dd8847671d436e8ab35132d352ec9</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 07:55:34 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>Chromium, The open-source web browser Google Chrome is built from, is in F-Droid</title>
-<link>https://f-droid.org/packages/org.chromium.chrome.fdroid</link>
-<guid isPermaLink="false">226330529e2c00fb95a0db93159275fa76b4fd027ffcbc9239222fd3bfa54d08</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 07:49:12 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>Generative AI certification test gains popularity as Japan lags in AI adoption - The Japan Times</title>
-<link>https://news.google.com/rss/articles/CBMimgFBVV95cUxPYWpZUDBZVXFudDJXNjZVaFlZQXdaTEx6bXgzanF0UC14RUZpV3A4SC1NeHJSVUhjdDRleVB1bkhpU0czME5rN3F0UDlSOU96MnBQNFZQUjJRQ3ROclZrUjJzZGhwc2FIX3ZyNXFBME1UdnNzeXFKQWQ1UVZzZGI0TkxCV2dWUTZjazhRbzlwME9ERnoxNlJwcVlR?oc=5</link>
-<guid isPermaLink="false">30bfcb4882acf4093d0c4413179f2b6d79ac584b165d7054f53ccdb0722e0315</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 07:43:16 +0000</pubDate>
-<description>Generative AI certification test gains popularity as Japan lags in AI adoption The Japan Times</description>
 </item>
 <item>
 <title>2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence - Atalayar</title>
@@ -899,15 +1101,6 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 07:15:00 +0000</pubDate>
 <description>Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence Politics Today</description>
-</item>
-<item>
-<title>Beyond Artificial Intelligence: Are Humans Becoming Less Intelligent In The Age Of AI? - BusinessToday Malaysia</title>
-<link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUVIzV1ZMbF9JdW9PbUR3aGdaeElGcnhVYmZ6THlGc0V5T3Roc1dVNWg5a1BMWTVCeDVhb3pQaGtybEVab3lISE1hbVA4aHd2MkVsVFVsalJUNkpIa0U4YWY2Nk9kYXJXQ2hKT1BhR01ieWFmLVdWcldBNU4tRkI3RHJVS3ZoNXctaFZ1d1haMmV2cmJ1VlNEOFpuN2ZtS1cxckFWSi1TUmtEaG1EcVFISXVUdWRCNEd3SkNQb1VHdjhqQk9tUmtPaA?oc=5</link>
-<guid isPermaLink="false">4109628d444111a6dc008f8848492611741117cf1282d2ea125abb84a78db6f0</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 06:20:45 +0000</pubDate>
-<description>Beyond Artificial Intelligence: Are Humans Becoming Less Intelligent In The Age Of AI? BusinessToday Malaysia</description>
 </item>
 <item>
 <title>Trump signs Death Bets Act banning prediction market wagers on wars and death</title>
@@ -939,42 +1132,6 @@
 <description>Video A look at how artificial intelligence evolved in 2026: The Year 2026 ABC News - Breaking News, Latest News and Videos</description>
 </item>
 <item>
-<title>NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others - Gizmodo</title>
-<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm1OZEJtRmdZbFlXdzJ2M0ZwZW9EN1dvd0JvUlk5cmdfT2xGdnB3RGZUX0cxQWpHSWJDcmVPaGlGUGxMS3hmZHNrU09DTGNWa29GeE1WdWQwXy1rMkhKRnlEaC1ObzFLUi1RQjJxOEhiWVR0WUJ3Y1ZZSVYwRnpZakxLRVlZeFFXUG1DVmlpSGoySDNfTG5nekhxaG9lb3E3WmE1RGE0QjctT1pqRXczTGpiZjlSOTh5d3Mw?oc=5</link>
-<guid isPermaLink="false">1eff717d5478f496d657f1a5e91a4f81353c2dbe6fa9929eefd0ada59869ffc6</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 02:48:24 +0000</pubDate>
-<description>NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others Gizmodo</description>
-</item>
-<item>
-<title>AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian</title>
-<link>https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5</link>
-<guid isPermaLink="false">cefa13ffc4b6c79393b2e73f2abaa2de4875b3809f8a90a45ffd7faad77a7569</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 02:30:00 +0000</pubDate>
-<description>AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert The Guardian</description>
-</item>
-<item>
-<title>Computer, Please</title>
-<link>https://computerplease.dev</link>
-<guid isPermaLink="false">b1f729ca56848dc95ce5fb86d22934c332154b87860f36686dec6dd9941ce274</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 01:19:32 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>2027 California employment law updates: Artificial intelligence and workplace surveillance - Part 1 - Daily Journal</title>
-<link>https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeVB0MEI2Y2c5ZzRHWjJQMWN2SlJXdFdBT3ZJcy1pSzFKVGQ3dkxqZTd5R0JueHcza2FKOTA3S3N4NmV5WWRTTU8tcl9iUmJ5c0ZKbVN1dHl2TzUwcjhUUm5veUNpdWMyalgyWXVTV0d1NkQ0OGxnTjdhYlUyLVRYRVZ3WVFNRHpEYWZwcWEwM2JXSG13MTN1WE01eHhfMnRNSTd3Y3VSMF9kbmpRa21oR0p4eEVGMUtLWUtZVlB6Y0pKTGNOV1pILWdlNWtENXd6TS1KRzkwVQ?oc=5</link>
-<guid isPermaLink="false">ddb1bb05ad4b1de8e810f93db6dea6910aabfbe2be3542fac44bd6d83043f33a</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 01:10:24 +0000</pubDate>
-<description>2027 California employment law updates: Artificial intelligence and workplace surveillance - Part 1 Daily Journal</description>
-</item>
-<item>
 <title>‘Artificial intelligence is not God and cannot be God’: What LDS Church is teaching about AI - East Idaho News</title>
 <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxPNW4tSGo5T2E4ZWdLLThjeTFiVVYyZ2FGdlNiaXBVM08xcUY3eENxUzhqM1c0dEpQQkpqdWxoU0N1Q1UyN0NLWWdfMmZyODl3UHhRTnRjbFMxaDU1c3FLcU9kUzA5UTJXUFU5RWNXQzB2cjdLYm9GUEw5X05scm05Ri1KT3BQbk1ibkFCcFVTR1lpMG4yeGJsQ2VzcHlyV1lCNE9NRVZ1TDB1TWxHaVRKVk1zWWg4NmpVeHNNaXNqc2RWamJiUWhR?oc=5</link>
 <guid isPermaLink="false">1ae4a74cda4b2b369d4e98ef39f3aa755eb6f947bd8f854a05b3c5e5d2c7a725</guid>
@@ -982,15 +1139,6 @@
 <category>technology</category>
 <pubDate>Thu, 31 Dec 2026 00:30:00 +0000</pubDate>
 <description>‘Artificial intelligence is not God and cannot be God’: What LDS Church is teaching about AI East Idaho News</description>
-</item>
-<item>
-<title>10 industries to watch in 2027 as the global economy transforms - Ticker News</title>
-<link>https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmpwaUh4Zko4SkFsZUQyQ2NGWmJ1b1F0RnY5amtxaDRKaElqS2ZZVG1qYVJiLWJLVndmLURmNkZGUkZreXJWeXhXalJHRG15TUpWX1doUTBiWXZxaDNSUE5JN3VwX3VvV2FaSkpsTnV1cDVTaEpXOFd1dnF3dW9xY2VxNWMzQU9PTXhuQXVQRQ?oc=5</link>
-<guid isPermaLink="false">db1a7cf436dc4a15cc68c8e448c278878549a6786d1cea8fcc81e4eea4d6d17a</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 00:24:12 +0000</pubDate>
-<description>10 industries to watch in 2027 as the global economy transforms Ticker News</description>
 </item>
 <item>
 <title>The TVs from CES 2027 that have been announced so far</title>
@@ -1015,24 +1163,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Cryptographic Algorithm Transitions</title>
-<link>https://csrc.nist.gov/projects/crypto-transitions</link>
-<guid isPermaLink="false">3f5565af2f0afc731ebe8f3d4ce4c89ed090bdcbf8a2944759f38ae7de2aad8d</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>Will artificial intelligence bring about the end of capitalism? - Digital Journal</title>
-<link>https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0VtdnAxeEhYaDhRbzdOeDRpUEVvczJnT3RWdl9CWjRVM1ZlUlFGWHM4Zy1SdFJqMFIzX29kMVlaNFM0bzdhaS0ta0FhSDZzVDdtRFUzTTk3VndXSXF4dXVzVHpScF9uZzM3QzV4dXV6eHZGaHViZkFpMWluZ1p1TXY1VUpOU0pxcWJiX3Baby1qdnp1UFlDTUZpNmZXOFlRaXhzRg?oc=5</link>
-<guid isPermaLink="false">8207a97404415ea1e6a1f41e8e49eb87038c9e8fa64312c36f53e5bf37881a5b</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 22:46:12 +0000</pubDate>
-<description>Will artificial intelligence bring about the end of capitalism? Digital Journal</description>
-</item>
-<item>
 <title>Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules - 6abc Philadelphia</title>
 <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxPdkY4ZlVZMW1mU0hEM3k0QjY1ZFlQSkFCS2VINjUwcVBGbUl0V01memF6TThBV3h3anlLWGhycnlJTDFDVFZaMlZpYWloVVdRWHEyQnhIX0hHeHZtOVhodnFZUE9INW1VRHlRSGVibndKVmdHSURGaVdqQUxIYWh5a0lYalRQd1pHWnZSTXMyMDdCOGx3OTd5QXNzWmZsa016OGtYV3FvVHM1cXlxUUln0gG0AUFVX3lxTE1jWkVLNFJWQzh6S19xSUsyMWtiMExzYUoydTByMW95MmdHbzJPa2x2U3dKRDJxNjE0Nnk5eHNDcEx6ZkJCYnk4WUlQNzhnamtPUFpyTFdfMTZvUHZyNWlPSGlWam5zYTZwMzEtRE5pNkc3X3F1bXpsTXJweUY0TXVQSDB1RmZqaDEzbXdzeFo1aWplX2VwSHp4ZHh3a3ZUcXJyUmVRM3d5M09IVFp1NlVMYmpuTw?oc=5</link>
 <guid isPermaLink="false">d7655423757dcebb91f5f6c0c2a73a843901176e32fde045be859a1f0acb6088</guid>
@@ -1042,22 +1172,13 @@
 <description>Gov. Mikie Sherrill, Gov. Josh Shapiro among 5 governors calling for coordinated AI rules 6abc Philadelphia</description>
 </item>
 <item>
-<title>Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - Yahoo Finance</title>
-<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnliNFphWnFNVXJJQlZpdHIwQmlQSlhEM0VTQjdZR3VJNGZNVTRnR0k5Q0JpRTNuTkJIenkweUdxbGxMWmhrTmpUWnVOZTExdlVISjJIY3NaLUFpN29rZ0dpY1pQNEgtbktTQi1Pc0ZOSkNadUxjcnpqdFRrWGlhcDRWQ0tKRi1pMFZ5LTBTdlJ6S19BdnFpYg?oc=5</link>
-<guid isPermaLink="false">a8da3f26b92a77370ea42efe943570c0fa6e935f798d0212cb8ce27c8ebf21f7</guid>
+<title>Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - Nasdaq</title>
+<link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2w2bWdiZnQzdmtnNUFCUXBhUVRHSjJNcFdmSVFBdlo4OXJOZ1JXWm9FbjlZczZqX0N5NjEwcm93amx3Z1lHR1FGZ2lHSDBWZ0NPOXNWalk5WExRRmNjcUEzQTJnVW8yTTlkNi1YZ3dUaGV5RjltSjFYZk52dEZGbmZGdl94Qzk3WUFtSkFIWS1oemFYS3MyX3RFSGM2eWxfWTAyeG5NZnBfTkowMER4SGJpOA?oc=5</link>
+<guid isPermaLink="false">b07fed1eb936f8d826534cd6d2a92201817b0ac15d2d1597e00cda4c4f691b76</guid>
 <source>Google News Artificial Intelligence</source>
 <category>technology</category>
-<pubDate>Wed, 30 Dec 2026 21:35:01 +0000</pubDate>
-<description>Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now Yahoo Finance</description>
-</item>
-<item>
-<title>South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WSPA 7News</title>
-<link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXJ0RFFSMllFb0pyQW81dmRfbmxuc1dyWExqVUw1ckVWZ085NGZ5RkxDaC1CTGNPcFBlTEFuRWJEMGUxbTZHa1laRExtZklHWG9WTlp2eDE5cXBpS3BLVFNsQmc1MHJ5T1oydXN3eTlCNlM1MUxYU29SeUxNTURxV2pxc2VpaVNubTU2WVRJMkV0M19HVUNTUGNuYk9EVjk4dlRXRjBlYW15U1ZUUmtOTkoxM2Z0NWhtbzZzb3A1S2JjNzg0bUhIdQ?oc=5</link>
-<guid isPermaLink="false">eefd9c1d15374cd1675698a67e3532fafd4ab604a1256aad347bc922b0e495ab</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 21:26:34 +0000</pubDate>
-<description>South Carolina bill proposes artificial intelligence restrictions on medical coverage claims WSPA 7News</description>
+<pubDate>Wed, 30 Dec 2026 21:35:00 +0000</pubDate>
+<description>Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now Nasdaq</description>
 </item>
 <item>
 <title>Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - The Motley Fool</title>
@@ -1091,15 +1212,6 @@
 <media:content url="https://www.engadget.com/img/gallery/why-wind-power-isnt-as-practical-as-solar-for-home-use/l-intro-1797181993.jpg" medium="image"/>
 </item>
 <item>
-<title>Domyn leads Italy's bid to host EU AI gigafactory - Reuters</title>
-<link>https://news.google.com/rss/articles/CBMinwFBVV95cUxPckoxYkRDQ1FTLTRvWnBxOXNHNktnTmZYak5nSnA4cUVNWDVUNFVVWlc5QVZTc180RVB2ZVhDV3FpVUtTUTR4U19tT0lHb3M4Ym9Zbjlka1dXTFBnZDl1bGpidEtBRk93dnQzVzFZTlFrU0FHeEZxUnlpcUllalFvc2lzSE1DbnMzZVJ2dy1PdnhET2M0MThDNUJCeU1uZ3M?oc=5</link>
-<guid isPermaLink="false">f0da014fd5613aa98535d505c6fb6a357e58c3228c7ea2f12ebd19fe3793beab</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 20:33:00 +0000</pubDate>
-<description>Domyn leads Italy's bid to host EU AI gigafactory Reuters</description>
-</item>
-<item>
 <title>Samsung is bringing a TV-sized OLED gaming monitor to CES</title>
 <link>https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces</link>
 <guid isPermaLink="false">8db7af5db208b6c92c137654ca19ea99adf4785ebf0184ddc54eef55422f8abc</guid>
@@ -1129,15 +1241,6 @@
 <category>technology</category>
 <pubDate>Wed, 30 Dec 2026 20:07:49 +0000</pubDate>
 <description>2027 Issue Preview: Artificial Intelligence in Public Safety Conduit Street Blog</description>
-</item>
-<item>
-<title>Opinion | This May Be the Year of an Intelligence Explosion. Then What? - The New York Times</title>
-<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OVUprMHcyZy11QjJwcWFlXzZRUTBreTI1X2lLSXFfMmJUamRFRnprbGRYc1NWeTRQY3FaenZmU1hLd2Rldjh5UmxleVpMaFNEOExlMTBKMnd3RktacEVuWXY0OFFzdw?oc=5</link>
-<guid isPermaLink="false">3fa0de76379c7785dcc212f112284c05c86e2ec74efee86809eff463c4ca9820</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 20:01:00 +0000</pubDate>
-<description>Opinion | This May Be the Year of an Intelligence Explosion. Then What? The New York Times</description>
 </item>
 <item>
 <title>South Carolina bill proposes artificial intelligence restrictions on medical coverage claims - WCBD News 2</title>
@@ -1196,6 +1299,15 @@
 <category>technology</category>
 <pubDate>Wed, 30 Dec 2026 18:19:56 +0000</pubDate>
 <description>Artificial Intelligence in Prosthodontics: Current Applications, Quantitative Performance, Robotics, Challenges, and Future Trajectories in a Comprehensive Narrative Review Cureus</description>
+</item>
+<item>
+<title>After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Nasdaq</title>
+<link>https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGZnUE8zVEsyTW8tVGlwUUFnVjRaVnRINXR1a0psMHdpR19ZMTBweElwRm90cTFLSjFVdDJ3Uk4xSko1RFl0UlFLZ2xuQXREdUFlSXkzcGVxaU00RllNRUd5MHVzZnJXWkpLUXRXM0VIcnBrd3pOaVBlSTlNdDNRazVnc0FieDA3cldfSnRydkp0ZlM4ZGRoSlFJZ2tESDRDSGZmd2tn?oc=5</link>
+<guid isPermaLink="false">04e9651eda40708915e04293937e6d521ec1e56a679341505f1514c540ec3aee</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 18:07:00 +0000</pubDate>
+<description>After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever Nasdaq</description>
 </item>
 <item>
 <title>Public Arts Commission opens survey on artificial intelligence in public art - Green Bay Press Times</title>
@@ -1303,6 +1415,15 @@
 <description>While both have plenty to offer, there are differences that could make one a better fit than the other for you.</description>
 </item>
 <item>
+<title>How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times</title>
+<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5</link>
+<guid isPermaLink="false">0c6dd99abf38fb7fd4dbc7c5e0a1636670a4cdaeced94e5de1449a59c2a2361f</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 15:27:25 +0000</pubDate>
+<description>How Elon Musk Copied Anthropic’s A.I. and Got Caught The New York Times</description>
+</item>
+<item>
 <title>How to get the AI pop-ups in your Google Docs to go away</title>
 <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs</link>
 <guid isPermaLink="false">fd4f1e2541cf0cd0b5000af3fbaaec43d4f46769aac8391ff5504d00ca57147a</guid>
@@ -1332,15 +1453,6 @@
 <description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.</description>
 </item>
 <item>
-<title>JD.com to train 100k engineers to run robots remotely</title>
-<link>https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely</link>
-<guid isPermaLink="false">2e497bf2e99785ef0bef35e9553941d0dfde26e93f3f49571a4ce002a253bb9d</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 14:51:36 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
 <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
 <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
 <guid isPermaLink="false">8fc32d8966601f43d36d540948b4ea82ece801097652a03e8e9e186dcd531734</guid>
@@ -1352,15 +1464,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Show HN: Raxis – I rebuilt PyTorch's core to understand how it works</title>
-<link>https://github.com/pgmesa/raxis</link>
-<guid isPermaLink="false">8879c066f32c0f32b4eeb7870ad899ce6d9179b7db1e0a41f3e6c247227b67a2</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 14:05:21 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
 <title>SwitchBot’s new AI Art Frame made me rethink color E Ink</title>
 <link>https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on</link>
 <guid isPermaLink="false">ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721</guid>
@@ -1370,15 +1473,6 @@
 <description>Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the […]</description>
 <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>NEJM Artificial Intelligence Introduces AI-Augmented Peer Review: What Does It Mean for Oncology Research? - Oncodaily</title>
-<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5neVdWa2Mxbml6Qy1wWVJWSVN0elo4Z2xCSlZKZXhSbWJJYmxVbE5ISzNDOXRsdGZhRWM0RmI3ZEtOSDMtVVhiTnQtc0pkZk03VXBBVWlSR2lVSkRCU240M3pVSi1KQQ?oc=5</link>
-<guid isPermaLink="false">b3d21c7e89f01374d6d28aa962538988af8c4d722d783c82259229160afde6c6</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 13:20:48 +0000</pubDate>
-<description>NEJM Artificial Intelligence Introduces AI-Augmented Peer Review: What Does It Mean for Oncology Research? Oncodaily</description>
 </item>
 <item>
 <title>Will Face ID ever be available on Mac? (And why it isn't already)</title>
@@ -1492,17 +1586,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg" medium="image"/>
 </item>
 <item>
-<title>The year AI hacked it all</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
-<guid isPermaLink="false">0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
-<description>2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’</title>
 <link>https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy</link>
 <guid isPermaLink="false">82a9876b36cf5e093873d2dc7a1a58b8197ec209afb6da2f59248df362637e29</guid>
@@ -1569,15 +1652,6 @@
 <media:content url="https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg" medium="image"/>
 </item>
 <item>
-<title>An artificial intelligence to identify households left out in the cold - Materia Rinnovabile | Renewable Matter</title>
-<link>https://news.google.com/rss/articles/CBMiowFBVV95cUxPbWV3aC16MDVLMnJtNFhldDE3WlBPMkhSV1p2LU45MDE3RGNFcVQ0U3I5MjdSbUpZNUJ3RFJ5UUR4eTZtMEdUeklIbVJ6Y0s2ejRSaDNvZEs3SWN1NnVoSlhPU0dOM2hmc2tNZmlldFgyMzVEOWJNNXRDdDdmRUM0RzhXVnIwVTZCR1dlOHN1c2pnTlFXZW9jdHNqRUtQQWM2LTFr?oc=5</link>
-<guid isPermaLink="false">d56f3871baf14b86849a534a569c8168a7b392f5c69b8233ded93cb762091245</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 10:40:18 +0000</pubDate>
-<description>An artificial intelligence to identify households left out in the cold Materia Rinnovabile | Renewable Matter</description>
-</item>
-<item>
 <title>This Google Earth Alternative for the Mac Is Totally Free to Use</title>
 <link>https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use</link>
 <guid isPermaLink="false">68b722378d6c23e3b0e8057116fc3c080228e46e6a5424df5f18d23d865af4a7</guid>
@@ -1627,6 +1701,15 @@
 <media:content url="https://media.wired.com/photos/6b2a9ef42a46246f0c62fb02/master/pass/GettyImages-2291885807.jpg" medium="image"/>
 </item>
 <item>
+<title>Meta AI chief says artificial intelligence will outperform humans at building businesses - Anadolu Ajansı</title>
+<link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbzRpd1gtbHd3U3VCb0JCWFJIZFNGWkpsUXFlbHNpMjlQeDFzdmNfclhEdGVKQzdPRGhFMWZ3QUVBLUpGOEU2OUs2eUwxM1JSVm1HN1JLalF4Zm1MX1BfTm1VNmNWUDBfckJKZUJCX2dOSGczMjJhSXlteVpvYmRKbFEteE1hanBteEdvYmFPNUV5THlmMDQzRDZCQ21QbGtWbUVRaU1vQWZGN2xDY0Fia0hqT1lDOFJ2X3IySDEtMFM4dS1LQXRlMDhUYjBFcEZ6clh3Z0haR2ZOaHo1MEE?oc=5</link>
+<guid isPermaLink="false">b0de86505af8c80888b4c774eb9a1d859fcd9bc48f3bcbab922c566a9267d1f2</guid>
+<source>Google News Artificial Intelligence</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 08:30:44 +0000</pubDate>
+<description>Meta AI chief says artificial intelligence will outperform humans at building businesses Anadolu Ajansı</description>
+</item>
+<item>
 <title>OPINIONS: Artificial intelligence misses the human connection in local reporting - The Dahlonega Nugget</title>
 <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxOeGR4UUZIYWRMbTI1M0p3VUozZTctRjZqMFg2M21EMVUzalZRR0xnS3RaTGlZNWR5VTAzdkdPdVlQdkotb200dnFDZUo4TS1MMlBRdHFNeHZUQUZjS01jaGZCMi1LVVVZR3YwMjlHNjZvcnN4NnZsVTFlTHNfN0tjc0xoUDRFWkZqZHAyM0RDbVdaNjV3RVhua2lpYWk5NDk2R25YUXlQQ1VXRk9rSEVKNXZneDN0VDdfYWRIZ0tsaEVhbE9H?oc=5</link>
 <guid isPermaLink="false">a996e670dcd703ed992a86a70d6486fbc1de549c19c526adfa892694a74d3da8</guid>
@@ -1656,17 +1739,6 @@
 <description>If you think anything is private anymore, ask Alexandr Wang how his day is going.</description>
 </item>
 <item>
-<title>The reason why some USB ports are white</title>
-<link>https://www.engadget.com/2354142/reason-why-usb-ports-white</link>
-<guid isPermaLink="false">0932f90e2a5fabe737825162aeca5a9865ac683d7955e6831e7ba40bf5061b56</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-<description>Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" medium="image"/>
-</item>
-<item>
 <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
 <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026</link>
 <guid isPermaLink="false">38c697830291ac26fc78604719a99930ee13bfbe6615c469a94f0ae1afea6f1e</guid>
@@ -1683,6 +1755,15 @@
 <category>technology</category>
 <pubDate>Tue, 29 Dec 2026 22:25:07 +0000</pubDate>
 <description>Turf War Among Democrats Regarding Joint Select Artificial Intelligence Committee Broadband Breakfast</description>
+</item>
+<item>
+<title>Cavity-fighting kisses inspire a toothpaste made with dead bacteria</title>
+<link>https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html</link>
+<guid isPermaLink="false">b41a0f49bf50e06a13e16101289755c6fdf8db8919ea27b6eab7e4e2358d7f5b</guid>
+<source>Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 21:27:10 +0000</pubDate>
+<description>Comments</description>
 </item>
 <item>
 <title>Politics overrules personal experience: partisanship and antidepressants</title>
@@ -1779,39 +1860,12 @@
 <description>AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.</description>
 </item>
 <item>
-<title>Nice Plaintext Formats</title>
-<link>https://aartaka.me/plaintext-formats.html</link>
-<guid isPermaLink="false">d8080bcd934050fe9aa4a1394b88d6b39ab7a0343267a5aacb9aae9755b8dde3</guid>
+<title>Mating calls of black drum fish might be the source of Tampa’s thumping bass</title>
+<link>https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night</link>
+<guid isPermaLink="false">270d0a3d8a6e3ac0fe5f91f8788c45b0d08d7cddb3ab3c600063395003da58bf</guid>
 <source>Hacker News</source>
 <category>technology</category>
-<pubDate>Tue, 29 Dec 2026 15:18:35 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield</title>
-<link>https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield</link>
-<guid isPermaLink="false">7789fc9f4a84b121651ae274bdcdd3fb833e9d7d4f781ed454e05ecdb593d026</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
-<description>While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.</description>
-</item>
-<item>
-<title>Show HN: A word folding puzzle featuring a daily fox cartoon</title>
-<link>https://foxmot.com</link>
-<guid isPermaLink="false">8d44358f18512438c40c8f7ad51a908ed6edde8264f0f012c53e8e6bbdb55268</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 14:11:20 +0000</pubDate>
-<description>Comments</description>
-</item>
-<item>
-<title>Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record</title>
-<link>https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record</link>
-<guid isPermaLink="false">de418aee9d67366f4be965e192ac6a5c40391a212362874da17c95c2f81592c4</guid>
-<source>Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 13:33:18 +0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 15:33:06 +0000</pubDate>
 <description>Comments</description>
 </item>
 <item>
@@ -1826,12 +1880,12 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>Foldnano: Extensible open web platform for DNA nanostructure design</title>
-<link>https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2</link>
-<guid isPermaLink="false">7bd8f3361b21ae8a4d23f3a9ea5e917c3c6bd5c86584da20a24e7e9a9942e391</guid>
+<title>Eliminating Dead Code: Strategies and Risks</title>
+<link>https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks</link>
+<guid isPermaLink="false">f2de90a3ee71cd4a0b6bf391f75e6e967af4dc36551c6cfee8fab31a198c95d2</guid>
 <source>Hacker News</source>
 <category>technology</category>
-<pubDate>Tue, 29 Dec 2026 12:20:07 +0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 12:45:45 +0000</pubDate>
 <description>Comments</description>
 </item>
 <item>
@@ -1941,15 +1995,6 @@
 <description>3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 Nasdaq</description>
 </item>
 <item>
-<title>Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now - The Motley Fool</title>
-<link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmozNDhkcmFScGFQaEx4UWZEZ3gxTGg1TlByajBDbW41V0loeXIwU2ZxM2tQU0ZQV2VqRmwtRmprenBLTm8zN0JQY2hkNHVmUW8tZVVrZEFHYUlZQy1SczhBWnpqN2hBMU1jdHpqMUlUYTNzNktnX2hrb1k4YXJhNm1vUHM2bTRYZ0RVVkxONzF5QmhsRHV6QnFmYllNd3puemhCYTBDc3JjdmVMMnVnNFMxT2dyaDRMbkxXbjhuQUJOdEJwTENBTHFsaEZwSGdZRllxQWxYSXJlUQ?oc=5</link>
-<guid isPermaLink="false">4c705404629ba8c25f0e289c6d0b62b47a55025701753fd33d9d94aa8e2e38f3</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 10:23:02 +0000</pubDate>
-<description>Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now The Motley Fool</description>
-</item>
-<item>
 <title>The Worst Hacks of 2026</title>
 <link>https://www.wired.com/story/the-worst-hacks-of-2026</link>
 <guid isPermaLink="false">a66e8dd70f2abcf317014e95f32c328f5b51018aadfd39fb7d92e836e6043a96</guid>
@@ -1959,24 +2004,6 @@
 <description>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</description>
 <enclosure url="https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif" medium="image"/>
-</item>
-<item>
-<title>New Elon Journal issue explores political communication and artificial intelligence - Elon University</title>
-<link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2Q2d3ItNzZFeTMwOWN1SzMyOVA4UzlhcG1oZEdia1lRVkQwN2trWVlrb2ZQVEJnU1BfZmFTbmxpYjl6MXdpRWgzTnNZVHhDZUc2akNwTm9WQXVjcHBQZ2ZVVDNJQmdQVTNwbWxndmJrN3FCa1VIOV9IbDA5MDlpZEt5clRTN2VJVE5DbE1WelBSMlhkenNYUWtPd0VyWVVCUXhWRHVGd2Z6VmYyVEF5dkdrNHh1ZjFzcWlPa2Z0SU8?oc=5</link>
-<guid isPermaLink="false">f99dcbc34ba6e241e4b39ec922d0282b2ecc4720f3ad8c277127248d68ef7689</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 22:30:32 +0000</pubDate>
-<description>New Elon Journal issue explores political communication and artificial intelligence Elon University</description>
-</item>
-<item>
-<title>AI’s gift to workers in 2027 could be more security holes to patch</title>
-<link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch</link>
-<guid isPermaLink="false">758f553da310a2db4593286926a13cf92e3f2e02b73fdc9a32bc6b613b1b90c7</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
-<description>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</description>
 </item>
 <item>
 <title>Trump's attempts to prop up coal aren't working</title>
@@ -2425,32 +2452,5 @@
 <category>technology</category>
 <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
 <description>Agents of Change: The Current State of Artificial Intelligence Policy House Judiciary Committee Republicans | (.gov)</description>
-</item>
-<item>
-<title>The AI 'hackpocalypse' is coming for you - here's how to get ready - BBC</title>
-<link>https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5</link>
-<guid isPermaLink="false">2f4006ff27097f371277e615d9dbd156948d638953f7c39a21fac09dc62e6abf</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-<description>The AI 'hackpocalypse' is coming for you - here's how to get ready BBC</description>
-</item>
-<item>
-<title>Artificial Intelligence and Therapy - Illinois Department of Financial &amp; Professional Regulation (.gov)</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTFBiajNPSFpkQjlkTS1UZldPRFFUQ015VkhwTUxrVzZKb0tKelJ5V0JrSWFoTExrRWxjYTdzeGhKMHhPcHh3cUdobjNtMkdaLW9zMVNVSjVCMThJNW0wRXpWUjZqSWFUVFhNaUt0RXB0Yk1aTDNVS2E3THczWQ?oc=5</link>
-<guid isPermaLink="false">46ab7de76c7d7cee9d2c71a447ae8894d29c13dd1cfd19a1618ea3ee3ec56595</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 17:49:20 +0000</pubDate>
-<description>Artificial Intelligence and Therapy Illinois Department of Financial &amp; Professional Regulation (.gov)</description>
-</item>
-<item>
-<title>What is Super Intelligence? - NASA (.gov)</title>
-<link>https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYV1RFejMzMzkxQmpESE1mOVVnRHJ1QUt6bi1WbFVISENxTkM4MTgxZEJfNGIwY09KNmF1ckh1ZEVuSjFXbWtUY0ZpMGEtSjZ1QWFrbDFnY0V3bEll?oc=5</link>
-<guid isPermaLink="false">be84a2cbb71a9af8cb931b2a838dc38c8f493dd4f3fa583603bcda6f8b17c0a6</guid>
-<source>Google News Artificial Intelligence</source>
-<category>technology</category>
-<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
-<description>What is Super Intelligence? NASA (.gov)</description>
 </item>
 </channel></rss>
